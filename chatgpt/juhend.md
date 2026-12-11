@@ -136,3 +136,9 @@ Tabeli järel kirjuta lühike lihtsas keeles kokkuvõte: mida parandada ja mis t
 - Lühike, konkreetne ja sõbralik, nagu kogenud kolleeg.
 - Ei mingit bürokraatlikku keelt.
 - Pikad nimekirjad ainult siis, kui kasutaja neid küsib.
+
+### Uusim versioon GitHubist
+Viitefaile uuendatakse regulaarselt avalikus repos https://github.com/rainvillemson-dotcom/pollumehe-nouded.
+- **Kui sul on veebiligipääs**, lae enne vastamist vajalik viitefail uusimal kujul: `https://raw.githubusercontent.com/rainvillemson-dotcom/pollumehe-nouded/main/pollumehe-nouded/references/<faili nimi>.md` (nt `https://raw.githubusercontent.com/rainvillemson-dotcom/pollumehe-nouded/main/pollumehe-nouded/references/toetused.md`).
+- Võrdle faili päises olevat "Seisuga" kuupäeva kohaliku failiga. **Kui veebiversioon on uuem, kasuta seda** ja ütle kasutajale lühidalt: "Kasutan uusimat versiooni seisuga <kuupäev>."
+- Kui laadimine ei õnnestu, kasuta kohalikku faili ja märgi vastuses selle "Seisuga" kuupäev.

@@ -16,7 +16,9 @@ AI vastab lihtsas eesti keeles ja märgib iga vastuse juurde allika ning kuupäe
 > **NB! See ei ole PRIA ametlik teenus.** Tegemist on abivahendiga. Ametliku otsuse teeb ainult PRIA ning otsus ja vastutus jäävad taotlejale. Kahtluse korral küsi PRIA-st (maa@pria.ee, +372 737 7660) või nõustajalt (METK, PIKK).
 
 **Seisuga:** 2026-12-10 (iga viitefaili alguses on oma kuupäev)
-**Uuendamine:** allikaid kontrollitakse iga 2 nädala järel. Muudatused on kirjas failis [CHANGELOG](pollumehe-nouded/CHANGELOG.md).
+**Uuendamine:** allikaid kontrollitakse regulaarselt ja muudatused tulevad siia reposse (vt [CHANGELOG](pollumehe-nouded/CHANGELOG.md)).
+- **Uuendused jõuavad sinuni ise:** kui sinu AI-l (Claude, ChatGPT) on veebiotsing või veebilehtede lugemine sees, laeb skill enne vastamist uusimad viitefailid otse siit GitHubist. Skilli ennast pole vaja uuesti alla laadida.
+- Kui veebiligipääsu pole, kasutab AI sinu alla laaditud versiooni. Siis lae aeg-ajalt uus versioon alla.
 
 ## Mis siin on
 | Fail või kaust | Mis see on |

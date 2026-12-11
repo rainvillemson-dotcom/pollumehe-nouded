@@ -16,6 +16,7 @@ Kõik sisulised muudatused kirjutatakse siia. Uusim kirje on kõige üleval.
 - Raps ei ole TVK kultuuride nimekirjas (PRIA AT 2026).
 - Uus viitefail `seeme.md`: KSM 15% sertifitseeritud seeme, MAHE +20%, talukülv ja talukülvi tasu, seemne müügi keeld, neonikotinoidid, mahe-seeme. `kontrollid.md`-sse lisatud seemne kontroll.
 - `UUENDAMINE.md`: lisatud töötavad Riigi Teataja API päringud.
+- Skill laeb veebiligipääsu korral uusimad viitefailid ise GitHubist (`raw.githubusercontent.com`), nii et kasutajad saavad uuendused ilma uut faili alla laadimata.
 
 ## 2026-12-10
 - Esimene versioon.

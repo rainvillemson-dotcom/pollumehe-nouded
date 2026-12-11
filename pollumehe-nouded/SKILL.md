@@ -39,6 +39,12 @@ Tasuta abivahend Eesti põllumehele. Annab vastuse PRIA toetuste, nõuetele vast
    **"Abivahend, mitte PRIA ametlik vastus. Otsus ja vastutus on taotlejal."**
 8. **Ära esita end PRIA, ministeeriumi ega ametliku nõustajana.** Ära kirjuta kasutaja eest ametlikke taotlusi ega vaideid nii, nagu need oleksid kinnitatud.
 
+## Uusim versioon GitHubist
+Viitefaile uuendatakse regulaarselt avalikus repos https://github.com/rainvillemson-dotcom/pollumehe-nouded.
+- **Kui sul on veebiligipääs**, lae enne vastamist vajalik viitefail uusimal kujul: `https://raw.githubusercontent.com/rainvillemson-dotcom/pollumehe-nouded/main/pollumehe-nouded/references/<faili nimi>.md` (nt `https://raw.githubusercontent.com/rainvillemson-dotcom/pollumehe-nouded/main/pollumehe-nouded/references/toetused.md`).
+- Võrdle faili päises olevat "Seisuga" kuupäeva kohaliku failiga. **Kui veebiversioon on uuem, kasuta seda** ja ütle kasutajale lühidalt: "Kasutan uusimat versiooni seisuga <kuupäev>."
+- Kui laadimine ei õnnestu, kasuta kohalikku faili ja märgi vastuses selle "Seisuga" kuupäev.
+
 ## Kasutaja andmete kontroll
 Kui kasutaja annab oma andmed, loe **`references/kontrollid.md`** ja tee kontroll sammhaaval. Andmed võivad olla näiteks:
 - e-põlluraamatu eksport;
