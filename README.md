@@ -20,6 +20,8 @@ AI vastab lihtsas eesti keeles ja märgib iga vastuse juurde allika ning kuupäe
 - **Uuendused jõuavad sinuni ise:** kui sinu AI-l (Claude, ChatGPT) on veebiotsing või veebilehtede lugemine sees, laeb skill enne vastamist uusimad viitefailid otse siit GitHubist. Skilli ennast pole vaja uuesti alla laadida.
 - Kui veebiligipääsu pole, kasutab AI sinu alla laaditud versiooni. Siis lae aeg-ajalt uus versioon alla.
 
+**Kõik ametlikud allikad ühel lehel:** [ALLIKAD.md](ALLIKAD.md)
+
 ## Mis siin on
 | Fail või kaust | Mis see on |
 |---|---|
