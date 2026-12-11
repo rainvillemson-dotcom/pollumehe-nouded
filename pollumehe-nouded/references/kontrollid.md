@@ -83,13 +83,13 @@ Vaja on peakultuure põllu kaupa vähemalt 4 aasta kohta (KSM-i jada loetakse al
 | HPK 9 / turvas | Natura alal asuvat tundlikku püsirohumaad ei künta. Turvasmulda (≥65%) künnab või äestab kuni kord 3 aasta jooksul. Andmete puudumisel ⚠. | [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf) |
 
 ## 3. Väetamise kontroll
-Allikas: vaetamine-polluraamat.md. ⚠ Numbrid on 2019. aasta FAOLEX-i koopiatest. Ütle kasutajale, et need tuleb Riigi Teatajast üle kontrollida.
+Allikas: vaetamine-polluraamat.md. Numbrid on 2026-12-11 Riigi Teataja kehtiva tekstiga üle kontrollitud (✅), välja arvatud ⚠ märgitud read.
 
 | Kontroll | Reegel | Allikas |
 |---|---|---|
 | Sõnniku N | **≤170 kg N/ha aastas** (sh karjatamine). Arvuta põllu kaupa. | [Riisenberg 2023](https://www.pikk.ee/wp-content/uploads/2023/10/Ann-Riisenberg_2.pdf) |
 | Sõnniku P | **≤25 kg P/ha aastas**, 5 aasta keskmisena. Kui 5 aasta andmeid pole, märgi ⚠. | sama |
-| Kultuuri N-maksimum | Võrdle kultuuri ja kavandatud saagi N-kogust määruse nr 45 Lisa 1 tabeliga (vaetamine-polluraamat.md). Kui kultuur tabelis puudub (nt raps), märgi "⚠ väärtus pole failis – vt määrus nr 45 Lisa 1". | [FAOLEX nr 45](https://faolex.fao.org/docs/pdf/est206042.pdf) |
+| Kultuuri N-maksimum | Võrdle kultuuri ja **kavandatud** saagi N-kogust määruse nr 45 Lisa 1 tabeliga (vaetamine-polluraamat.md). Kui kavandatud saak puudub, kasuta tegelikku saaki ja märgi ⚠. Talikultuuridel vaata eraldi sügisest N-i (tabelis „lisaks sügisel 30“). Kui kultuur tabelis puudub, märgi "⚠ väärtus pole failis – vt määrus nr 45 Lisa 1". | [FAOLEX nr 45](https://faolex.fao.org/docs/pdf/est206042.pdf) |
 | Mineraalse N jagamine | >100 kg/ha mineraalset N **ühe andmisega** = ❌. Peab olema jagatud mitmeks andmiseks (nr 45 § 9 lg 4). | sama |
 | Keeluajad | Mineraalne N **15.10–20.03 kogu Eestis** (✅ VeeS § 158 lg 4). Vedelsõnnik 1.11–20.03. Vedelsõnniku paisklaotamine 20.09–20.03. Tahe sõnnik 1.12–20.03 (kasvava kultuuriga põllule 1.–30.11 lubatud, kui see viiakse mulda 24 h jooksul). 5–10% nõlval on **igasuguse väetise** pinnale laotamine keelatud 1.10–20.03. | [Veeseadus, RT I, 11.07.2026, 69](https://www.riigiteataja.ee/public-api/api/v1/akt/111072026069/blob-html) |
 | Mullaolud | Külmunud, lumega kaetud, üleujutatud või liigniiske muld = keelatud. Kui andmetes on kuupäev talvel, märgi ⚠ ja küsi mulla seisundit. | sama |
