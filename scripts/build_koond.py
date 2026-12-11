@@ -17,6 +17,7 @@ ORDER = [
     "nouetele-vastavus.md",
     "vaetamine-polluraamat.md",
     "taimekaitse.md",
+    "seeme.md",
     "kalender.md",
     "kontrollid.md",
     "allikad.md",

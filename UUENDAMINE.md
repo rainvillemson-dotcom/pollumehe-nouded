@@ -82,3 +82,10 @@ Lõpeta töö. Ära tee haru, commit'i ega PR-i. Võid kirjutada logisse ühe re
 
 ## Kui allikas pole kättesaadav
 Kui Riigi Teataja, PRIA või PTA ei vasta, ära muuda selle allikaga seotud fakte. Kui mõni muu muudatus siiski tehakse, kirjuta PR-i, mis jäi kontrollimata.
+
+## Riigi Teataja: töötavad päringud (kontrollitud 2026-12-11)
+Tavalised riigiteataja.ee lehed annavad tühja JavaScripti lehe. Kasuta:
+1. Kehtiva redaktsiooni ID otsimine: `https://www.riigiteataja.ee/api/oigusakt_otsing/1/otsi?dokument=seadus|määrus&tekst=terviktekst&pealkiri=<sõna>&kehtiv=<KKKK-KK-PP>&kehtivKehtetus=false&mitteJoustunud=false`
+2. Tekst: `https://www.riigiteataja.ee/public-api/api/v1/akt/<id>/blob-html`
+3. Metaandmed (kehtivId, grupiId): `https://www.riigiteataja.ee/public-api/api/v1/akt/<id>`
+Iga jälgitava akti `grupiId` ja viimati kontrollitud `kehtivId` on failis `pollumehe-nouded/references/allikad.md`. Kui uus `kehtivId` erineb, loe uus tekst ja võrdle viitefailide numbritega. Jälgi eriti: TaimKS 01.06.2027 redaktsioon (124112026003) ja KeM nr 73 uus versioon 01.03.2027.

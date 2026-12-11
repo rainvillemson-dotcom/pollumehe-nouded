@@ -47,7 +47,8 @@ Allikad: [PRIA AT otsetoetused 2026](https://www.pria.ee/sites/default/files/202
 
 ### TVK (tera- ja kaunvili)
 - Nõutav on vähemalt 5,00 ha abikõlblikke kultuure. Kui see täidetud, makstakse esimesest hektarist kuni 100 ha-ni. — [PRIA AT otsetoetused 2026](https://www.pria.ee/sites/default/files/2026-06/otsetoetuste-at-2026.pdf)
-- ⚠ kontrollimata: TVK-kõlblike kultuuride nimekiri ning seemne-, koristus- ja kasvatustingimused (määrus nr 72) ei ole selles failis. Raps ei ole teravili ega kaunvili, seega arvatavasti ei kvalifitseeru, kuid see on kinnitamata. Vaata [PRIA kultuuride nimekiri 2026](https://www.pria.ee/sites/default/files/2026-03/kultuuride-nimekiri-2026.pdf).
+- **Raps ei ole TVK kultuuride nimekirjas**, seega TVK-d rapsile ei maksta. PRIA 2026 juhend ei sea TVK-le sertifitseeritud seemne nõuet ([PRIA otsetoetuste AT 2026, lk 30–31](https://pria.ee/sites/default/files/2026-05/otsetoetuste-at-2026_1.pdf)). Täielik kultuuride nimekiri: [PRIA kultuuride nimekiri 2026](https://www.pria.ee/sites/default/files/2026-03/kultuuride-nimekiri-2026.pdf).
+- ⚠ kontrollimata: määruse nr 72 tekst (koristus- ja kasvatustingimused) ei ole selles failis.
 
 ### Õiguslik alus
 Allikas: [PRIA AT otsetoetused 2026](https://www.pria.ee/sites/default/files/2026-06/otsetoetuste-at-2026.pdf)

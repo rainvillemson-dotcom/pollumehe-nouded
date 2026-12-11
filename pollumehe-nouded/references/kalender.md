@@ -1,6 +1,6 @@
 # Kalender: põllukultuuride tootja tähtajad kuude kaupa, 2026–2027
 
-Seisuga: 2026-12-10
+Seisuga: 2026-12-11
 
 Kuidas lugeda:
 - Kuupäevad on **2026. taotlusaasta** omad, kui pole märgitud teisiti.
@@ -20,7 +20,7 @@ Kuidas lugeda:
 - Kogu kuu kehtivad talvised keeluajad (vt november) ja HPK 6 taimkatte nõue.
 
 ## Jaanuar 2027
-- **1.01.2027** – taimekaitsevahendite kasutus pannakse kirja ainult elektrooniliselt ja masinloetavalt, 30 päeva jooksul. ⚠ kontrollimata (TaimKS muudatus on nähtud ainult eelnõuna). — [TaimKS seletuskiri](https://adr-docs.karlerss.com/x2eLJDrqr3F4Icsea40Nl9hyHFgUhlYU/Seletuskiri_.pdf)
+- **1.01.2027** – taimekaitsevahendite kasutus pannakse kirja ainult elektrooniliselt ja masinloetavalt; paberkirje tuleb 30 päeva jooksul elektrooniliseks teha. ✅ vastu võetud. — [TaimKS muudatus, RT I, 24.11.2026, 1](https://www.riigiteataja.ee/public-api/api/v1/akt/124112026001/blob-html); [EL 2023/564](https://eur-lex.europa.eu/eli/reg_impl/2023/564/oj)
 - **5.–12.01.2027** – erakorraline toetus Lähis-Ida kriisi tõttu kallinenud sisendite eest. Otsus tehakse 28.02.2027-ks. — [PRIA ajakava](https://www.pria.ee/infokeskus/toetuste-ajakava)
 - **15.01.2027** – KSM-i taotleja saab eemaldada 2026. aasta lupjamismärked. — [PIKK Toetused 2026](https://www.pikk.ee/wp-content/uploads/2026/04/TOETUSED-2026.pdf)
 - **20.01–3.02.2027** – tulundusühistu töötlemise investeeringutoetus. — [PRIA ajakava](https://www.pria.ee/infokeskus/toetuste-ajakava)
@@ -33,9 +33,10 @@ Kuidas lugeda:
 - Turuarendustoetus ja aretustoetus avanevad 1.02–16.02 (2026. aasta muster). ⚠ 2027 pole avaldatud. — [PRIA ajakava](https://www.pria.ee/infokeskus/toetuste-ajakava)
 
 ## Märts
-- **20.03** – lõpevad talvised laotamiskeelud: mineraalne N, vedelsõnnik, tahe sõnnik ning P-väetis 5–10% nõlval. — [Riisenberg 2023](https://www.pikk.ee/wp-content/uploads/2023/10/Ann-Riisenberg_2.pdf); [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf)
+- **20.03** – lõpevad talvised laotamiskeelud: mineraalne N, vedelsõnnik, tahe sõnnik ning igasugune väetis 5–10% nõlval (pinnale laotamine). — [Veeseadus, RT I, 11.07.2026, 69](https://www.riigiteataja.ee/public-api/api/v1/akt/111072026069/blob-html)
 - **31.03** – lõpeb HPK 6 talvise taimkatte periood (≥50% põllumaast). NTA-l kehtib nõue ≥30%. — [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf); [METK](https://metk.agri.ee/sites/default/files/documents/2023-09/Hea%20p%C3%B5llumajandustava.pdf)
 - Loomade otsetoetuste taotlused: 2026. aastal 2.03–23.03. ⚠ 2027 pole avaldatud. — [PRIA ajakava](https://www.pria.ee/infokeskus/toetuste-ajakava)
+- **10.03–10.04** – mahe-seemne tootmise registreerimine PTA-s (ainult siis, kui kasvatad mahe-seemet müügiks). — [PTA mahe seeme](https://pta.agri.ee/pollumehele-ja-maaomanikule/mahepollumajandus/seeme-ja-paljundusmaterjal)
 
 ## Aprill
 - **30.04** – lõpeb karjatamiskeeld veekaitsevööndis (1.11–30.04). — [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf)
@@ -48,6 +49,7 @@ Kuidas lugeda:
 - **5.05** – MESI: mesilaspered peavad olema registreeritud. — [PIKK Toetused 2026](https://www.pikk.ee/wp-content/uploads/2026/04/TOETUSED-2026.pdf)
 - **3.05–25.05** – ohtliku taimekahjustaja tõrje toetus (2026. aasta muster). ⚠ 2027 pole avaldatud. — [PRIA ajakava](https://www.pria.ee/infokeskus/toetuste-ajakava)
 - **15.05** – algab pindala- ja loomapõhiste toetuste taotlusvoor. 2026. aastal oli voor 15.05–15.06. ⚠ 2027 pole avaldatud. — [PRIA AT otsetoetused 2026](https://www.pria.ee/sites/default/files/2026-06/otsetoetuste-at-2026.pdf)
+- **15.05 / 31.05** – seemnepõllu põldtunnustamise taotlus PTA kliendiportaalis: taliraps ja -rüps 15.05, muud kultuurid 31.05 (ainult seemnekasvatajale). — [PTA seemned](https://pta.agri.ee/pollumehele-ja-maaomanikule/taimekasvatus/seemned)
 - **31.05** – HPK 8: registreerimata Sosnovski karuputkest tuleb teatada Keskkonnaametile. — [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf)
 - **31.05.2027** – lõpeb teravilja sekkumiskokkuost (algas 1.10.2026). — [PRIA ajakava](https://www.pria.ee/infokeskus/toetuste-ajakava)
 
@@ -62,6 +64,7 @@ Kuidas lugeda:
   - — [PRIA AT otsetoetused 2026](https://pria.ee/sites/default/files/2026-05/otsetoetuste-at-2026_1.pdf); [PRIA PINNAVESI 2026](https://www.pria.ee/toetused/pinnavee-kaitse-toetus-2026)
 - **15.06–10.08** – MESI: korjetaimed peavad olema põllul. — [PIKK Toetused 2026](https://www.pikk.ee/wp-content/uploads/2026/04/TOETUSED-2026.pdf)
 - **16.06** – sellest kuupäevast saab taotluse pinda suurendada ja vähendada ning kultuuri muuta. — [PRIA AT otsetoetused 2026](https://www.pria.ee/sites/default/files/2026-06/otsetoetuste-at-2026.pdf)
+- **30.06.2027** – viimane päev maksta sordiomanikule talus toodetud (oma) seemne tasu 2026. aasta külvide eest (kaitsealune sort, üle väiketootja piiri). Tasu kogub Eesti Seemneliit. Reegel kordub igal aastal. — [TPSKS § 36 lg 5, FAOLEX](https://faolex.fao.org/docs/pdf/est98586.pdf); [Seemneliit](https://seemneliit.ee/maarad/)
 - **30.06.2027** – viimane päev 2026. aasta otsetoetuste ja ökokavade väljamakseks. — [PRIA ajakava](https://www.pria.ee/infokeskus/toetuste-ajakava)
 - Väikeste põllumajandusettevõtjate arendamise investeeringutoetus oli 8.06–30.06. Tulundusühistu tootmise investeeringutoetus oli 18.06–30.09. ⚠ 2027 pole avaldatud. — [PRIA ajakava](https://www.pria.ee/infokeskus/toetuste-ajakava)
 
@@ -84,7 +87,7 @@ Kuidas lugeda:
 ## Oktoober
 - **1.10–20.03** – 5–10% kaldega maal on keelatud pinnale laotamine ja P-väetise andmine. — [Riisenberg 2023](https://www.pikk.ee/wp-content/uploads/2023/10/Ann-Riisenberg_2.pdf); [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf)
 - **1.10** – algab teravilja sekkumiskokkuost (2026/27: 1.10.2026–31.05.2027). — [PRIA ajakava](https://www.pria.ee/infokeskus/toetuste-ajakava)
-- **15.10–20.03** – mineraalse N-väetise keeld. ⚠ allikad lahknevad: pole selge, kas keeld kehtib üldiselt või ainult NTA-l. — [Riisenberg 2023](https://www.pikk.ee/wp-content/uploads/2023/10/Ann-Riisenberg_2.pdf)
+- **15.10–20.03** – mineraalse N-väetise keeld kogu Eestis (✅ VeeS § 158 lg 4). — [Veeseadus, RT I, 11.07.2026, 69](https://www.riigiteataja.ee/public-api/api/v1/akt/111072026069/blob-html)
   - Keskkonnaamet võib ilmastiku tõttu keelata vedelsõnniku laotamise juba 15.10-st.
 - **15.10** – ÖKO:
   - talivili peab olema külvatud;
@@ -112,6 +115,9 @@ Kuidas lugeda:
 - **Olulised muudatused ja registriandmete muudatused**: teata PRIA-le 15 tööpäeva jooksul. — [PRIA AT otsetoetused 2026](https://www.pria.ee/sites/default/files/2026-06/otsetoetuste-at-2026.pdf)
 - **Vääramatu jõud**: teata kirjalikult aadressile info@pria.ee, soovitavalt 15 tööpäeva jooksul. — [PRIA AT otsetoetused 2026](https://www.pria.ee/sites/default/files/2026-06/otsetoetuste-at-2026.pdf)
 - **Kohapealse kontrolli kaebus**: esita 15 kalendripäeva jooksul. **Vaie PRIA otsusele**: esita 30 päeva jooksul. — [PRIA AT 2026](https://www.pria.ee/sites/default/files/2026-04/otsetoetuste-at-2026_0.pdf)
-- **Sõnnikuaun, mis seisab üle 2 kuu**: tee teatis KOTKAS-es. Laotamisest saab Keskkonnaametit teavitada samal päeval. — [PRIA e-PR juhend](https://www.pria.ee/sites/default/files/2026-03/juhend_epr_24032026.pdf); [PIKK 2026](https://www.pikk.ee/wp-content/uploads/2026/04/PINDALA-JA-LOOMATOETUSED-2026.pdf)
-- **Põlluraamatu "10 päeva" reegel** (PRIA, 2024). ⚠ kontrollimata: õiguslik alus pole leitud. — [Veetsmann 2024](https://pikk.ee/wp-content/uploads/2024/03/Evely-Veetsmann_e-PRIA_KSM_infopaev_METK_21112024.pdf)
+- **Sõnnikuaun**: tahe sõnnik kuni 2 kuud; ainult sügavallapanu sõnnik võib seista kuni 8 kuud, kui Keskkonnaametit on **enne** aunamist KOTKAS-es teavitatud. Aunamine on keelatud **1.11–31.12** (VeeS § 165 lg 4). Laotamisest saab teavitada samal päeval. — [Veeseadus, RT I, 11.07.2026, 69](https://www.riigiteataja.ee/public-api/api/v1/akt/111072026069/blob-html); [PIKK 2026](https://www.pikk.ee/wp-content/uploads/2026/04/PINDALA-JA-LOOMATOETUSED-2026.pdf)
+- **Põlluraamatu kirje 10 kalendripäeva jooksul** töö tegemisest (✅ KeM nr 52 § 4 lg 1). — [KeM nr 52 (2019)](https://www.riigiteataja.ee/public-api/api/v1/akt/110102019001/blob-html)
 - **Sügisese ettemakse kohta 2026. aastal** allikat ei leitud. ⚠ kontrollimata
+- **KSM-i sertifitseeritud seemne etiketid või ostudokument** peavad olema kohapeal kogu kohustusaasta (2026: kuni 31.12.2026). PRIA-le neid ette ei saadeta, 15.06 tähtaega KSM-is pole (see kehtib SORT-ile). — [PRIA ökokavade AT 2026](https://pria.ee/sites/default/files/2026-05/okokavade-at-2026_1.pdf)
+- **Mahetootja tavaseemne luba** küsitakse PTA-lt seemne tellimisel, enne külvi. — [PTA mahe seeme](https://pta.agri.ee/pollumehele-ja-maaomanikule/mahepollumajandus/seeme-ja-paljundusmaterjal)
+- **Talukülvi deklaratsioon Seemneliidule**: Seemneliit kogub deklaratsioone suvel–sügisel. ⚠ kontrollimata: täpset tähtaega ei leitud. — [Mölder, PIKK 2024](https://www.pikk.ee/wp-content/uploads/2024/03/Christel-Molder-pdf.pdf)

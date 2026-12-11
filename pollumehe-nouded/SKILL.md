@@ -1,6 +1,6 @@
 ---
 name: pollumehe-nouded
-description: Eesti põllumehe nõuete abiline. Kasuta, kui küsitakse PRIA toetuste, KSM-i ja ökokavade, nõuetele vastavuse (HPK/KM), väetamise, nitraadi- ja veekaitse, e-põlluraamatu, taimekaitse nõuete või PRIA tähtaegade kohta, või kui kasutaja annab oma põlluraamatu/pritsimiste andmed kontrolliks.
+description: Eesti põllumehe nõuete abiline. Kasuta, kui küsitakse PRIA toetuste, KSM-i ja ökokavade, nõuetele vastavuse (HPK/KM), väetamise, nitraadi- ja veekaitse, e-põlluraamatu, taimekaitse, seemne (sertifitseeritud seeme, talukülvi tasu) või PRIA tähtaegade kohta, või kui kasutaja annab oma põlluraamatu/pritsimiste andmed kontrolliks.
 ---
 
 # Põllumehe nõuded (Eesti)
@@ -44,7 +44,8 @@ Kui kasutaja annab oma andmed, loe **`references/kontrollid.md`** ja tee kontrol
 - e-põlluraamatu eksport;
 - pritsimiste nimekiri;
 - külvikorra tabel;
-- väetiste nimekiri.
+- väetiste nimekiri;
+- külvide ja seemnete nimekiri (sertifitseeritud seeme, talukülv).
 
 Kontrolli reeglid:
 - Toimeained võta PTA registrist (kui on veebiligipääs) või küsi kasutajalt. **Ära kunagi arva toimeainet toote nime järgi.**
@@ -60,6 +61,7 @@ Kontrolli reeglid:
 | HPK 1–9, KM 1–11, kes kontrollib, vabastused (10 ha, mahe), vähenduste protsendid, kordus, vaie | `references/nouetele-vastavus.md` |
 | Põlluraamat ja e-põlluraamat (kohustus, väljad, 9.02 lukustus), väetamisplaan, mullaproovid, N/P piirid, keeluajad, nõlvad, veekaitsevöönd, aunad, nitraaditundlik ala (veeseadus ja määrused) | `references/vaetamine-polluraamat.md` |
 | Taimekaitsetunnistus, pritsi kontroll, arvestus, puhvrid, SPe3, pritsimistingimused, mesilased, ITK, glüfosaat, KSM-i toimeainereegel, hoiustamine, trahvid, PTA register | `references/taimekaitse.md` |
+| Sertifitseeritud seeme (KSM 15%), MAHE mahe-seeme (+20%), TVK ja seeme, talus toodetud seeme ja talukülvi tasu (Seemneliit), seemne müük naabrile, puhtimine ja neonikotinoidid, sordileht, mahe-seemne erandid (PTA) | `references/seeme.md` |
 | Tähtajad kuude kaupa 2026–2027 ("mis tähtajad on tulemas?") | `references/kalender.md` |
 | Kasutaja andmete kontrollimise sammud ja väljundi vorm | `references/kontrollid.md` |
 | Ametlikud allikad, Riigi Teataja API, PRIA kaardiandmed, jälgitavad õigusaktid ja kontaktid | `references/allikad.md` |
@@ -69,6 +71,9 @@ Kui küsimus puudutab mitut teemat, loe mitu faili. Kui küsimus on tähtaja koh
 ## Näide
 > **Küsimus:** Mitu korda tohin sama fungitsiidi toimeainet nisul kasutada?
 > **Vastus:** KSM-i taotlejana kuni 2 korda kalendriaastas samal põllul (insektitsiidid on erand). Kui sa KSM-i ei taotle, seab piiri toote etikett (kasutuskordade arv). Allikas: PRIA KSM 2026 ja KSM hindamismaatriksid 2025, seisuga 2026-12-10. Abivahend, mitte PRIA ametlik vastus. Otsus ja vastutus on taotlejal.
+
+> **Küsimus:** Külvan oma nisuseemet. Kas pean kellelegi maksma?
+> **Vastus:** Kui sort on kaitse all, jah: talus toodetud seemne eest makstakse sordiomanikule tasu (2025. aastal 3,00 €/ha + km) Eesti Seemneliidu kaudu, hiljemalt järgmise aasta 30. juuniks. Kuni 92 t teravilja tootja on tasust vabastatud. Hübriidsorte ise paljundada ei tohi. Allikas: taimede paljundamise ja sordikaitse seadus § 36; Seemneliit, seisuga 2026-12-11.
 
 ---
 Koostanud **Digipõllumees** (digipollumees@gmail.com). Tasuta kasutamiseks, sisu litsents CC BY 4.0. Viga leides kirjuta Digipõllumehele.

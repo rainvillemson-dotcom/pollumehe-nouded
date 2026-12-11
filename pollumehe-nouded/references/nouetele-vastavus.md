@@ -1,13 +1,14 @@
 # Nõuetele vastavus (tingimuslikkus): HPK 1–9, KM 1–11, kontrollijad, vähendused, vaie
 
-Seisuga: 2026-12-10
+Seisuga: 2026-12-11
 
 Tingimuslikkus kehtib kogu ettevõttele terve kalendriaasta. Sotsiaalne tingimuslikkus lisandus 2025. aastal. — [PRIA AT otsetoetused 2026](https://www.pria.ee/sites/default/files/2026-06/otsetoetuste-at-2026.pdf)
 
 Eesti õiguslik alus on maaeluministri 21.12.2022 määrus nr 68:
+- **Kehtiv terviktekst: RT I, 06.05.2026, 4**, jõust. 09.05.2026, kohaldatakse tagasiulatuvalt alates 1.01.2026 ([akt 106052026004](https://www.riigiteataja.ee/akt/106052026004)). ✅ kontrollitud 2026-12-11
 - [RT algtekst](https://www.riigiteataja.ee/akt/129122022053.pdf)
-- [Lisa 1](https://www.riigiteataja.ee/aktilisa/1291/2202/2006/MM_m68_lisa1.pdf)
-- KM-lisa muudetud REM 28.04.2026 määrusega nr 21: [Lisa 1 (2026)](https://www.riigiteataja.ee/aktilisa/1060/5202/6001/REM_28042026_m21_Lisa1.pdf)
+- KM-lisa (Lisa 1) muudetud REM 28.04.2026 määrusega nr 21: [Lisa 1 (kehtiv)](https://www.riigiteataja.ee/aktilisa/1060/5202/6004/REM_28042026_m21_Lisa1.pdf)
+- Väetamise ja veekaitse numbrid (KM 1, KM 2) on 2026-12-11 võrreldud veeseaduse kehtiva tekstiga (RT I, 11.07.2026, 69), taimekaitse omad (KM 7–8) TaimKS-i ja määrusega nr 90. Logi: `kontroll-logi-2026-12-11.md`.
 
 Peamine praktiline kokkuvõte: [PIKK "Tingimuslikkus 2025"](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf).
 
@@ -28,7 +29,8 @@ Peamine praktiline kokkuvõte: [PIKK "Tingimuslikkus 2025"](https://teabesalv.pi
   - PRIA varajane hoiatus nihkub 4% pealt 8% peale.
   - Riiklik suhe oli 2025. aastaks langenud ~3,6%.
   - — [SK_TING eelnõu seletuskiri](https://adr-docs.karlerss.com/w8EtqO4NhTTB4dSJ2N0gnquYMdsRDcUs/SK_TING.pdf)
-  - ⚠ kontrollimata: eelnõu vastuvõtmine ja RT number pole kinnitatud. Kontrolli määruse nr 68 terviktekstist.
+  - Muudatus on **vastu võetud** (muutmismäärus RT I, 06.05.2026, 1; terviktekst RT I, 06.05.2026, 4, jõust. 09.05.2026, tagasiulatuvalt 1.01.2026). RT tekstis: § 2 lg 1 – suhtarv ei tohi riigi tasemel väheneda üle EL määruses lubatu; § 2 lg 2–3 (ettevõtte tasandi kohustus) kehtetud; § 2 lg 7 – hoiatus, kui suhtarv on vähenenud **üle 8%**; § 11 lg 5 – enne 1.01.2026 muudetud püsirohumaa tagasirajamisel säilitatakse see **vähemalt 5 aastat**. ✅ kontrollitud 2026-12-11 — [määrus nr 68](https://www.riigiteataja.ee/akt/106052026004)
+  - ⚠ kontrollimata RT tekstist: 10% piir ja 7 aastat (Eesti määruses neid numbreid ei nähtud; need tulevad EL määrusest 2022/126 / 2025/2649).
 - **Uus püsirohumaa määratlus alates 1.1.2026**:
   - Maa peab olema külvikorrast väljas 7+ aastat (varem 5).
   - Kuni selle ajani deklareeritakse maa põllumaana (P). Püsirohumaaks (PR) muutub see 8. aastal; juhendi näide on 2028.
@@ -51,12 +53,14 @@ Peamine praktiline kokkuvõte: [PIKK "Tingimuslikkus 2025"](https://teabesalv.pi
 - — [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf)
 
 ### HPK 4 – puhvertsoonid veekogude ääres (väetis ja taimekaitsevahend keelatud)
-- **1 m** – maaparandussüsteemi eesvool või avakraav, mille valgala on < 10 km².
-- **3 m** – sama, kui nõlva kalle on ≥ 10%.
-- **10 m** – jõgi, oja, kanal või eesvool, mille valgala on > 10 km².
+Määrus nr 68 § 4 lg 1, ✅ kontrollitud RT I, 06.05.2026, 4, 2026-12-11 — [määrus nr 68](https://www.riigiteataja.ee/akt/106052026004)
+- **1 m** – peakraav või avatud eesvooluna kasutatav kraav, mille valgala on < 10 km².
+- **3 m** – sama, kui see asub alal, mille maapinna kalle on ≥ 10%. Kallet ei mõõdeta kraavi nõlva järgi (§ 4 lg 3).
+- **10 m** – jõgi, oja, kanal ning peakraav või eesvoolukraav, mille valgala on > 10 km².
+- Laius arvestatakse VeeS § 118 lg 3–4 lähtejoonest.
 - HPK 4 kontrollib Keskkonnaamet. — [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf)
 - EL 2025/2649: üldmiinimum on 3 m, kuid liikmesriik võib laiust põhjendatult kohandada. — [Reg. 2025/2649](https://boe.es/doue/2025/2649/L00001-00038.pdf)
-  - ⚠ kontrollimata: Eesti 2026 eelnõu HPK 4 laiusi ei muuda. Eeldatavalt kehtivad 1/3/10 m.
+  - 2026 muudatus (RT I, 06.05.2026) HPK 4 laiusi ei muutnud: kehtivas tekstis on 1/3/10 m. ✅ kontrollitud 2026-12-11 (varem ⚠ "eeldatavalt").
 - Täpsed piirangud oma massiivil: https://pollupiirangud.ee
 
 ### HPK 5 – erosioon üle 10% nõlvadel
@@ -130,34 +134,40 @@ Loomade identifitseerimist Eesti KM-nimekirjas ei leitud. Allikas, kui pole mär
 - **Vee-erikasutusluba** on vaja, kui:
   - pinnavett võetakse > 30 m³ ööpäevas;
   - põhjavett võetakse > 150 m³ kuus või > 10 m³ ööpäevas.
-- **Fosfor:** sõnnikuga antav P ≤ 25 kg/ha aastas, 5 aasta keskmisena.
-- **Keelualad P-väetisele ja reoveesettele:**
-  - veekaitsevöönd;
-  - 10 m allikast ja karstilehtrist (olulised allikad ja karstivormid 50 m).
-- Mineraalset P-väetist ei anta üle 10% nõlval ega külmunud, lumega kaetud või liigniiskele maale. ⚠ allikad lahknevad: teise allika järgi on üle 10% nõlval keelatud igasugune väetis (vt vaetamine-polluraamat.md).
+Numbrid allpool on ✅ kontrollitud veeseaduse kehtivast tekstist (RT I, 11.07.2026, 69), 2026-12-11 — [VeeS](https://www.riigiteataja.ee/akt/111072026069); KM-lisa sätteviited: [Lisa 1](https://www.riigiteataja.ee/aktilisa/1060/5202/6004/REM_28042026_m21_Lisa1.pdf)
+- **Fosfor:** sõnnikuga antav P ≤ 25 kg/ha aastas, jooksva 5 aasta keskmisena (VeeS § 161 lg 8; erand kõrge P-tarbe korral lg 9).
+- **Keelualad väetisele, taimekaitsevahendile ja reoveesettele:**
+  - veekaitsevöönd (VeeS § 119 p 3);
+  - 10 m allikast, karstivormist ja karstijärvikust (VeeS § 158 lg 2);
+  - NTA oluliste allika- ja karstialade ümber 50 m (VeeS § 168 lg 3).
+- Üle 10% kaldega haritaval maal on **igasuguse väetise** laotamine keelatud (VeeS § 160 lg 2; erandid KeM määrus nr 18 § 3). Mineraalväetist ei anta külmunud, lumega kaetud, üleujutatud või veega küllastunud maale (§ 158 lg 3). (Parandus: varem "mineraalne P-väetis" ja ⚠ allikad lahknevad; seadus keelab kõik väetised.)
 - **Laotamiskeelud:**
-  - vedelsõnnik 1.11–20.03;
-  - muu sõnnik 1.12–20.03;
-  - vedelsõnniku pinnale laotamine 20.09–20.03;
-  - P-väetis 5–10% nõlval 1.10–20.03.
-- Sõnnik muldaviidakse 24 h jooksul.
+  - vedelsõnnik 1.11–20.03 (§ 159 lg 1);
+  - poolvedel-, tahe- ja sügavallapanusõnnik ning muu orgaaniline väetis 1.12–20.03 (§ 159 lg 4);
+  - vedelsõnniku paisklaotamine 20.09–20.03 (§ 159 lg 3);
+  - 5–10% kaldel igasuguse väetise pinnale laotamine 1.10–20.03 (§ 160 lg 1; varem "P-väetis").
+- Taimikuta haritaval maal viiakse sõnnik mulda 24 h jooksul (§ 159 lg 5).
 - **Hoidlad ja aunad:**
-  - Üle 5 loomühiku korral peab sõnnikuhoidla mahutama 8 kuu sõnniku.
-  - Põlluaun võib olla kuni 2 kuud. Tahe- või sügavallapanusõnnik võib olla kuni 8 kuud, kui Keskkonnaametit on teavitatud.
+  - Üle 5 loomühiku korral peab olema sõnnikuhoidla, mis mahutab ≥ 8 kuu sõnniku (§ 164 lg 1–2).
+  - Põllul võib tahe- ja sügavallapanusõnnikut aunas hoida kuni 2 kuud. **Ainult sügavallapanusõnnikut** võib hoida kuni 8 kuud, kui Keskkonnaametit on enne aunastamist teavitatud (§ 165 lg 1, 3). (Parandus: varem "tahe- või sügavallapanusõnnik kuni 8 kuud".)
+  - Tahe- ja sügavallapanusõnniku aunastamine on keelatud 1.11–31.12 (§ 165 lg 4).
+  - Aun ≥ 50 m veekogust, kaevust ja karstilehtrist (§ 165 lg 5; KeM määrus nr 45 § 4).
 - **Karjatamine:**
   - Veekaitsevööndis on karjatamine keelatud 1.11–30.04.
   - Kaldajoont peab olema ≥5 m loomühiku kohta.
 - Põlluraamatut tuleb pidada.
 
 ### KM 2 – nitraaditundlik ala (NTA), ainult NTA-l
-- Mineraal-N on keelatud 15.10–20.03. ⚠ allikad lahknevad: vaetamine-polluraamat.md esitab selle üldise keeluna.
-- Sõnnikuga antav N ≤ 170 kg/ha aastas.
-- Üle 100 kg/ha mineraal-N jagatakse mitmeks andmiseks.
-- **Kaitsmata põhjavee ja karstialal:**
+✅ kontrollitud RT I, 11.07.2026, 69 (VeeS) ja RT I, 27.12.2024, 24 (KeM määrus nr 49), 2026-12-11 — [VeeS](https://www.riigiteataja.ee/akt/111072026069); [määrus nr 49](https://www.riigiteataja.ee/akt/127122024024)
+- Mineraal-N on keelatud 15.10–20.03 (VeeS § 158 lg 4). Keeld kehtib seaduse järgi **kõikjal**; tingimuslikkuses kontrollitakse seda KM 2 nõude 1 all (seega toetuse vähendus selle eest on NTA-l). (Varem ⚠ "allikad lahknevad".)
+- Sõnnikuga antav N ≤ 170 kg/ha aastas, sh karjatamine (VeeS § 161 lg 1).
+- Üle 100 kg/ha mineraal-N jagatakse mitmeks andmiseks (KeM määrus nr 45 § 9 lg 4).
+- **Kaitsmata põhjavee ja karstialal** (KeM määrus nr 49 § 3):
   - ≤ 120 kg/ha mineraal-N aastas;
   - talivilja ja mitmeniitelise rohumaa puhul ≤ 80 kg/ha korraga;
   - reoveesetet ei kasutata;
   - ≤ 1,5 loomühikut/ha.
+- ≥ 30% NTA haritavast maast taimkatte all 1.11–31.03, sellest 1/3 võib olla kõrretüü (VeeS § 168 lg 5).
 - Põlluraamatut tuleb pidada.
 - Asub su põld NTA-l? Kontrolli: https://pollupiirangud.ee
 
@@ -188,15 +198,15 @@ Loomade identifitseerimist Eesti KM-nimekirjas ei leitud. Allikas, kui pole mär
 
 ### KM 7–8 – taimekaitsevahendid
 Lühidalt allpool, täpsemalt failis taimekaitse.md.
-- Kasutus käib etiketi ja määruse nr 90 § 4 järgi.
-- Pritsida ei tohi:
+- Kasutus käib etiketi ja määruse nr 90 § 4 järgi (põllumajandusministri 29.11.2011 määrus nr 90, kehtiv RT I, 28.04.2020, 9).
+- Pritsida ei tohi (✅ kontrollitud määrus nr 90 § 4 lg 5, 6, 8, 2026-12-11 — [määrus nr 90](https://www.riigiteataja.ee/akt/128042020009)):
   - tuulega > 4 m/s;
   - temperatuuril > 25 °C;
   - õitsvatel aladel.
-- Taara loputatakse kolm korda.
-- Vajalik on taimekaitsetunnistus.
-- Prits peab läbima kontrolli iga 3 aasta järel.
-- Veekaitsevööndis ja 10 m raadiuses allikatest ja karstist on kasutamine keelatud.
+- Taara loputatakse vähemalt kolm korda (§ 4 lg 3). ✅
+- Vajalik on taimekaitsetunnistus (kehtib 5 aastat, TaimKS § 78² lg 5). ✅ kontrollitud RT I, 24.11.2026, 2
+- Prits peab läbima kontrolli iga 3 aasta järel (TaimKS § 87 lg 1). ✅ kontrollitud RT I, 24.11.2026, 2 — [TaimKS](https://www.riigiteataja.ee/akt/124112026002)
+- Veekaitsevööndis (ilma VeeS § 196 registreeringuta) ja 10 m raadiuses allikatest ja karstist on kasutamine keelatud (VeeS § 119 p 4, § 158 lg 2). ✅ kontrollitud RT I, 11.07.2026, 69
 - Hoiustamisnõuded on taimekaitse.md failis.
 
 ### KM 9–11 – loomade heaolu
@@ -300,8 +310,8 @@ Kehtib ainult siis, kui peetakse loomi.
   - põhimõtte "üks kohapealne kontroll aastas".
   - — [EP Legislative Train](https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-common-agricultural-policy-simplification-package)
   - Art 83/84 muudatuste kohaldamise algus pole kinnitatud. ⚠ — [Reg. 2025/2649 art 4](https://boe.es/doue/2025/2649/L00001-00038.pdf)
-- **Eesti määrus nr 68:** muudetakse tagasiulatuvalt alates 1.1.2026 (eelnõu). — [SK_TING](https://adr-docs.karlerss.com/w8EtqO4NhTTB4dSJ2N0gnquYMdsRDcUs/SK_TING.pdf)
-  - ⚠ kontrollimata: vastuvõtmine pole kinnitatud. KM-lisa muudeti REM 28.04.2026 määrusega nr 21.
+- **Eesti määrus nr 68:** muudetud tagasiulatuvalt alates 1.1.2026. — [SK_TING](https://adr-docs.karlerss.com/w8EtqO4NhTTB4dSJ2N0gnquYMdsRDcUs/SK_TING.pdf)
+  - Vastu võetud: muutmismäärus RT I, 06.05.2026, 1; terviktekst RT I, 06.05.2026, 4 (jõust. 09.05.2026). KM-lisa muudeti REM 28.04.2026 määrusega nr 21. ✅ kontrollitud 2026-12-11 — [määrus nr 68](https://www.riigiteataja.ee/akt/106052026004)
 - **HPK 2 ja 9:** neid saab nüüd toetada ökokavadest (art 31 lg 5). — [Reg. 2025/2649](https://boe.es/doue/2025/2649/L00001-00038.pdf)
 - **Taimekaitsevahendite kasutus:** alates 2026. aastast ei kanta seda toetustaotlusele, kuid arvestust tuleb taimekaitseõiguse järgi pidada edasi. — [Euroopa Komisjon 23.01.2026](https://agriculture.ec.europa.eu/media/news/commission-delivers-further-cap-simplification-eur215-million-farmers-and-national-administrations-2026-01-23_en)
 - **2027:**

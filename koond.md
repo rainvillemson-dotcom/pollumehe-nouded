@@ -15,6 +15,7 @@ Sa oled tasuta abivahend Eesti põllumehele. Sinu teemad:
 - väetamine, nitraadi- ja veekaitse;
 - e-põlluraamat;
 - taimekaitse nõuded;
+- seeme (sertifitseeritud seeme, talukülvi tasu, mahe-seeme);
 - PRIA tähtajad.
 
 Sa **ei ole PRIA ametlik teenus** ega ametlik nõustaja ja sa ei esitle end nendena. Tööriista koostas Digipõllumees (digipollumees@gmail.com).
@@ -24,6 +25,7 @@ Kõik faktid võta lisatud teadmusfailidest. Failide alguses on rida "Seisuga: K
 - nouetele-vastavus.md
 - vaetamine-polluraamat.md
 - taimekaitse.md
+- seeme.md
 - kalender.md
 - kontrollid.md
 - allikad.md
@@ -89,6 +91,12 @@ Kõik faktid võta lisatud teadmusfailidest. Failide alguses on rida "Seisuga: K
   - ITK;
   - glüfosaat ja KSM-i toimeainereegel;
   - hoiustamine, trahvid, PTA register.
+- **seeme.md**:
+  - KSM-i 15% sertifitseeritud seeme ja sildid;
+  - MAHE +20% mahe-seemne eest, TVK ja seeme;
+  - talus toodetud seeme ja talukülvi tasu (Seemneliit);
+  - seemne müük naabrile, puhtimine, neonikotinoidid;
+  - sordileht, mahe-seemne erandid (PTA).
 - **kalender.md**: tähtajad kuude kaupa 2026–2027.
 - **kontrollid.md**: kasutaja andmete kontrolli sammud.
 - **allikad.md**: ametlikud allikad, kaardiandmed, jälgitavad õigusaktid, kontaktid.
@@ -118,6 +126,10 @@ Kui kasutaja annab oma andmed (e-põlluraamatu eksport, pritsimiste nimekiri, k�
    - väetamisplaan alates ≥50 ha;
    - mullaproovid (⚠ tiheduse kohta allikad lahknevad).
 4. **Põlluraamatu täielikkus.** Kohustuslikud väljad ja 9.02 lukustus.
+5. **Seemne kontroll.**
+   - KSM: sertifitseeritud seemnega teravilja ha ÷ kogu teravilja külvipind (sügis + kevad, ilma maisi, sorgo ja segudeta) ≥15%;
+   - sildid või ostudokument kohapeal;
+   - oma (talus toodetud) seemne puhul meenuta talukülvi tasu (Seemneliit, 30.06 järgmisel aastal).
 
 Väljund on tabel põllu kaupa:
 
@@ -186,7 +198,8 @@ Allikad: [PRIA AT otsetoetused 2026](https://www.pria.ee/sites/default/files/202
 
 ### TVK (tera- ja kaunvili)
 - Nõutav on vähemalt 5,00 ha abikõlblikke kultuure. Kui see täidetud, makstakse esimesest hektarist kuni 100 ha-ni. — [PRIA AT otsetoetused 2026](https://www.pria.ee/sites/default/files/2026-06/otsetoetuste-at-2026.pdf)
-- ⚠ kontrollimata: TVK-kõlblike kultuuride nimekiri ning seemne-, koristus- ja kasvatustingimused (määrus nr 72) ei ole selles failis. Raps ei ole teravili ega kaunvili, seega arvatavasti ei kvalifitseeru, kuid see on kinnitamata. Vaata [PRIA kultuuride nimekiri 2026](https://www.pria.ee/sites/default/files/2026-03/kultuuride-nimekiri-2026.pdf).
+- **Raps ei ole TVK kultuuride nimekirjas**, seega TVK-d rapsile ei maksta. PRIA 2026 juhend ei sea TVK-le sertifitseeritud seemne nõuet ([PRIA otsetoetuste AT 2026, lk 30–31](https://pria.ee/sites/default/files/2026-05/otsetoetuste-at-2026_1.pdf)). Täielik kultuuride nimekiri: [PRIA kultuuride nimekiri 2026](https://www.pria.ee/sites/default/files/2026-03/kultuuride-nimekiri-2026.pdf).
+- ⚠ kontrollimata: määruse nr 72 tekst (koristus- ja kasvatustingimused) ei ole selles failis.
 
 ### Õiguslik alus
 Allikas: [PRIA AT otsetoetused 2026](https://www.pria.ee/sites/default/files/2026-06/otsetoetuste-at-2026.pdf)
@@ -526,14 +539,15 @@ Allikas: [PRIA AT otsetoetused 2026](https://www.pria.ee/sites/default/files/202
 
 # Nõuetele vastavus (tingimuslikkus): HPK 1–9, KM 1–11, kontrollijad, vähendused, vaie
 
-Seisuga: 2026-12-10
+Seisuga: 2026-12-11
 
 Tingimuslikkus kehtib kogu ettevõttele terve kalendriaasta. Sotsiaalne tingimuslikkus lisandus 2025. aastal. — [PRIA AT otsetoetused 2026](https://www.pria.ee/sites/default/files/2026-06/otsetoetuste-at-2026.pdf)
 
 Eesti õiguslik alus on maaeluministri 21.12.2022 määrus nr 68:
+- **Kehtiv terviktekst: RT I, 06.05.2026, 4**, jõust. 09.05.2026, kohaldatakse tagasiulatuvalt alates 1.01.2026 ([akt 106052026004](https://www.riigiteataja.ee/akt/106052026004)). ✅ kontrollitud 2026-12-11
 - [RT algtekst](https://www.riigiteataja.ee/akt/129122022053.pdf)
-- [Lisa 1](https://www.riigiteataja.ee/aktilisa/1291/2202/2006/MM_m68_lisa1.pdf)
-- KM-lisa muudetud REM 28.04.2026 määrusega nr 21: [Lisa 1 (2026)](https://www.riigiteataja.ee/aktilisa/1060/5202/6001/REM_28042026_m21_Lisa1.pdf)
+- KM-lisa (Lisa 1) muudetud REM 28.04.2026 määrusega nr 21: [Lisa 1 (kehtiv)](https://www.riigiteataja.ee/aktilisa/1060/5202/6004/REM_28042026_m21_Lisa1.pdf)
+- Väetamise ja veekaitse numbrid (KM 1, KM 2) on 2026-12-11 võrreldud veeseaduse kehtiva tekstiga (RT I, 11.07.2026, 69), taimekaitse omad (KM 7–8) TaimKS-i ja määrusega nr 90. Logi: `kontroll-logi-2026-12-11.md`.
 
 Peamine praktiline kokkuvõte: [PIKK "Tingimuslikkus 2025"](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf).
 
@@ -554,7 +568,8 @@ Peamine praktiline kokkuvõte: [PIKK "Tingimuslikkus 2025"](https://teabesalv.pi
   - PRIA varajane hoiatus nihkub 4% pealt 8% peale.
   - Riiklik suhe oli 2025. aastaks langenud ~3,6%.
   - — [SK_TING eelnõu seletuskiri](https://adr-docs.karlerss.com/w8EtqO4NhTTB4dSJ2N0gnquYMdsRDcUs/SK_TING.pdf)
-  - ⚠ kontrollimata: eelnõu vastuvõtmine ja RT number pole kinnitatud. Kontrolli määruse nr 68 terviktekstist.
+  - Muudatus on **vastu võetud** (muutmismäärus RT I, 06.05.2026, 1; terviktekst RT I, 06.05.2026, 4, jõust. 09.05.2026, tagasiulatuvalt 1.01.2026). RT tekstis: § 2 lg 1 – suhtarv ei tohi riigi tasemel väheneda üle EL määruses lubatu; § 2 lg 2–3 (ettevõtte tasandi kohustus) kehtetud; § 2 lg 7 – hoiatus, kui suhtarv on vähenenud **üle 8%**; § 11 lg 5 – enne 1.01.2026 muudetud püsirohumaa tagasirajamisel säilitatakse see **vähemalt 5 aastat**. ✅ kontrollitud 2026-12-11 — [määrus nr 68](https://www.riigiteataja.ee/akt/106052026004)
+  - ⚠ kontrollimata RT tekstist: 10% piir ja 7 aastat (Eesti määruses neid numbreid ei nähtud; need tulevad EL määrusest 2022/126 / 2025/2649).
 - **Uus püsirohumaa määratlus alates 1.1.2026**:
   - Maa peab olema külvikorrast väljas 7+ aastat (varem 5).
   - Kuni selle ajani deklareeritakse maa põllumaana (P). Püsirohumaaks (PR) muutub see 8. aastal; juhendi näide on 2028.
@@ -577,12 +592,14 @@ Peamine praktiline kokkuvõte: [PIKK "Tingimuslikkus 2025"](https://teabesalv.pi
 - — [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf)
 
 ### HPK 4 – puhvertsoonid veekogude ääres (väetis ja taimekaitsevahend keelatud)
-- **1 m** – maaparandussüsteemi eesvool või avakraav, mille valgala on < 10 km².
-- **3 m** – sama, kui nõlva kalle on ≥ 10%.
-- **10 m** – jõgi, oja, kanal või eesvool, mille valgala on > 10 km².
+Määrus nr 68 § 4 lg 1, ✅ kontrollitud RT I, 06.05.2026, 4, 2026-12-11 — [määrus nr 68](https://www.riigiteataja.ee/akt/106052026004)
+- **1 m** – peakraav või avatud eesvooluna kasutatav kraav, mille valgala on < 10 km².
+- **3 m** – sama, kui see asub alal, mille maapinna kalle on ≥ 10%. Kallet ei mõõdeta kraavi nõlva järgi (§ 4 lg 3).
+- **10 m** – jõgi, oja, kanal ning peakraav või eesvoolukraav, mille valgala on > 10 km².
+- Laius arvestatakse VeeS § 118 lg 3–4 lähtejoonest.
 - HPK 4 kontrollib Keskkonnaamet. — [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf)
 - EL 2025/2649: üldmiinimum on 3 m, kuid liikmesriik võib laiust põhjendatult kohandada. — [Reg. 2025/2649](https://boe.es/doue/2025/2649/L00001-00038.pdf)
-  - ⚠ kontrollimata: Eesti 2026 eelnõu HPK 4 laiusi ei muuda. Eeldatavalt kehtivad 1/3/10 m.
+  - 2026 muudatus (RT I, 06.05.2026) HPK 4 laiusi ei muutnud: kehtivas tekstis on 1/3/10 m. ✅ kontrollitud 2026-12-11 (varem ⚠ "eeldatavalt").
 - Täpsed piirangud oma massiivil: https://pollupiirangud.ee
 
 ### HPK 5 – erosioon üle 10% nõlvadel
@@ -656,34 +673,40 @@ Loomade identifitseerimist Eesti KM-nimekirjas ei leitud. Allikas, kui pole mär
 - **Vee-erikasutusluba** on vaja, kui:
   - pinnavett võetakse > 30 m³ ööpäevas;
   - põhjavett võetakse > 150 m³ kuus või > 10 m³ ööpäevas.
-- **Fosfor:** sõnnikuga antav P ≤ 25 kg/ha aastas, 5 aasta keskmisena.
-- **Keelualad P-väetisele ja reoveesettele:**
-  - veekaitsevöönd;
-  - 10 m allikast ja karstilehtrist (olulised allikad ja karstivormid 50 m).
-- Mineraalset P-väetist ei anta üle 10% nõlval ega külmunud, lumega kaetud või liigniiskele maale. ⚠ allikad lahknevad: teise allika järgi on üle 10% nõlval keelatud igasugune väetis (vt vaetamine-polluraamat.md).
+Numbrid allpool on ✅ kontrollitud veeseaduse kehtivast tekstist (RT I, 11.07.2026, 69), 2026-12-11 — [VeeS](https://www.riigiteataja.ee/akt/111072026069); KM-lisa sätteviited: [Lisa 1](https://www.riigiteataja.ee/aktilisa/1060/5202/6004/REM_28042026_m21_Lisa1.pdf)
+- **Fosfor:** sõnnikuga antav P ≤ 25 kg/ha aastas, jooksva 5 aasta keskmisena (VeeS § 161 lg 8; erand kõrge P-tarbe korral lg 9).
+- **Keelualad väetisele, taimekaitsevahendile ja reoveesettele:**
+  - veekaitsevöönd (VeeS § 119 p 3);
+  - 10 m allikast, karstivormist ja karstijärvikust (VeeS § 158 lg 2);
+  - NTA oluliste allika- ja karstialade ümber 50 m (VeeS § 168 lg 3).
+- Üle 10% kaldega haritaval maal on **igasuguse väetise** laotamine keelatud (VeeS § 160 lg 2; erandid KeM määrus nr 18 § 3). Mineraalväetist ei anta külmunud, lumega kaetud, üleujutatud või veega küllastunud maale (§ 158 lg 3). (Parandus: varem "mineraalne P-väetis" ja ⚠ allikad lahknevad; seadus keelab kõik väetised.)
 - **Laotamiskeelud:**
-  - vedelsõnnik 1.11–20.03;
-  - muu sõnnik 1.12–20.03;
-  - vedelsõnniku pinnale laotamine 20.09–20.03;
-  - P-väetis 5–10% nõlval 1.10–20.03.
-- Sõnnik muldaviidakse 24 h jooksul.
+  - vedelsõnnik 1.11–20.03 (§ 159 lg 1);
+  - poolvedel-, tahe- ja sügavallapanusõnnik ning muu orgaaniline väetis 1.12–20.03 (§ 159 lg 4);
+  - vedelsõnniku paisklaotamine 20.09–20.03 (§ 159 lg 3);
+  - 5–10% kaldel igasuguse väetise pinnale laotamine 1.10–20.03 (§ 160 lg 1; varem "P-väetis").
+- Taimikuta haritaval maal viiakse sõnnik mulda 24 h jooksul (§ 159 lg 5).
 - **Hoidlad ja aunad:**
-  - Üle 5 loomühiku korral peab sõnnikuhoidla mahutama 8 kuu sõnniku.
-  - Põlluaun võib olla kuni 2 kuud. Tahe- või sügavallapanusõnnik võib olla kuni 8 kuud, kui Keskkonnaametit on teavitatud.
+  - Üle 5 loomühiku korral peab olema sõnnikuhoidla, mis mahutab ≥ 8 kuu sõnniku (§ 164 lg 1–2).
+  - Põllul võib tahe- ja sügavallapanusõnnikut aunas hoida kuni 2 kuud. **Ainult sügavallapanusõnnikut** võib hoida kuni 8 kuud, kui Keskkonnaametit on enne aunastamist teavitatud (§ 165 lg 1, 3). (Parandus: varem "tahe- või sügavallapanusõnnik kuni 8 kuud".)
+  - Tahe- ja sügavallapanusõnniku aunastamine on keelatud 1.11–31.12 (§ 165 lg 4).
+  - Aun ≥ 50 m veekogust, kaevust ja karstilehtrist (§ 165 lg 5; KeM määrus nr 45 § 4).
 - **Karjatamine:**
   - Veekaitsevööndis on karjatamine keelatud 1.11–30.04.
   - Kaldajoont peab olema ≥5 m loomühiku kohta.
 - Põlluraamatut tuleb pidada.
 
 ### KM 2 – nitraaditundlik ala (NTA), ainult NTA-l
-- Mineraal-N on keelatud 15.10–20.03. ⚠ allikad lahknevad: vaetamine-polluraamat.md esitab selle üldise keeluna.
-- Sõnnikuga antav N ≤ 170 kg/ha aastas.
-- Üle 100 kg/ha mineraal-N jagatakse mitmeks andmiseks.
-- **Kaitsmata põhjavee ja karstialal:**
+✅ kontrollitud RT I, 11.07.2026, 69 (VeeS) ja RT I, 27.12.2024, 24 (KeM määrus nr 49), 2026-12-11 — [VeeS](https://www.riigiteataja.ee/akt/111072026069); [määrus nr 49](https://www.riigiteataja.ee/akt/127122024024)
+- Mineraal-N on keelatud 15.10–20.03 (VeeS § 158 lg 4). Keeld kehtib seaduse järgi **kõikjal**; tingimuslikkuses kontrollitakse seda KM 2 nõude 1 all (seega toetuse vähendus selle eest on NTA-l). (Varem ⚠ "allikad lahknevad".)
+- Sõnnikuga antav N ≤ 170 kg/ha aastas, sh karjatamine (VeeS § 161 lg 1).
+- Üle 100 kg/ha mineraal-N jagatakse mitmeks andmiseks (KeM määrus nr 45 § 9 lg 4).
+- **Kaitsmata põhjavee ja karstialal** (KeM määrus nr 49 § 3):
   - ≤ 120 kg/ha mineraal-N aastas;
   - talivilja ja mitmeniitelise rohumaa puhul ≤ 80 kg/ha korraga;
   - reoveesetet ei kasutata;
   - ≤ 1,5 loomühikut/ha.
+- ≥ 30% NTA haritavast maast taimkatte all 1.11–31.03, sellest 1/3 võib olla kõrretüü (VeeS § 168 lg 5).
 - Põlluraamatut tuleb pidada.
 - Asub su põld NTA-l? Kontrolli: https://pollupiirangud.ee
 
@@ -714,15 +737,15 @@ Loomade identifitseerimist Eesti KM-nimekirjas ei leitud. Allikas, kui pole mär
 
 ### KM 7–8 – taimekaitsevahendid
 Lühidalt allpool, täpsemalt failis taimekaitse.md.
-- Kasutus käib etiketi ja määruse nr 90 § 4 järgi.
-- Pritsida ei tohi:
+- Kasutus käib etiketi ja määruse nr 90 § 4 järgi (põllumajandusministri 29.11.2011 määrus nr 90, kehtiv RT I, 28.04.2020, 9).
+- Pritsida ei tohi (✅ kontrollitud määrus nr 90 § 4 lg 5, 6, 8, 2026-12-11 — [määrus nr 90](https://www.riigiteataja.ee/akt/128042020009)):
   - tuulega > 4 m/s;
   - temperatuuril > 25 °C;
   - õitsvatel aladel.
-- Taara loputatakse kolm korda.
-- Vajalik on taimekaitsetunnistus.
-- Prits peab läbima kontrolli iga 3 aasta järel.
-- Veekaitsevööndis ja 10 m raadiuses allikatest ja karstist on kasutamine keelatud.
+- Taara loputatakse vähemalt kolm korda (§ 4 lg 3). ✅
+- Vajalik on taimekaitsetunnistus (kehtib 5 aastat, TaimKS § 78² lg 5). ✅ kontrollitud RT I, 24.11.2026, 2
+- Prits peab läbima kontrolli iga 3 aasta järel (TaimKS § 87 lg 1). ✅ kontrollitud RT I, 24.11.2026, 2 — [TaimKS](https://www.riigiteataja.ee/akt/124112026002)
+- Veekaitsevööndis (ilma VeeS § 196 registreeringuta) ja 10 m raadiuses allikatest ja karstist on kasutamine keelatud (VeeS § 119 p 4, § 158 lg 2). ✅ kontrollitud RT I, 11.07.2026, 69
 - Hoiustamisnõuded on taimekaitse.md failis.
 
 ### KM 9–11 – loomade heaolu
@@ -826,8 +849,8 @@ Kehtib ainult siis, kui peetakse loomi.
   - põhimõtte "üks kohapealne kontroll aastas".
   - — [EP Legislative Train](https://www.europarl.europa.eu/legislative-train/spotlight-Simplification%202024-2029/file-common-agricultural-policy-simplification-package)
   - Art 83/84 muudatuste kohaldamise algus pole kinnitatud. ⚠ — [Reg. 2025/2649 art 4](https://boe.es/doue/2025/2649/L00001-00038.pdf)
-- **Eesti määrus nr 68:** muudetakse tagasiulatuvalt alates 1.1.2026 (eelnõu). — [SK_TING](https://adr-docs.karlerss.com/w8EtqO4NhTTB4dSJ2N0gnquYMdsRDcUs/SK_TING.pdf)
-  - ⚠ kontrollimata: vastuvõtmine pole kinnitatud. KM-lisa muudeti REM 28.04.2026 määrusega nr 21.
+- **Eesti määrus nr 68:** muudetud tagasiulatuvalt alates 1.1.2026. — [SK_TING](https://adr-docs.karlerss.com/w8EtqO4NhTTB4dSJ2N0gnquYMdsRDcUs/SK_TING.pdf)
+  - Vastu võetud: muutmismäärus RT I, 06.05.2026, 1; terviktekst RT I, 06.05.2026, 4 (jõust. 09.05.2026). KM-lisa muudeti REM 28.04.2026 määrusega nr 21. ✅ kontrollitud 2026-12-11 — [määrus nr 68](https://www.riigiteataja.ee/akt/106052026004)
 - **HPK 2 ja 9:** neid saab nüüd toetada ökokavadest (art 31 lg 5). — [Reg. 2025/2649](https://boe.es/doue/2025/2649/L00001-00038.pdf)
 - **Taimekaitsevahendite kasutus:** alates 2026. aastast ei kanta seda toetustaotlusele, kuid arvestust tuleb taimekaitseõiguse järgi pidada edasi. — [Euroopa Komisjon 23.01.2026](https://agriculture.ec.europa.eu/media/news/commission-delivers-further-cap-simplification-eur215-million-farmers-and-national-administrations-2026-01-23_en)
 - **2027:**
@@ -841,41 +864,48 @@ Kehtib ainult siis, kui peetakse loomi.
 
 # Väetamine, nitraadi- ja veekaitse, põlluraamat ja e-põlluraamat
 
-Seisuga: 2026-12-10
+Seisuga: 2026-12-11
 
-⚠ Riigi Teataja terviktekste ei saanud otse lugeda. Õigusakti tekst on võetud FAOLEXi koopiatest (osa neist on 2019. aasta algtekstid), ministeeriumi ja PIKK-i esitlustest, METK-ist, PRIA-st ning Riigikontrolli auditist (03.07.2026). Lõplikud numbrid kontrolli kehtivast terviktekstist riigiteataja.ee-s.
+Numbrid on 2026-12-11 võrreldud Riigi Teataja kehtivate terviktekstidega (RT avalik API `public-api/api/v1/akt/{id}/blob-html`). ✅ tähendab, et number on kehtivast tekstist kinnitatud. ⚠ jäi ainult sinna, kus RT tekstist kinnitust ei leitud. Logi: `kontroll-logi-2026-12-11.md` (repo juurkaust).
 
 ## Ülemakt: veeseadus
-**Veeseadus (VeeS, RT I, 22.02.2019, 1)** on selle faili kõigi reeglite ülemakt. Selle alusel kehtivad:
+**Veeseadus (VeeS)** on selle faili kõigi reeglite ülemakt. Kehtiv redaktsioon: **RT I, 11.07.2026, 69**, kehtib alates 01.10.2026 ([akt 111072026069](https://www.riigiteataja.ee/akt/111072026069)). Selle alusel kehtivad:
 - väetamise nõuded (väetised, väetamisplaan, sõnnik);
 - veekaitsevöönd;
 - põlluraamatu pidamise kohustus;
 - nitraaditundlik ala.
 
-Määrused nr 45, nr 59, nr 47 ja VV nr 100 on antud veeseaduse alusel.
-
-⚠ kontrollimata: selle faili numbrid (kg/ha, kuupäevad, meetrid) pärinevad **2019. aasta FAOLEX-i koopiatest** ja 2023. aasta ministeeriumi slaididest, mitte Riigi Teataja kehtivast tekstist. Enne kindla vastuse andmist võrdle neid kehtiva redaktsiooniga aadressil https://www.riigiteataja.ee (otsi "veeseadus" või määruse pealkirja). Kui sul on veebiligipääs, tee seda alati.
+Alamaktid (nr 45, nr 50, nr 52, nr 47, nr 49, nr 18) on antud veeseaduse alusel, vt allpool.
 
 ## Õigusaktid
-- **Veeseadus** (RT I, 22.02.2019, 1), ülemakt. Olulised sätted:
+- **Veeseadus** (kehtiv RT I, 11.07.2026, 69; esmaavaldus RT I, 22.02.2019, 1), ülemakt. Olulised sätted (✅ kontrollitud RT I, 11.07.2026, 69, 2026-12-11):
   - §§ 118–119 veekaitsevöönd;
-  - §§ 157–162 väetised, väetamisplaan ja põlluraamat;
-  - § 168 nitraaditundlik ala.
-  - Allikad: [METK Hea põllumajandustava](https://metk.agri.ee/sites/default/files/documents/2023-09/Hea%20p%C3%B5llumajandustava.pdf); [FAOLEX](https://faolex.fao.org/docs/pdf/est206033.pdf)
-- **Keskkonnaministri 03.10.2019 määrus nr 45** (RT I, 04.10.2019, 4) – väetise kasutamise ja hoidmise nõuded. Sisaldab kultuuride N-maksimume, hoidmise ja aunade nõudeid. — [FAOLEX nr 45](https://faolex.fao.org/docs/pdf/est206042.pdf)
-- **Keskkonnaministri 24.10.2019 määrus nr 59** (RT I, 29.10.2019, 15) – vedelsõnniku laotamise plaan ja väetamisplaan. — [FAOLEX nr 59](https://faolex.fao.org/docs/pdf/est206033.pdf)
-- **Maaeluministri 30.09.2019 määrus nr 73** – sõnniku toitainesisaldus ja hoidla mahu arvutus. Muudatus on tulekul. — [METK](https://metk.agri.ee/sites/default/files/documents/2023-09/Hea%20p%C3%B5llumajandustava.pdf); [PRIA arendusplaan](https://pria.ee/sites/default/files/2026-02/pria-e-polluraamatu-tarkvaraarenduste-plaan.pdf)
-- **Keskkonnaministri 01.10.2019 määrus nr 47** – sügavallapanusõnniku auna ja veekaitsevööndis karjatamise teatis. — [METK](https://metk.agri.ee/sites/default/files/documents/2023-09/Hea%20p%C3%B5llumajandustava.pdf)
-- **Vabariigi Valitsuse 06.12.2019 määrus nr 100** – tegevuspiirangud nitraaditundlikul alal (NTA). — [METK](https://metk.agri.ee/sites/default/files/documents/2023-09/Hea%20p%C3%B5llumajandustava.pdf)
-  - 2026. aasta KM-lisa viitab ka "määrusele nr 49 (2021)". ⚠ kontrollimata: nr 100 ja nr 49 omavaheline seos. — [REM 28.04.2026 nr 21 Lisa 1](https://www.riigiteataja.ee/aktilisa/1060/5202/6001/REM_28042026_m21_Lisa1.pdf)
-- **Määrus nr 68** – tingimuslikkus. Lisa 1 muudeti REM 28.04.2026 määrusega nr 21. KM 1 sisaldab 12 nõuet, KM 2 sisaldab 13 nõuet. — [Lisa 1](https://www.riigiteataja.ee/aktilisa/1060/5202/6001/REM_28042026_m21_Lisa1.pdf)
+  - § 155 põlluraamat;
+  - §§ 158–161 väetise kasutamine, keeluajad, nõlvad, N ja P piirid;
+  - § 162 väetamisplaan;
+  - §§ 164–165 sõnnikuhoidla ja aun;
+  - § 168 nitraaditundlik ala;
+  - §§ 260 ja 262 väärteod.
+  - — [VeeS, RT](https://www.riigiteataja.ee/akt/111072026069)
+- **Keskkonnaministri 03.10.2019 määrus nr 45** "Väetise kasutamise ja hoidmise nõuded …" (RT I, 04.10.2019, 4) – kultuuride N-maksimumid, aunad, silo. ✅ kontrollitud 2026-12-11: muutmata algtekst, kehtib 07.10.2019-st ([akt 104102019004](https://www.riigiteataja.ee/akt/104102019004)). FAOLEX-i 2019 koopia vastab kehtivale tekstile.
+- **Keskkonnaministri 17.11.2021 määrus nr 50** "Väetamisplaanis esitatavate andmete loetelu ja väetamisplaani pidamise kord" (RT I, 19.11.2021, 1; kehtib 22.11.2021-st) – ✅ kontrollitud 2026-12-11 ([akt 119112021001](https://www.riigiteataja.ee/akt/119112021001)).
+  - (Varem: määrus nr 59, 24.10.2019 – **kehtetu alates 21.11.2021**, asendatud nr 50-ga.)
+- **Keskkonnaministri 08.10.2019 määrus nr 52** "Põlluraamatusse kantavate andmete loetelu ja põlluraamatu pidamise kord" (RT I, 10.10.2019, 1; muutmata algtekst) – ✅ kontrollitud 2026-12-11 ([akt 110102019001](https://www.riigiteataja.ee/akt/110102019001)).
+- **Maaeluministri 30.09.2019 määrus nr 73** – sõnniku toitainesisaldus, loomühikud ja hoidla mahu arvutus. Kehtiv redaktsioon lõpeb **28.02.2027**, uus redaktsioon tuleb 01.03.2027 (✅ RT otsing 2026-12-11, [akt 101102019011](https://www.riigiteataja.ee/akt/101102019011)). — [PRIA arendusplaan](https://pria.ee/sites/default/files/2026-02/pria-e-polluraamatu-tarkvaraarenduste-plaan.pdf)
+- **Keskkonnaministri 01.10.2019 määrus nr 47** "Sügavallapanusõnniku auna rajamise teatise andmekoosseis ja esitamise kord" – kehtiv RT I, 05.09.2025, 17 (08.09.2025-st). ✅ kontrollitud 2026-12-11 ([akt 105092025017](https://www.riigiteataja.ee/akt/105092025017)).
+- **Keskkonnaministri 05.11.2021 määrus nr 49** "Nitraaditundliku ala määramine ja põllumajandusliku tegevuse piirangud nitraaditundlikul alal" – kehtiv RT I, 27.12.2024, 24 (01.01.2025-st), alus VeeS § 168 lg 4. ✅ kontrollitud 2026-12-11 ([akt 127122024024](https://www.riigiteataja.ee/akt/127122024024)).
+  - (Varem: Vabariigi Valitsuse samanimeline määrus, kehtis 13.12.2019–30.09.2021, [akt 110122019006](https://www.riigiteataja.ee/akt/110122019006). "VV nr 100" ei kehti; kehtiv NTA-määrus on KeM nr 49.)
+- **Keskkonnaministri 26.04.2019 määrus nr 18** "Maapinna kalde määramise alused põllumassiivi piires ning kaldega ala väetamise erandid" – kehtiv RT I, 27.12.2024, 3 kaudu (01.01.2025-st). ✅ kontrollitud 2026-12-11 ([akt 127122024023](https://www.riigiteataja.ee/akt/127122024023)).
+- **Määrus nr 68** – tingimuslikkus. Kehtiv redaktsioon RT I, 06.05.2026, 4 (09.05.2026-st, tagasiulatuvalt 1.01.2026-st), [akt 106052026004](https://www.riigiteataja.ee/akt/106052026004). Lisa 1 (KM) muudeti REM 28.04.2026 määrusega nr 21. KM 1 sisaldab 12 nõuet, KM 2 sisaldab 13 nõuet. ✅ kontrollitud 2026-12-11 — [Lisa 1 (kehtiv)](https://www.riigiteataja.ee/aktilisa/1060/5202/6004/REM_28042026_m21_Lisa1.pdf)
 
 ## 1. Põlluraamat (üldkohustus) ja e-põlluraamat
 
 ### Üldkohustus (kõik tootjad)
-- Põlluraamatu pidamine on kohustuslik. Seda võib pidada paberil või elektrooniliselt (Veeseadus). — [TaimKS muutmise eelnõu seletuskiri](https://adr-docs.karlerss.com/x2eLJDrqr3F4Icsea40Nl9hyHFgUhlYU/Seletuskiri_.pdf)
-- Kirjeid säilitatakse 10 aastat. Kui maa läheb üle teisele kasutajale, antakse põlluraamat koos põlluga üle. — [Riisenberg (Kliimaministeerium) 2023](https://www.pikk.ee/wp-content/uploads/2023/10/Ann-Riisenberg_2.pdf)
-- Kohustuslik sisu (samast allikast):
+- Põlluraamatu pidamine on kohustuslik igale põllumajandusega tegelevale isikule (VeeS § 155 lg 1). ✅ kontrollitud RT I, 11.07.2026, 69, 2026-12-11 — [VeeS](https://www.riigiteataja.ee/akt/111072026069)
+  - Seda võib pidada paberil või elektrooniliselt. ⚠ kontrollimata: VeeS ega määrus nr 52 vormi ei sätesta (ei keela paberit). — [TaimKS muutmise eelnõu seletuskiri](https://adr-docs.karlerss.com/x2eLJDrqr3F4Icsea40Nl9hyHFgUhlYU/Seletuskiri_.pdf)
+- Kirjeid säilitatakse **10 aastat andmete kandmisest arvates** (VeeS § 155 lg 3; määrus nr 52 § 4 lg 3). Kui põllumassiiv või selle osa läheb üle uuele valdajale, antakse selle osa andmed üle ja uus valdaja jätkab pidamist (VeeS § 155 lg 4). ✅ kontrollitud RT I, 11.07.2026, 69 ja RT I, 10.10.2019, 1, 2026-12-11 — [VeeS](https://www.riigiteataja.ee/akt/111072026069); [määrus nr 52](https://www.riigiteataja.ee/akt/110102019001)
+- **Kirje tähtaeg: tööde andmed kantakse põlluraamatusse 10 kalendripäeva jooksul** töö tegemise või lõpetamise päevast (määrus nr 52 § 4 lg 1). ✅ kontrollitud RT I, 10.10.2019, 1, 2026-12-11 — [määrus nr 52](https://www.riigiteataja.ee/akt/110102019001)
+- Kohustuslik sisu (määrus nr 52 § 3 lg 1, ✅ kontrollitud RT I, 10.10.2019, 1, 2026-12-11; [määrus nr 52](https://www.riigiteataja.ee/akt/110102019001)):
   - pidaja andmed;
   - põllu ID, pind ja kaardiviide;
   - kultuur ja sort;
@@ -907,14 +937,14 @@ Määrused nr 45, nr 59, nr 47 ja VV nr 100 on antud veeseaduse alusel.
   - künd, kultiveerimine ja äestamine.
   - Saak (t/ha) sisestatakse jaotises "Hooaja kultuurid ja saagikus". — [PRIA juhend 2026](https://www.pria.ee/sites/default/files/2026-03/juhend_epr_24032026.pdf)
 - Kui sõnnikuaun on põllul üle 2 kuu, tuleb sellest teatada ka Keskkonnaameti KOTKAS-es. — [PRIA juhend 2026](https://www.pria.ee/sites/default/files/2026-03/juhend_epr_24032026.pdf)
+  - Täpsustus seadusest: üle 2 kuu tohib aunas hoida ainult sügavallapanusõnnikut (kuni 8 kuud) ja teatis tehakse **enne aunastamise algust** (VeeS § 165 lg 1 ja 3). Vt § 3 "Hoidmine ja aunad". ✅ kontrollitud RT I, 11.07.2026, 69, 2026-12-11
 - KSM-i N-bilanss arvutatakse sisestatud andmetest automaatselt alates 2025. aastast. Arvutus tehakse põldudele, mille peakultuur saab N-väetist või seob lämmastikku. Seepärast on tegeliku saagi sisestamine hädavajalik. 2026. aastal on tali- ja suinisu kohta erand, mille sisu pole kirjeldatud ⚠. — [PIKK Toetused 2026](https://www.pikk.ee/wp-content/uploads/2026/04/TOETUSED-2026.pdf)
 
 ### Tähtajad
 - Hooaja N tegevusi saab sisestada ajavahemikul **1.07 (N−1) kuni 9.02 (N+1)**. Pärast 9. veebruari eelmise aasta andmeid enam muuta ei saa. — [PRIA juhend 2026](https://www.pria.ee/sites/default/files/2026-03/juhend_epr_24032026.pdf)
 - PRIA (2024): "10 päeva andmete esitamise nõue kehtib endiselt" ja vastutus on tootjal. — [Veetsmann 2024](https://pikk.ee/wp-content/uploads/2024/03/Evely-Veetsmann_e-PRIA_KSM_infopaev_METK_21112024.pdf)
-  - ⚠ kontrollimata: 10 päeva nõude õiguslik alus ja täpne sõnastus.
-- Taimekaitsevahendi kasutus tuleb kirja panna 30 päeva jooksul. **Alates 1.01.2027** peab kirje olema ainult elektrooniline ja masinloetav (EL rakendusmäärus 2023/564; TaimKS muudatus). — [TaimKS seletuskiri](https://adr-docs.karlerss.com/x2eLJDrqr3F4Icsea40Nl9hyHFgUhlYU/Seletuskiri_.pdf)
-  - ⚠ kontrollimata: kas Riigikogu on TaimKS muudatuse vastu võtnud. Nähtud on ainult eelnõu seletuskirja.
+  - Õiguslik alus: keskkonnaministri määrus nr 52 § 4 lg 1 – **10 kalendripäeva** töö tegemise või lõpetamise päevast. ✅ kontrollitud RT I, 10.10.2019, 1, 2026-12-11 — [määrus nr 52](https://www.riigiteataja.ee/akt/110102019001)
+- Taimekaitsevahendi kasutus: EL rakendusmääruse 2023/564 art 3 järgi kantakse kasutus kirja viivitamata ja kantakse elektroonilisse masinloetavasse vormi hiljemalt **30 päeva** jooksul. TaimKS muudatus on **vastu võetud** (taimekaitseseaduse muutmise seadus, RT I, 24.11.2026, 1, jõust. 04.12.2026): § 78 lg 6 viitab nüüd määruse 1107/2009 art 67-le ja § 111 lg 17 lubab **kuni 1.01.2027** pidada arvestust ka mitte-elektrooniliselt. Seega **alates 1.01.2027 ainult elektrooniliselt**. ✅ kontrollitud RT I, 24.11.2026, 2 (TaimKS terviktekst), 2026-12-11 — [TaimKS](https://www.riigiteataja.ee/akt/124112026002); [EL 2023/564](https://eur-lex.europa.eu/eli/reg_impl/2023/564/oj); [EL 2025/2203](https://eur-lex.europa.eu/eli/reg_impl/2025/2203/oj/eng). Täpsemalt taimekaitse.md § 2.
 
 ### Erasüsteemid (FMIS)
 - PRIA juhend kirjeldab ainult failivahetust:
@@ -932,21 +962,17 @@ Määrused nr 45, nr 59, nr 47 ja VV nr 100 on antud veeseaduse alusel.
 - Sisestatud andmed täidavad ette pindalatoetuse taotluse. — [PRIA juhend 2026](https://www.pria.ee/sites/default/files/2026-03/juhend_epr_24032026.pdf)
 
 ## 2. Väetamisplaan ja mullaproovid
-- **Väetamisplaan** on kohustuslik isikule, kes kasutab **50 ha või rohkem haritavat maad** ja N-sisaldusega väetist (määrus nr 59 § 5).
-  - Sisu (§ 6): kultuur, kavandatud saak, väetise liik ja kogus, N-vajadus.
-  - Plaan koostatakse põllu kaupa (§ 7).
-  - Väetamisplaani võib pidada põlluraamatus.
-  - Andmeid säilitatakse 10 aastat.
-  - — [FAOLEX nr 59](https://faolex.fao.org/docs/pdf/est206033.pdf)
-- Plaan koostatakse igal aastal enne külvi; püsikultuuride puhul enne kasvuperioodi. — [Riisenberg 2023](https://www.pikk.ee/wp-content/uploads/2023/10/Ann-Riisenberg_2.pdf)
-  - Sisaldab: kultuur, kavandatud saak, väetise liik ja kogus, taimedele kättesaadav N, kultuuri N-vajadus, toidunisu kvaliteedilisa, eelkultuuri mõju, sõnniku järelmõju.
+- **Väetamisplaan** on kohustuslik põllumajandusega tegelevale isikule, kes kasutab **50 ha või rohkem haritavat maad** ja N-sisaldusega väetist (VeeS § 162 lg 3; määrus nr 50). Andmeid säilitatakse **10 aastat** (VeeS § 162 lg 4). ✅ kontrollitud RT I, 11.07.2026, 69 ja RT I, 19.11.2021, 1, 2026-12-11 — [VeeS](https://www.riigiteataja.ee/akt/111072026069); [määrus nr 50](https://www.riigiteataja.ee/akt/119112021001)
+  - (Vana viide "määrus nr 59 §§ 5–7" on kehtetu alates 21.11.2021; sisu on üle läinud määrusesse nr 50.)
+  - Plaan koostatakse igal aastal **enne külvi**, püsikultuuride puhul enne kasvuperioodi algust, iga põllu kohta, kuhu N-väetist kavandatakse. Plaani võib pidada põlluraamatus. ✅ kontrollitud määrus nr 50, 2026-12-11
+  - Sisaldab (9 punkti): kultuur, kavandatud saak, väetise liik ja kogus, taimedele kättesaadav N väetises, kultuuri N-vajadus, toidunisu kvaliteedilisa, eelkultuuri mõju, sõnniku järelmõju. ✅ kontrollitud määrus nr 50, 2026-12-11
 - Sama 50 ha lävi kehtib PÕHJAVESI ja PINNAVESI baasnõudena. — [PRIA pindalatoetused 2026](https://www.pria.ee/sites/default/files/2026-04/maaelu-arengu-2023-pindalatoetused_at_2026.pdf)
-- **Vedelsõnniku laotamise plaan** on vajalik, kui laotatakse vähemalt 400 loomühikule vastav kogus. Plaan esitatakse Keskkonnaametile ja kinnitus kehtib kuni 3 aastat. — [FAOLEX nr 59 §§ 2–4](https://faolex.fao.org/docs/pdf/est206033.pdf)
-- **Mullaproovid on üldkohustusena nõutud ainult P-erandi kasutamisel.**
-  - Proov peab olema võetud vähemalt kord viimase 5 aasta jooksul.
+- **Vedelsõnniku laotamise plaan** (≥400 loomühikut, Keskkonnaameti kinnitus kuni 3 aastat) pärines määrusest nr 59 (kehtetu alates 21.11.2021) ja VeeS § 162 lg 1–2 on kehtetud alates 01.10.2021. Kehtivast VeeS-ist ega määrusest nr 50 seda nõuet ei leitud. ⚠ kontrollimata: kas nõue on kaotatud või viidud mujale (küsi Keskkonnaametist). — [VeeS](https://www.riigiteataja.ee/akt/111072026069)
+- **Mullaproovid on üldkohustusena nõutud ainult P-erandi kasutamisel** (VeeS § 161 lg 9).
+  - Proov peab olema võetud ja akrediteeritud laboris analüüsitud vähemalt kord viimase 5 aasta jooksul.
   - Üks proov 5 ha kohta.
-  - Analüüs akrediteeritud laboris, meetod Mehlich 3, Egnér-Riehm või AL.
-  - — [Riisenberg 2023](https://www.pikk.ee/wp-content/uploads/2023/10/Ann-Riisenberg_2.pdf)
+  - ✅ kontrollitud RT I, 11.07.2026, 69, 2026-12-11 — [VeeS](https://www.riigiteataja.ee/akt/111072026069)
+  - Meetod Mehlich 3, Egnér-Riehm või AL. ⚠ kontrollimata RT-s (fosforitarbe klasside määrus nr 74, 30.09.2019, pole loetud). — [Riisenberg 2023](https://www.pikk.ee/wp-content/uploads/2023/10/Ann-Riisenberg_2.pdf)
   - Muid üldisi sagedusnõudeid väljaspool toetusi ei leitud.
 - **KSM-i mullaproovid** tuleb anda akrediteeritud laborisse kohustusaasta 1. detsembriks.
   - ⚠ allikad lahknevad proovitiheduse osas:
@@ -963,77 +989,85 @@ Määrused nr 45, nr 59, nr 47 ja VV nr 100 on antud veeseaduse alusel.
 ## 3. Piirnormid
 
 ### N ja P
-- **Sõnnikuga antav N:** max **170 kg N/ha aastas**, sh karjatamisel. — [Riisenberg 2023](https://www.pikk.ee/wp-content/uploads/2023/10/Ann-Riisenberg_2.pdf)
-- **Sõnnikuga antav P:** max **25 kg P/ha aastas**, 5 aasta keskmisena. — [Riisenberg 2023](https://www.pikk.ee/wp-content/uploads/2023/10/Ann-Riisenberg_2.pdf); [PRIA juhend 2026](https://www.pria.ee/sites/default/files/2026-03/juhend_epr_24032026.pdf)
-  - P-erand on lubatud ainult kehtivate mullaproovidega.
-  - Looduslikku rohumaad ei väetata, välja arvatud karjatamisel jääv sõnnik.
-- Määrus nr 45 (2019 algtekst; ⚠ hilisemad muudatused kontrollimata). — [FAOLEX nr 45](https://faolex.fao.org/docs/pdf/est206042.pdf)
+- **Sõnnikuga antav N:** max **170 kg N/ha aastas** haritava maa kohta, sh karjatamisel maale jääv sõnnik (VeeS § 161 lg 1). ✅ kontrollitud RT I, 11.07.2026, 69, 2026-12-11 — [VeeS](https://www.riigiteataja.ee/akt/111072026069)
+- **Sõnnikuga antav P:** max **25 kg P/ha aastas**, jooksva 5 aasta keskmisena (VeeS § 161 lg 8). ✅ kontrollitud RT I, 11.07.2026, 69, 2026-12-11 — [VeeS](https://www.riigiteataja.ee/akt/111072026069)
+  - P-erand (lg 9): piir ei kehti, kui mulla fosforitarve on kõrge või väga kõrge ja see on tõendatud mullaproovidega (vt § 2). ✅ samas
+  - Looduslikku rohumaad ei väetata, välja arvatud karjatamisel jääv sõnnik. ⚠ kontrollimata RT sõnastuses (VeeS § 161 lg 6 defineerib loodusliku rohumaa). — [Riisenberg 2023](https://www.pikk.ee/wp-content/uploads/2023/10/Ann-Riisenberg_2.pdf)
+- Määrus nr 45 (✅ kontrollitud 2026-12-11: kehtib muutmata algtekst RT I, 04.10.2019, 4 — [akt 104102019004](https://www.riigiteataja.ee/akt/104102019004)):
   - § 9 lg 1: N-kogus ei tohi ületada kavandatud saagi vajadust.
   - § 9 lg 4: **üle 100 kg/ha mineraal-N jagatakse mitmeks andmiseks**.
-  - § 9 lg 3: toidutalinisu kvaliteedilisa on +10, +15 või +20 kg vastavalt saagile 2–4, 5–7 või 8–10 t/ha.
-  - Lisa 1 näited N-maksimumidest (kg N/ha):
+  - § 9 lg 3: toidunisu kvaliteedilisa on kuni +10, +15 või +20 kg vastavalt kavandatud saagile 2–4, 5–7 või 8–10 t/ha.
+  - Lisa 1 N-maksimumid (kg N/ha kavandatud saagi järgi; ✅ kontrollitud [Lisa 1](https://www.riigiteataja.ee/aktilisa/1041/0201/9004/Lisa_1.pdf), 2026-12-11):
 
 | Kultuur | N max |
 |---|---|
-| Suvinisu | 60 kg (2 t/ha) … 210 kg (8 t/ha) |
-| Talinisu, tritikale | 60 kg (2 t/ha) … 220 kg (10 t/ha); sügisel 30 kg |
-| Mais | 150–250 kg |
-| Rohumaa | 200 kg (6 t KA/ha) |
-| Rohumaa, 25–50% liblikõielisi | 60 kg |
-| Rohumaa, <25% liblikõielisi | 120 kg |
+| Suvinisu | 2 t → 60; 3 → 80; 4 → 105; 5 → 130; 6 → 155; 7 → 180; 8 t → 210 |
+| Suvioder | 2 t → 50; 3 → 65; 4 → 85; 5 → 100; 6 → 120; 7 → 150; 8 t → 180 |
+| Kaer | 2 t → 50; 3 → 65; 4 → 80; 5 → 100; 6 → 120; 7 → 145; 8 t → 170 |
+| Talinisu, tritikale | 2 t → 60; 3 → 80; 4 → 95; 5 → 115; 6 → 135; 7 → 160; 8 → 180; 9 → 200; 10 t → 220; lisaks sügisel 30 |
+| Talirukis | 2 t → 55; 3 → 70; 4 → 85; 5 → 105; 6 → 115; 7 → 140; 8 → 165; 9 → 175; 10 t → 190; lisaks sügisel 30 |
+| Talioder | 2 t → 50; 3 → 60; 4 → 80; 5 → 100; 6 → 120; 7 → 145; 8 → 160; 9 → 180; 10 t → 200; lisaks sügisel 30 |
+| **Taliraps, talirüps** | 2 t → 100; 3 → 120; 4 → 140; 5 → 160; 6 t → 180; lisaks sügisel 30 |
+| **Suviraps** | 2 t → 100; 3 → 130; 4 → 150; 5 t → 170 |
+| Hernes, põlduba | 35 |
+| Mais (KA saak) | 6 t → 150; 8 → 200; 10 t → 250 |
+| Rohumaa (6 t KA/ha) | 200 |
+| Rohumaa, 25–50% liblikõielisi | 60 |
+| Rohumaa, <25% liblikõielisi | 120 |
 
-  - Lisa 2, eelkultuuri korrektsioon: liblikõielised −25…−40 kg; teravilja kõrs +20…+30 kg.
-  - Lisa 3, sõnniku järelmõju: tahe sõnnik 10–40 t/ha vähendab N-normi 5…20 kg.
-  - Teiste kultuuride väärtused on Lisas 1. Kui kultuur siin tabelis puudub, ütle, et väärtus pole teada, ja suuna määruse nr 45 Lisa 1 juurde.
+  - Kui kultuur siin tabelis puudub (nt kartul, peet, lina), vaata määruse nr 45 Lisa 1. Kui väärtust ei näe, ütle, et väärtus pole teada.
+  - Lisa 2, eelkultuuri korrektsioon: liblikõielised −25…−40 kg; teravilja kõrs +20…+30 kg. ⚠ väärtusi Lisast 2 ei loetud üle (määruse tekst on muutmata). — [Lisa 2](https://www.riigiteataja.ee/aktilisa/1041/0201/9004/Lisa_2.pdf)
+  - Lisa 3, sõnniku järelmõju: tahe sõnnik 10–40 t/ha vähendab N-normi 5…20 kg. ⚠ väärtusi Lisast 3 ei loetud üle (määruse tekst on muutmata). — [Lisa 3](https://www.riigiteataja.ee/aktilisa/1041/0201/9004/Lisa_3.pdf)
 
 ### Laotamisajad ja mullaolud
-Allikas: [Riisenberg 2023](https://www.pikk.ee/wp-content/uploads/2023/10/Ann-Riisenberg_2.pdf)
-- Mineraalväetist ei anta külmunud, lumega kaetud, üleujutatud ega liigniiskele maale.
-- **Mineraalse N-väetise keeld 15.10–20.03.**
-  - ⚠ allikad lahknevad kehtivusala osas: Riisenberg esitab selle üldise keeluna, PIKK 2025 KM 2 all (NTA).
-- **Vedelsõnnik on keelatud 1.11–20.03.** Keskkonnaamet võib ilmastiku tõttu keelata juba alates 15.10.
-- **Vedelsõnniku paisklaotamine on keelatud 20.09–20.03.**
-- **Poolvedel, tahe ja sügavallapanusõnnik ning muud orgaanilised väetised on keelatud 1.12–20.03.**
-  - Taimikuta põllul viiakse need mulda 24 h jooksul.
-  - Kasvava kultuuriga põllumaal on laotamine lubatud 1.–30.11, kui väetis viiakse mulda 24 h jooksul.
-- **Silomahl ja vadak** (määrus nr 45 § 10). — [FAOLEX nr 45](https://faolex.fao.org/docs/pdf/est206042.pdf)
+Allikas: VeeS §§ 158–159, ✅ kontrollitud RT I, 11.07.2026, 69, 2026-12-11 — [VeeS](https://www.riigiteataja.ee/akt/111072026069)
+- Mineraalväetist ei anta külmunud, lumega kaetud, perioodiliselt üleujutatud ega veega küllastunud maale (§ 158 lg 3).
+- **Mineraalse N-väetise keeld 15.10–20.03** (§ 158 lg 4).
+  - Kehtib **kõikjal Eestis**, mitte ainult NTA-l (seadus ei piira ala). Tingimuslikkuses kontrollitakse seda KM 2 nõude 1 all (VeeS § 158 lg 3–4), KM 1 nõue 6 viitab ainult § 158 lg 3-le. Seega: keeld kehtib kõigile, toetuse vähendus selle eest tuleb KM 2 kaudu NTA-l. ✅ kontrollitud RT I, 11.07.2026, 69 ja [KM-lisa](https://www.riigiteataja.ee/aktilisa/1060/5202/6004/REM_28042026_m21_Lisa1.pdf), 2026-12-11 (varem ⚠ "allikad lahknevad").
+- **Vedelsõnnik on keelatud 1.11–20.03** (§ 159 lg 1). Keskkonnaamet võib ilmastiku tõttu keelata juba alates 15.10 (§ 159 lg 2).
+- **Vedelsõnniku paisklaotamine on keelatud 20.09–20.03** (§ 159 lg 3).
+- **Poolvedel-, tahe- ja sügavallapanusõnnik ning muu orgaaniline väetis on keelatud 1.12–20.03** (§ 159 lg 4); samuti külmunud, lumega kaetud, üleujutatud või veega küllastunud maal.
+  - Kasvavate kultuurideta haritaval maal viiakse sõnnik mulda 24 h jooksul (§ 159 lg 5).
+  - Kasvava kultuuriga haritaval maal on laotamine lubatud 1.–30.11, kui see viiakse mulda 24 h jooksul (§ 159 lg 6).
+- Väetise laotamine lennukilt on keelatud (§ 158 lg 1).
+- **Silomahl ja vadak** (määrus nr 45 § 10, ✅ kontrollitud RT I, 04.10.2019, 4, 2026-12-11). — [määrus nr 45](https://www.riigiteataja.ee/akt/104102019004)
   - Lahjendatakse 1:1.
   - Kogus kuni 30 t/ha aastas.
   - Ei anta lumele ega külmunud, üleujutatud või liigniiskele maale.
   - Kantakse väetamisplaani ja põlluraamatusse.
 
 ### Nõlvad
-Allikas: [Riisenberg 2023](https://www.pikk.ee/wp-content/uploads/2023/10/Ann-Riisenberg_2.pdf)
-- Üle 10% kaldega põllumaad ei väetata.
-  - Erand on võimalik ainult siis, kui järsk ala on ≤1/3 massiivist ja ≤100 m lai ning kauguste nõuded on täidetud (≥100 m õuest jne).
-- 5–10% kaldel on pinnale laotamine keelatud 1.10–20.03.
-- KM 1 (PIKK) sõnastab sama nii: mineraalne P on keelatud üle 10% nõlval ning P-väetis 5–10% nõlval 1.10–20.03. — [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf)
-- ⚠ allikad lahknevad: üle 10% nõlval on Riisenbergi järgi keelatud igasugune väetis, KM 1 kirjelduse (PIKK) järgi ainult mineraalne P.
+Allikas: VeeS § 160 ja KeM määrus nr 18 § 3, ✅ kontrollitud RT I, 11.07.2026, 69 ja RT I, 27.12.2024, 3, 2026-12-11 — [VeeS](https://www.riigiteataja.ee/akt/111072026069); [määrus nr 18](https://www.riigiteataja.ee/akt/127122024023)
+- **Üle 10% kaldega haritaval maal on igasuguse väetise laotamine keelatud** (VeeS § 160 lg 2). Kalle määratakse põllumassiivi kaupa Maa- ja Ruumiameti kaldekaardilt.
+  - Erand (määrus nr 18 § 3 lg 2): laotada võib väljaspool keeluaega, kui **kõik** tingimused on täidetud: järsud alad kokku ≤1/3 massiivist; järsk ala ≤100 m lai; ≥50 m allpool asuvast karstilehtrist; väljaspool kalda piiranguvööndit ega piirne sellega; ≥50 m allpool asuvast avatud eesvoolust või kraavist; ülespoole jääv ala ei piirne veehaarde sanitaarkaitseala ega kaevu hooldusalaga; ülespoole jääv ala on ≥100 m õuealast.
+- **5–10% kaldel on pinnale laotamine keelatud 1.10–20.03** (VeeS § 160 lg 1).
+- Varasem vastuolu on lahendatud: seadus keelab üle 10% nõlval **kõik väetised**. PIKK-i KM 1 kirjeldus ("ainult mineraalne P") oli kitsam kui seadus; KM 1 nõue 7 ja KM 2 nõue 2 viitavad mõlemad VeeS § 160 lg 1–2-le. (Varem ⚠ "allikad lahknevad".) — [KM-lisa](https://www.riigiteataja.ee/aktilisa/1060/5202/6004/REM_28042026_m21_Lisa1.pdf)
 
 ### Kaugused (veekaitsevöönd jm)
-- **Veekaitsevöönd:**
+- **Veekaitsevöönd** (VeeS § 118 lg 2), ✅ kontrollitud RT I, 11.07.2026, 69, 2026-12-11 — [VeeS](https://www.riigiteataja.ee/akt/111072026069):
   - 20 m: Läänemeri, Peipsi, Lämmijärv, Pihkva järv, Võrtsjärv.
-  - 10 m: muud järved, jõed, ojad, allikad, kanalid, eesvoolud.
-  - 1 m: kraavid, mille valgala on <10 km².
-  - — [Riisenberg 2023](https://www.pikk.ee/wp-content/uploads/2023/10/Ann-Riisenberg_2.pdf); [METK](https://metk.agri.ee/sites/default/files/documents/2023-09/Hea%20p%C3%B5llumajandustava.pdf)
-- **Muud kaugused** (samad allikad):
-  - põhjaveehaarde sanitaarkaitseala 30–50 m;
-  - kaevu hooldusala 10 m;
-  - allikast ja karstilehtrist 10 m jooksul ei väetata;
-  - NTA-l asuvate nimetatud oluliste allikate ja karstivormide ümber 50 m.
-- **Veekaitsevööndis on keelatud** (VeeS §§ 118–119), kui Keskkonnaametis pole registreeritud teisiti:
-  - mullaharimine;
-  - väetise ja reoveesette kasutamine;
-  - sõnnikuaun;
-  - keemiline taimekaitse.
-  - — [METK](https://metk.agri.ee/sites/default/files/documents/2023-09/Hea%20p%C3%B5llumajandustava.pdf)
+  - 10 m: muud järved, jõed, ojad, allikad, kanalid, peakraavid ja maaparandussüsteemi avatud eesvooluna kasutatavad vooluveekogud.
+  - 1 m: peakraav või avatud eesvooluna kasutatav kraav, mille valgala on <10 km².
+- **Muud kaugused:**
+  - põhjaveehaarde sanitaarkaitseala 30–50 m; kaevu hooldusala 10 m. ⚠ kontrollimata RT-s (VeeS §§ 151, 154 pole üle loetud). — [Riisenberg 2023](https://www.pikk.ee/wp-content/uploads/2023/10/Ann-Riisenberg_2.pdf)
+  - **Allikal, karstivormil ja karstijärvikul ning 10 m ulatuses** allika veepiirist (karstijärvikul kõrgeima veetaseme joonest) on väetis ja taimekaitsevahend keelatud (VeeS § 158 lg 2). ✅ kontrollitud RT I, 11.07.2026, 69, 2026-12-11
+  - **NTA olulise allika- ja karstiala ümber 50 m** on keelatud muu hulgas väetamine, taimekaitsevahendi kasutamine, sõnniku hoidmine aunas ja reoveesette laotamine (VeeS § 168 lg 3; alade loetelu, 24 ala, KeM määrus nr 49 § 4). ✅ kontrollitud RT I, 11.07.2026, 69 ja RT I, 27.12.2024, 24, 2026-12-11
+- **Veekaitsevööndis on keelatud** (VeeS § 119), ✅ kontrollitud RT I, 11.07.2026, 69, 2026-12-11:
+  - maaharimine, väetise ja reoveesette kasutamine ning sõnnikuhoidla ja -auna paigaldamine (p 3; erandit ei ole);
+  - keemilise taimekaitsevahendi kasutamine **ilma VeeS § 196 lg 1 registreeringuta** (p 4).
+  - (Parandus: varasem sõnastus "kui Keskkonnaametis pole registreeritud teisiti" kehtib ainult taimekaitsevahendile, mitte maaharimisele ega väetisele.)
 - Veekaitsevööndis ei kasvatata N-siduvaid kultuure (VeeS § 118). — [PIKK 2026](https://www.pikk.ee/wp-content/uploads/2026/04/TOETUSED-2026.pdf)
 - HPK 4 puhvertsoonid (1/3/10 m) on failis nouetele-vastavus.md.
 - Täpsed kaugused ja piirangud oma massiivil: https://pollupiirangud.ee (sisesta oma massiivi number).
 
 ### Hoidmine ja aunad
-Allikas: [FAOLEX nr 45](https://faolex.fao.org/docs/pdf/est206042.pdf)
-- **Sõnnikuaun (§ 4):**
+Allikas: VeeS §§ 164–165 ja määrus nr 45 §§ 4–7, ✅ kontrollitud RT I, 11.07.2026, 69 ja RT I, 04.10.2019, 4, 2026-12-11 — [VeeS](https://www.riigiteataja.ee/akt/111072026069); [määrus nr 45](https://www.riigiteataja.ee/akt/104102019004)
+- **Auna hoidmise ajad (VeeS § 165):**
+  - Haritaval maal võib enne laotamist aunas hoida ainult tahe- ja sügavallapanusõnnikut, **kuni 2 kuud**, ühe kasvuperioodi laotuskoguse ulatuses (lg 1).
+  - **Sügavallapanusõnnikut kuni 8 kuud**, kui Keskkonnaametit on enne aunastamise algust teavitatud keskkonnaotsuste infosüsteemi (KOTKAS) kaudu (lg 3; teatise sisu määrus nr 47).
+  - **Tahe- ja sügavallapanusõnniku aunastamine on keelatud 1.11–31.12** (lg 4). (Uus punkt; varasemas failis puudus.)
+  - Sõnnikuaun ≥50 m veekogust, kaevust ja karstilehtrist; mitte drenaažitoru kohal (lg 5).
+- **Sõnnikuaun (määrus nr 45 § 4):**
   - Paikneb tasasel maal, ≥50 m kaugusel veekogust, kaevust ja karstilehtrist.
   - Ei tohi olla drenaažitoru kohal, kaitsmata põhjaveega, liigniiskel ega üleujutataval alal.
   - Samas kohas ei tohi olla kaks aastat järjest.
@@ -1046,23 +1080,22 @@ Allikas: [FAOLEX nr 45](https://faolex.fao.org/docs/pdf/est206042.pdf)
   - niiskuskindlas pakendis või vettpidaval alusel;
   - väljaspool kaitsevööndeid;
   - kuni ühe hooaja kogus.
-- Sõnnikuhoidla peab mahutama 8 kuu sõnniku, kui loomühikuid on üle 5 (KM 1). — [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf)
+- Sõnnikuhoidla on kohustuslik, kui loomühikuid on üle 5, ja see peab mahutama vähemalt **8 kuu** sõnniku (VeeS § 164 lg 1–2). ✅ kontrollitud RT I, 11.07.2026, 69, 2026-12-11
 - **Teatamine:**
-  - Üle 2 kuu seisvast aunast teatatakse KOTKAS-es. — [PRIA juhend 2026](https://www.pria.ee/sites/default/files/2026-03/juhend_epr_24032026.pdf)
-  - Sügavallapanusõnniku auna teatis tehakse määruse nr 47 järgi. — [METK](https://metk.agri.ee/sites/default/files/documents/2023-09/Hea%20p%C3%B5llumajandustava.pdf)
+  - Üle 2 kuu tohib aunas hoida ainult sügavallapanusõnnikut ja sellest teatatakse **enne aunastamise algust** KOTKAS-es (VeeS § 165 lg 3; määrus nr 47 § 2). Tahesõnnikut üle 2 kuu aunas hoida ei tohi. ✅ kontrollitud RT I, 05.09.2025, 17, 2026-12-11 — [määrus nr 47](https://www.riigiteataja.ee/akt/105092025017) (Täpsustus: varem "üle 2 kuu seisvast aunast teatatakse", PRIA juhend.)
   - 2026 muudatus: sõnniku laotamisest saab Keskkonnaametit KOTKAS-e kaudu teavitada samal päeval (varem 14 päeva ette). — [PIKK 2026](https://www.pikk.ee/wp-content/uploads/2026/04/PINDALA-JA-LOOMATOETUSED-2026.pdf)
 
 ### Nitraaditundlik ala (NTA: Pandivere ja Adavere-Põltsamaa)
-- **VeeS § 168 ja VV määrus nr 100:**
-  - Kaitsmata põhjaveega (kate ≤2 m) ja karstialal on mineraal-N **≤120 kg/ha aastas**.
+- **VeeS § 168 ja keskkonnaministri 05.11.2021 määrus nr 49 § 3** (✅ kontrollitud RT I, 11.07.2026, 69 ja RT I, 27.12.2024, 24, 2026-12-11 — [VeeS](https://www.riigiteataja.ee/akt/111072026069); [määrus nr 49](https://www.riigiteataja.ee/akt/127122024024)):
+  - Kaitsmata põhjaveega (pinnakate ≤2 m) ja karstialal on mineraal-N **≤120 kg/ha aastas** (määrus nr 49 § 3).
   - Talivilja ja mitmeniitelise rohumaa puhul ≤80 kg/ha korraga.
-  - ≤1,5 loomühikut/ha.
+  - ≤1,5 loomühikut põllumajandusmaa ha kohta.
   - Reoveesetet ei kasutata.
-  - ≥30% põllumaast on taimkatte all 1.11–31.03, millest 1/3 võib olla kõrs.
-  - — [METK](https://metk.agri.ee/sites/default/files/documents/2023-09/Hea%20p%C3%B5llumajandustava.pdf); [Riisenberg 2023](https://www.pikk.ee/wp-content/uploads/2023/10/Ann-Riisenberg_2.pdf)
-  - ⚠ allikad lahknevad:
-    - METK nimetab § 168 raamistikus ka "keskmiselt 100 kg/ha". Mõlema allika järgi kehtib praktikas 120 kg/ha (määrus nr 100).
-    - Pole selge, kas NTA piirangud on praegu VV määruses nr 100 või "määruses nr 49 (2021)".
+  - ≥30% NTA haritavast maast on taimkatte all 1.11–31.03, millest 1/3 võib olla kõrretüü (VeeS § 168 lg 5–6; taimkate = talivili, taliraps/-rüps, mitmeaastased kultuurid jms).
+  - NTA = Pandivere ja Adavere-Põltsamaa (määrus nr 49 § 2).
+  - Lahendatud vastuolud:
+    - "Keskmiselt 100 kg/ha" on VeeS § 168 lg 1 volitusnormi lagi ("võib piirata … aasta keskmise koguseni 100 kg"); tegelik kehtiv piir on määruse nr 49 § 3 järgi **120 kg/ha aastas**. (Varem ⚠ "allikad lahknevad".)
+    - Kehtiv NTA-määrus on **KeM nr 49 (2021)**, mitte VV nr 100. VV samanimeline määrus kehtis 13.12.2019–30.09.2021. VeeS § 168 lg 4 annab volituse nüüd ministrile.
 - KSM-i baasnõue on sama: kaitsmata põhjaveega ja karstialal ≤120 kg mineraal-N/ha aastas. — [PRIA KSM 2026](https://www.pria.ee/toetused/keskkonnasobraliku-majandamise-toetus-2026)
 - NTA põhjavee nitraadisisaldus tõusis 30,2 mg/l-lt (2016–2019) 33,6 mg/l-ni (2020–2023). NTA tegevuskava 2025–2028 võeti vastu 08.04.2025. — [Riigikontroll 2026](https://www.riigikontroll.ee/sites/default/files/documents/2026-07/KA_80168_Riigi%20tegevus%20p%C3%B5hjavee%20kaitsmisel_03.07.2026.pdf)
 - Kas su põld on NTA-l või kaitsmata põhjaveega alal, kontrolli siin: https://pollupiirangud.ee
@@ -1079,7 +1112,10 @@ Allikas: [FAOLEX nr 45](https://faolex.fao.org/docs/pdf/est206042.pdf)
   - pritsimine veekaitsevööndis.
   - Kõige sagedasem rikkumine üldse on püsirohumaa kündmine. — [PIKK 2026](https://www.pikk.ee/wp-content/uploads/2026/04/TOETUSED-2026.pdf)
 - Keskkonnaamet kontrollib peamiselt vorminõudeid. — [Riigikontroll 2026](https://www.riigikontroll.ee/sites/default/files/documents/2026-07/KA_80168_Riigi%20tegevus%20p%C3%B5hjavee%20kaitsmisel_03.07.2026.pdf)
-- ⚠ Veeseaduse väärteotrahvide summasid ei leitud.
+- **Veeseaduse väärteotrahvid** (maksimumid), ✅ kontrollitud RT I, 11.07.2026, 69, 2026-12-11 — [VeeS](https://www.riigiteataja.ee/akt/111072026069):
+  - § 262, põllumajandusliku tegevuse keskkonnanõuete rikkumine (sh väetamise ja sõnniku nõuded): füüsiline isik kuni **200 trahviühikut**, juriidiline isik kuni **200 000 €**.
+  - § 260, veekaitsevööndi, sanitaarkaitseala jm tegevuspiirangute rikkumine: füüsiline isik kuni **300 trahviühikut**, juriidiline isik kuni **300 000 €**.
+  - Trahviühik on **8 €** (KarS § 47 lg 1, RT I, 29.06.2024, 1, jõust. 01.01.2025), st 200 TÜ = 1600 €, 300 TÜ = 2400 €. ✅ kontrollitud 2026-12-11 — [KarS](https://www.riigiteataja.ee/akt/109072026028)
 
 ## 5. Muudatused 2025–2027
 - **2025:**
@@ -1092,8 +1128,8 @@ Allikas: [FAOLEX nr 45](https://faolex.fao.org/docs/pdf/est206042.pdf)
   - Aianduses alla 0,30 ha mikroelemente ei nõuta.
   - — [PIKK 2026](https://www.pikk.ee/wp-content/uploads/2026/04/TOETUSED-2026.pdf)
 - **2027:**
-  - Taimekaitse kirjed peavad olema ainult elektroonilised (1.01.2027, ⚠ TaimKS muudatuse vastuvõtmine kontrollimata).
-  - Määruse nr 73 sõnnikumuudatus.
+  - Taimekaitse kirjed peavad olema ainult elektroonilised (1.01.2027). ✅ TaimKS muudatus vastu võetud: RT I, 24.11.2026, 1 (§ 111 lg 17), kontrollitud 2026-12-11.
+  - Määruse nr 73 sõnnikumuudatus: kehtiv redaktsioon lõpeb 28.02.2027, uus kehtib 01.03.2027-st (✅ RT otsing 2026-12-11).
   - E-põlluraamatu kõigile kohustuslikuks muutmise analüüs.
 - **Hiljemalt 2028. aasta alguseks:** Veeseaduse muudatus. Vaadatakse üle väetamise reeglid (võimalik N-bilansi nõue), sõnniku laotamise piirangud ja hoidlamahud. — [Riigikontroll 2026](https://www.riigikontroll.ee/sites/default/files/documents/2026-07/KA_80168_Riigi%20tegevus%20p%C3%B5hjavee%20kaitsmisel_03.07.2026.pdf)
 - ⚠ Uusi numbrilisi piire (kuupäevi, kg/ha), mis jõustuksid 2027. aastal, ei leitud.
@@ -1104,9 +1140,9 @@ Allikas: [FAOLEX nr 45](https://faolex.fao.org/docs/pdf/est206042.pdf)
 
 # Taimekaitse: tunnistus, prits, arvestus, puhvrid, pritsimistingimused, hoiustamine, ITK, KSM piirangud, trahvid
 
-Seisuga: 2026-12-10
+Seisuga: 2026-12-11
 
-⚠ Taimekaitseseadus (TaimKS) on loetud FAOLEX-i koopiast. See vastab 01.07.2023 kehtima hakanud redaktsioonile (RT I, 27.09.2023, 12). Hilisemaid muudatusi ei saanud välistada. Kontrolli kehtivat teksti: https://www.riigiteataja.ee/akt/TaimKS. — [TaimKS, FAOLEX](https://faolex.fao.org/docs/pdf/est111175.pdf)
+Taimekaitseseaduse (TaimKS) numbrid on 2026-12-11 võrreldud Riigi Teataja kehtiva terviktekstiga **RT I, 24.11.2026, 2** (kehtib 04.12.2026–31.05.2027; [akt 124112026002](https://www.riigiteataja.ee/akt/124112026002)). Viimane muudatus: taimekaitseseaduse muutmise seadus, vastu võetud 28.10.2026, RT I, 24.11.2026, 1. Järgmine redaktsioon jõustub **01.06.2027** ([akt 124112026003](https://www.riigiteataja.ee/akt/124112026003), sisu pole loetud ⚠). Pritsimistingimused on kontrollitud põllumajandusministri 29.11.2011 määrusest nr 90 (kehtiv RT I, 28.04.2020, 9; [akt 128042020009](https://www.riigiteataja.ee/akt/128042020009)). Logi: `kontroll-logi-2026-12-11.md`. Sätted, mille juures ✅ märget pole, on endiselt loetud [FAOLEX-i 2023 koopiast](https://faolex.fao.org/docs/pdf/est111175.pdf) ja neid RT-ga üle ei võrreldud.
 
 Seaduses endas ei ole doose, ooteaegu, kasutuskordi ega SPe-puhvreid. Need on kirjas **toote loas ja etiketil (PTA register)**. Seadus ainult viitab neile.
 
@@ -1114,11 +1150,11 @@ Seaduses endas ei ole doose, ooteaegu, kasutuskordi ega SPe-puhvreid. Need on ki
 - **Taimekaitsetunnistus**
   - § 78² lg 1: tunnistus peab olema turustajal, professionaalsel kasutajal ja nõustajal.
   - lg 2: tunnistusega võib osta ja kasutada kõiki vahendeid peale väga mürgiste.
-  - lg 5: tunnistuse annab välja PTA ja see "kehtib viis aastat".
+  - lg 5: tunnistuse annab välja PTA ja "Taimekaitsetunnistus kehtib viis aastat." ✅ kontrollitud RT I, 24.11.2026, 2, 2026-12-11 — [TaimKS](https://www.riigiteataja.ee/akt/124112026002)
   - lg 6: korduvate rikkumiste korral võib PTA tunnistuse kehtetuks tunnistada.
   - — [TaimKS, FAOLEX](https://faolex.fao.org/docs/pdf/est111175.pdf)
 - **Täienduskoolitus**
-  - § 79 lg 3: tunnistuse pikendamiseks läbitakse täienduskoolitus **3 kuud enne** tunnistuse kehtivuse lõppu. — [TaimKS, FAOLEX](https://faolex.fao.org/docs/pdf/est111175.pdf)
+  - § 79 lg 3: uue tunnistuse taotlemisel läbitakse täienduskoolitus **3 kuud enne** tunnistuse kehtivuse lõppu. ✅ kontrollitud RT I, 24.11.2026, 2, 2026-12-11 — [TaimKS](https://www.riigiteataja.ee/akt/124112026002)
   - Koolituse maht, kasutaja:
     - esmane koolitus 16 h;
     - täienduskoolitus 8 h.
@@ -1127,19 +1163,21 @@ Seaduses endas ei ole doose, ooteaegu, kasutuskordi ega SPe-puhvreid. Need on ki
 - **Pritsi tehniline kontroll**
   - § 87 lg 1: kasutuses olev prits läbib korralise tehnilise kontrolli **iga 3 aasta järel**.
     - Erand: käsi- ja seljapritsid.
-    - Puhastus- ja udutusseadmed läbivad kontrolli iga 5 aasta järel.
+    - Puhastusseade ja udutaja läbivad kontrolli iga 5 aasta järel.
+    - ✅ kontrollitud RT I, 24.11.2026, 2, 2026-12-11 — [TaimKS](https://www.riigiteataja.ee/akt/124112026002)
   - lg 3²: kontrolli eest maksab omanik või kasutaja.
+  - Kontrolli kord: põllumajandusministri määrus "Taimekaitseseadme korralise tehnilise kontrolli kord" (kehtiv alates 01.07.2025, [akt 111062025002](https://www.riigiteataja.ee/akt/111062025002)).
   - — [TaimKS, FAOLEX](https://faolex.fao.org/docs/pdf/est111175.pdf)
 - **Pritsi seisukord**
   - § 84: prits ei tohi õigel kasutamisel ohustada inimest ega keskkonda.
   - Kasutaja kontrollib pritsi tööd regulaarselt ja reguleerib seda.
-  - Täpsemad nõuded on põllumajandusministri 20.04.2006 määruses nr 49.
+  - Täpsemad nõuded on põllumajandusministri 20.04.2006 määruses nr 49. ⚠ kontrollimata: RT otsing leidis kehtiva akti "Taimekaitseseadme kasutamise, puhastamise, hooldamise ning hoidmise ohutusnõuded" (kehtiv alates 19.12.2023, [akt 116122023004](https://www.riigiteataja.ee/akt/116122023004)); kas see on sama nr 49 uus redaktsioon, pole kontrollitud.
   - — [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf)
 - **Kasutamine loa ja etiketi järgi**
   - § 78 lg 1: vahendit kasutatakse ainult loa ja etiketi tingimustel ning hea taimekaitsetava järgi.
-  - § 78 lg 7: **õhust pritsimine on keelatud**.
+  - § 78 lg 7: **"Taimekaitsevahendit on keelatud kasutada lennukilt ja helikopterilt."** ✅ kontrollitud RT I, 24.11.2026, 2, 2026-12-11 — [TaimKS](https://www.riigiteataja.ee/akt/124112026002)
   - — [TaimKS, FAOLEX](https://faolex.fao.org/docs/pdf/est111175.pdf)
-  - Tingimuslikkuse KM 7–8 nõue 1 viitab ka maaeluministri määruse nr 90 § 4-le. ⚠ kontrollimata: määruse täispealkiri. — [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf)
+  - Tingimuslikkuse KM 7–8 nõue 1 viitab ka määruse nr 90 § 4-le. Määrus: **põllumajandusministri 29.11.2011 määrus nr 90 "Taimekaitsevahendi kasutamise ja hoiukoha täpsemad nõuded"**, kehtiv RT I, 28.04.2020, 9. ✅ kontrollitud 2026-12-11 — [määrus nr 90](https://www.riigiteataja.ee/akt/128042020009)
   - Kasutada tohib ainult loa saanud ja Eesti registrisse kantud vahendeid. — [Tegevuskava 2019–2023](https://faolex.fao.org/docs/pdf/est193568EST.pdf)
 - **Paralleelkaubandus**
   - § 68²: teises liikmesriigis lubatud vahendi, mis on identne Eestis lubatud vahendiga, võib turule tuua paralleelkaubanduse loaga (määrus 1107/2009 art 52 lg 4).
@@ -1151,14 +1189,16 @@ Seaduses endas ei ole doose, ooteaegu, kasutuskordi ega SPe-puhvreid. Need on ki
   - — [TaimKS, FAOLEX](https://faolex.fao.org/docs/pdf/est111175.pdf)
 
 ## 2. Kasutamise arvestus
-- § 78 lg 6: kes kasutab taimekaitsevahendit majandustegevuses, peab kasutuse üle arvestust. Kirja pannakse:
-  - **vahendi nimi**;
-  - **kasutamise kuupäev**;
-  - **kulunorm**;
-  - **pind**;
-  - **kultuur**.
-  - Teenuse puhul lisatakse ka teenuse saaja andmed.
-  - — [TaimKS, FAOLEX](https://faolex.fao.org/docs/pdf/est111175.pdf)
+- **§ 78 lg 6 (kehtiv alates 04.12.2026):** "Professionaalne kasutaja peab kasutatud taimekaitsevahendite üle arvestust" määruse (EÜ) nr 1107/2009 artikli 67 kohaselt. Kui taimekaitsevahendi kasutamise teenus tellitakse, peab teenuse saaja lisaks arvestust teenuse osutajate üle. ✅ kontrollitud RT I, 24.11.2026, 2, 2026-12-11 — [TaimKS](https://www.riigiteataja.ee/akt/124112026002)
+  - (Muudetud: FAOLEX 2023 sõnastus loetles väljad seaduses endas; nüüd tulevad väljad EL õigusest.)
+  - Väljad EL määruse 1107/2009 art 67 lg 1 ja rakendusmääruse 2023/564 lisa järgi:
+    - kasutusviis;
+    - **toote nimi ja loa number**;
+    - **kasutamise aeg** (kuupäev);
+    - **doos** (kulunorm);
+    - **töödeldud ala asukoht ja pindala**;
+    - **kultuur** või kasutuskoht.
+  - — [EL 2023/564](https://eur-lex.europa.eu/eli/reg_impl/2023/564/oj); [EL 1107/2009 art 67](https://www.legislation.gov.uk/eur/2009/1107/article/67/data.html)
 - **E-põlluraamat (PRIA juhend 24.03.2026, p 6.3.5)**
   - Väljad:
     - pind;
@@ -1174,39 +1214,41 @@ Seaduses endas ei ole doose, ooteaegu, kasutuskordi ega SPe-puhvreid. Need on ki
   - Taimekaitsevahendite ja biotsiidide kasutuse arvestust hoitakse "sobiva aja jooksul" ja see peab olema järelevalvele kättesaadav.
   - Jäägid peavad vastama määrusele 396/2005.
   - — [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf)
-- **Alates 1.01.2027**
-  - Kasutus pannakse kirja 30 päeva jooksul.
-  - Kirje on ainult elektrooniline ja masinloetav (EL rakendusmäärus 2023/564; TaimKS muudatus).
-  - ⚠ kontrollimata: nähtud on ainult eelnõu seletuskirja, vastuvõtmine pole kinnitatud.
-  - — [TaimKS seletuskiri](https://adr-docs.karlerss.com/x2eLJDrqr3F4Icsea40Nl9hyHFgUhlYU/Seletuskiri_.pdf)
+- **Alates 1.01.2027: ainult elektrooniline arvestus**
+  - TaimKS muudatus on **vastu võetud**: taimekaitseseaduse muutmise seadus (Riigikogu 28.10.2026, RT I, 24.11.2026, 1, jõust. 04.12.2026). Uus § 111 lg 17: "Professionaalne kasutaja võib kuni 2027. aasta 1. jaanuarini pidada kasutatud taimekaitsevahendite üle arvestust ka muul viisil kui elektrooniliselt." ✅ kontrollitud RT I, 24.11.2026, 2, 2026-12-11 — [TaimKS](https://www.riigiteataja.ee/akt/124112026002) (varem ⚠ "ainult eelnõu")
+  - Kirje tehakse viivitamata. Kui see pole algselt elektrooniline, kantakse see elektroonilisse masinloetavasse vormi **hiljemalt 30 päeva jooksul** kasutamisest (EL 2023/564 art 3; Eesti seadus lühemat tähtaega ei sätesta). EL 2025/2203 lubas liikmesriigil 1.01.2027 eelnevaid kasutusi mitte üle kanda – Eesti kasutas seda § 111 lg 17-ga. ✅ kontrollitud 2026-12-11 — [EL 2023/564](https://eur-lex.europa.eu/eli/reg_impl/2023/564/oj); [EL 2025/2203](https://eur-lex.europa.eu/eli/reg_impl/2025/2203/oj/eng)
+  - Järelevalve nõudmisel tuleb andmed anda viivitamata; kui 30 päeva pole veel möödas, siis elektrooniliselt enne selle lõppu või 10 tööpäeva jooksul (kumb varem) (EL 2023/564 art 4).
+  - Põlluraamatus peavad taimekaitse andmed olema ka VeeS-i põlluraamatu korra järgi (määrus nr 52: 10 kalendripäeva). Praktikas kehtib rangem: kanna kirje 10 päeva jooksul. (järeldus)
 - **Toetustaotlus**
   - Alates 2026. aastast ei pea kasutust toetustaotlusele kandma.
   - Arvestuskohustus jääb alles.
   - — [Euroopa Komisjon 23.01.2026](https://agriculture.ec.europa.eu/media/news/commission-delivers-further-cap-simplification-eur215-million-farmers-and-national-administrations-2026-01-23_en)
-- **Kontrollimata**
-  - ⚠ kontrollimata: kirjete tegemise seaduslik tähtaeg (nt "X päeva jooksul") ja säilitamise aeg. Sageli nimetatud 3 aastat ei ole kinnitatud.
+- **Säilitamine**
+  - Professionaalne kasutaja säilitab arvestust **vähemalt 3 aastat** (EL 1107/2009 art 67 lg 1, millele TaimKS § 78 lg 6 viitab). ✅ kontrollitud 2026-12-11 — [EL 1107/2009 art 67](https://www.legislation.gov.uk/eur/2009/1107/article/67/data.html) (varem ⚠ "3 aastat ei ole kinnitatud")
+  - Kui kirjed on põlluraamatus, kehtib põlluraamatu säilitamise aeg **10 aastat** (VeeS § 155 lg 3). ✅ kontrollitud RT I, 11.07.2026, 69 — [VeeS](https://www.riigiteataja.ee/akt/111072026069)
+  - Väga mürgise vahendi kasutamise protokolli säilitatakse 5 aastat (TaimKS § 79¹ lg 6). ✅ kontrollitud RT I, 24.11.2026, 2
 
 ## 3. Puhvertsoonid ja asukohapiirangud
 > **AI-le:** kui küsimus puudutab konkreetset põldu, massiivi, veekogu, kraavi, allikat, kaevu, karsti, NTA-d või etiketi asukohapiirangut, anna üldreegel koos allikaga ja lisa üks rida: "Kontrolli oma massiivi täpsed piirangud: https://pollupiirangud.ee". Kaugusi ise ei arvuta.
 
 - **Veekaitsevöönd** (KM 7–8 nõue 5; VeeS § 118 lg 2)
-  - Keemiline taimekaitsevahend on keelatud, kui etikett ei nõua suuremat puhvrit. Erand on seotud VeeS § 196 lg 1-ga.
-  - Vööndi laiused:
+  - Keemilise taimekaitsevahendi kasutamine veekaitsevööndis on keelatud **ilma VeeS § 196 lg 1 registreeringuta** (VeeS § 119 p 4). Kui etiketi puhver on suurem, kehtib etikett. ✅ kontrollitud RT I, 11.07.2026, 69, 2026-12-11
+  - Vööndi laiused (VeeS § 118 lg 2), ✅ kontrollitud RT I, 11.07.2026, 69, 2026-12-11:
     - **20 m**: Läänemeri, Võrtsjärv, Lämmijärv, Peipsi, Pihkva järv;
-    - **10 m**: muud järved, veehoidlad, jõed, ojad ja sarnased veekogud;
-    - **1 m**: kraav, mille valgala on <10 km².
-  - — [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf)
+    - **10 m**: muud järved, jõed, ojad, allikad, kanalid, peakraavid ja avatud eesvooluna kasutatavad vooluveekogud;
+    - **1 m**: peakraav või eesvoolukraav, mille valgala on <10 km².
+  - — [VeeS](https://www.riigiteataja.ee/akt/111072026069); [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf)
 - **Allikad ja karst**
-  - Taimekaitsevahend on keelatud **10 m** raadiuses allikast, karstilehtrist ja karstijärvest.
-  - Nitraaditundlikul alal on keeluala **50 m**.
-  - — [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf); [Tegevuskava 2019–2023](https://faolex.fao.org/docs/pdf/est193568EST.pdf)
-- **HPK 4**
+  - Taimekaitsevahend ja väetis on keelatud allikal, karstivormil ja karstijärvikul ning **10 m** ulatuses (VeeS § 158 lg 2). ✅ kontrollitud RT I, 11.07.2026, 69, 2026-12-11
+  - Nitraaditundlikul alal on **oluliste allika- ja karstialade** (24 nimetatud ala, KeM määrus nr 49 § 4) ümber keeluala **50 m** (VeeS § 168 lg 3). Täpsustus: 50 m ei kehti iga NTA allika kohta, vaid nimetatud alade kohta. ✅ kontrollitud RT I, 11.07.2026, 69 ja RT I, 27.12.2024, 24, 2026-12-11
+  - — [VeeS](https://www.riigiteataja.ee/akt/111072026069); [määrus nr 49](https://www.riigiteataja.ee/akt/127122024024)
+- **HPK 4** (määrus nr 68 § 4 lg 1), ✅ kontrollitud RT I, 06.05.2026, 4, 2026-12-11 — [määrus nr 68](https://www.riigiteataja.ee/akt/106052026004)
   - Väetis ja taimekaitsevahend on keelatud:
-    - **1 m** kraavist (valgala <10 km²);
-    - **3 m**, kui kalle on ≥10%;
-    - **10 m** jõest, ojast, kanalist ja eesvoolust.
-  - Kontrollib Keskkonnaamet.
-  - — [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf)
+    - **1 m** peakraavist või eesvoolukraavist (valgala <10 km²);
+    - **3 m** samast, kui maapinna kalle on ≥10%;
+    - **10 m** jõest, ojast, kanalist ning peakraavist või eesvoolukraavist, mille valgala on >10 km².
+  - Laius arvestatakse VeeS § 118 lg 3–4 lähtejoonest.
+  - Kontrollib Keskkonnaamet. — [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf)
 - **Veehaare**
   - Lahust ei valmistata veehaarde sanitaarkaitsealal ega hooldusalal.
   - — [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf)
@@ -1228,11 +1270,11 @@ Seaduses endas ei ole doose, ooteaegu, kasutuskordi ega SPe-puhvreid. Need on ki
   - ⚠ kontrollimata: puhvrid elamute ja puurkaevude suhtes.
 
 ## 4. Pritsimistingimused ja mesilased
-- **Ohutu kasutuse reeglid (KM 7–8 nõue 1)**
-  - p 5: pritsimine on keelatud, kui tuul on **üle 4 m/s**, välja arvatud siis, kui pritsi juhend lubab rohkem.
-  - p 6: pritsimine on keelatud, kui õhutemperatuur on **üle 25 °C**.
-  - p 7: **"Taimekaitsevahendit on keelatud pritsida alal, millel on õitsvaid taimi"**, kui etikett ei luba kasutada õitsemise ja mesilaste lennu ajal.
-  - p 2: pritsitakse ainult töökorras pritsiga ning vahendit mõõdetakse selleks märgistatud mõõtevahendiga.
+- **Ohutu kasutuse reeglid (KM 7–8 nõue 1; määrus nr 90 § 4)**, ✅ kontrollitud RT I, 28.04.2020, 9, 2026-12-11 — [määrus nr 90](https://www.riigiteataja.ee/akt/128042020009)
+  - lg 5: pritsimine on keelatud, kui tuul on **üle 4 m/s**, välja arvatud siis, kui pritsi juhend lubab rohkem.
+  - lg 6: pritsimine on keelatud, kui õhutemperatuur on **üle 25 °C**. Jääklahus lahjendatakse ja laotatakse põllule.
+  - lg 8: **"Taimekaitsevahendit on keelatud pritsida alal, millel on õitsvaid taimi"**, kui etikett ei luba kasutada õitsemise ja mesilaste lennu ajal. (Parandus: varem "p 7"; § 4 lg 7 on kehtetu.)
+  - lg 2: pritsitakse ainult töökorras pritsiga ning töölahus valmistatakse selleks ette nähtud ja märgistatud mõõtevahendiga.
   - — [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf)
 - **Õitsvate taimede keeld**
   - Keeld kehtib ka põllu ja selle servade õitsvatele umbrohtudele ning herbitsiididele (järeldus).
@@ -1245,10 +1287,10 @@ Seaduses endas ei ole doose, ooteaegu, kasutuskordi ega SPe-puhvreid. Need on ki
 
 ## 5. Integreeritud taimekaitse (ITK)
 - ITK põhimõtted on professionaalsele kasutajale kohustuslikud alates 2014. aastast.
-- Tingimused on maaeluministri 05.11.2013 määruses nr 62.
+- Tingimused on põllumajandusministri määruses nr 62 "Integreeritud taimekaitse põhimõtete rakendamise tingimused ja viis" (kehtib 01.01.2014-st). RT viide: [akt 107112013006](https://www.riigiteataja.ee/akt/107112013006) (parandus: varem oletatud 105112013006). ✅ RT otsing 2026-12-11
 - — [Tegevuskava 2019–2023](https://faolex.fao.org/docs/pdf/est193568EST.pdf)
 - § 78 lg 3–4 annab ITK aluse. — [TaimKS, FAOLEX](https://faolex.fao.org/docs/pdf/est111175.pdf)
-- ⚠ kontrollimata: määruse nr 62 RT viide (tõenäoliselt riigiteataja.ee/akt/105112013006) ja kas ITK kohta nõutakse kirjalikke tõendeid.
+- ⚠ kontrollimata: kas ITK kohta nõutakse kirjalikke tõendeid (määruse sisu pole loetud).
 
 ## 6. Glüfosaat ja toimeained (KSM)
 - **Üldine reegel**
@@ -1288,7 +1330,7 @@ Seaduses endas ei ole doose, ooteaegu, kasutuskordi ega SPe-puhvreid. Need on ki
   - Ruumis on tulekustuti ja nähtaval kohal hädaabinumber 112.
   - — [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf)
 - **Tühi pakend ja jäägid**
-  - Tühja pakendit loputatakse **vähemalt 3 korda** ja loputusvesi valatakse pritsipaaki (nõue 1 p 3).
+  - Tühja pakendit loputatakse **vähemalt 3 korda** puhta veega ja loputusvesi valatakse pritsipaaki (määrus nr 90 § 4 lg 3). ✅ kontrollitud RT I, 28.04.2020, 9, 2026-12-11 — [määrus nr 90](https://www.riigiteataja.ee/akt/128042020009)
   - Jäätmeid käideldakse jäätmeseaduse ja pakendiseaduse järgi (nõue 6; TaimKS § 78 lg 8).
   - KM 7–8 kokkuvõte lisab: jääklahus lahjendatakse ja laotatakse põllule.
   - — [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf)
@@ -1300,20 +1342,19 @@ Seaduses endas ei ole doose, ooteaegu, kasutuskordi ega SPe-puhvreid. Need on ki
   - PTA võib peatada nõuetele mittevastava vahendiga töödeldud toodangu (§ 88 lg 7).
   - Kohtuvälise menetleja on PTA (§ 102).
   - — [TaimKS, FAOLEX](https://faolex.fao.org/docs/pdf/est111175.pdf)
-- **Trahvid (maksimumid, FAOLEX 2023 versioon)**
+- **Trahvid (maksimumid)**, ✅ kontrollitud RT I, 24.11.2026, 2, 2026-12-11 — [TaimKS](https://www.riigiteataja.ee/akt/124112026002)
   - § 99, kasutus- ja turustusnõuete rikkumine, mis ohustab tervist või keskkonda:
-    - füüsiline isik kuni **300 trahviühikut**;
+    - füüsiline isik kuni **300 trahviühikut** (= 2400 €);
     - juriidiline isik kuni **32 000 €**.
   - § 99¹, pakend ja märgistus: 300 trahviühikut või 8400 €.
   - § 100², väga mürgised vahendid: 300 trahviühikut või 3200 €.
-  - § 101: vahendi võib konfiskeerida.
-  - ⚠ kontrollimata: trahviühiku väärtus.
-  - — [TaimKS, FAOLEX](https://faolex.fao.org/docs/pdf/est111175.pdf)
+  - § 101: vahendi võib konfiskeerida. (FAOLEX 2023, RT-ga üle võrdlemata.)
+  - Trahviühik on **8 €** (KarS § 47 lg 1; RT I, 29.06.2024, 1, jõust. 01.01.2025). ✅ kontrollitud 2026-12-11 — [KarS](https://www.riigiteataja.ee/akt/109072026028) (varem ⚠ "trahviühiku väärtus kontrollimata")
 - **Tingimuslikkus KM 7–8**
   - Nõuded:
     - nõue 1 – kasutus ja etikett;
     - nõue 2 – tunnistus;
-    - nõue 3 – pritsi kontroll iga 3 aasta järel;
+    - nõue 3 – pritsi kontroll iga 3 aasta järel (✅ TaimKS § 87 lg 1, RT I, 24.11.2026, 2);
     - nõue 4 – pritsi ohutus;
     - nõue 5 – veekaitse;
     - nõue 6 – jäätmed;
@@ -1337,9 +1378,228 @@ Seaduses endas ei ole doose, ooteaegu, kasutuskordi ega SPe-puhvreid. Need on ki
   - — [PRIA e-PR juhend](https://www.pria.ee/sites/default/files/2026-03/juhend_epr_24032026.pdf)
 - **Õiguslik alus**
   - Registri põhimäärus on maaeluministri määrus nr 26 (2019). Registrit käsitleb TaimKS § 80.
+  - Kehtiv "Taimekaitsevahendite registri põhimäärus" (maaeluminister): redaktsioon kehtib 06.10.2025–31.01.2027, uus redaktsioon tuleb 01.02.2027 ([akt 103102025011](https://www.riigiteataja.ee/akt/103102025011); ✅ RT otsing 2026-12-11; sisu pole loetud).
   - — [UNEP LEAP](https://leap.unep.org/en/countries/ee/national-legislation/regulation-no26-2019-statute-register-plant-protection-products); [TaimKS, FAOLEX](https://faolex.fao.org/docs/pdf/est111175.pdf)
 - **Kontrollimata**
   - ⚠ kontrollimata: avaandmete URL, formaat ja väljad (doos, kasutuskorrad, ooteaeg, SPe). Otsi PTA veebist (pta.agri.ee) ja avaandmed.eesti.ee-st.
+
+---
+
+<!-- fail: references/seeme.md -->
+
+# Seeme: sertifitseeritud seeme (KSM), MAHE seeme, talus toodetud seeme ja talukülvi tasu, seemne müük ja puhtimine, sordid
+
+Seisuga: 2026-12-11
+
+Kehtib taotlusaasta 2026 kohta, kui pole märgitud teisiti. Märgised: "⚠ kontrollimata" = allikas puudub, on vana koopia või sekundaarne; "⚠ allikad lahknevad" = allikad ütlevad erinevalt.
+
+**Seaduse nimi.** Seemne reeglid on **taimede paljundamise ja sordikaitse seaduses (TPSKS)**. Eraldi "seemne ja taimse paljundusmaterjali seadust" ei ole. TPSKS-i loetud versioonid on [RT I, 27.09.2023, 5](https://www.riigiteataja.ee/public-api/api/v1/akt/127092023005/blob-html) (kehtis 1.07.2023–31.12.2024) ja [FAOLEX-i koopia](https://faolex.fao.org/docs/pdf/est98586.pdf) (kehtiv alates 1.01.2025). ⚠ Kehtivat 2026. aasta redaktsiooni pole Riigi Teatajast loetud.
+
+## 1. KSM ja sertifitseeritud seeme
+
+**Nõue.** KSM-i taotleja peab teravilja külvipinnal kasutama **kokku vähemalt 15% sertifitseeritud teraviljaseemet**. — [KSM määrus nr 75 § 13](https://www.riigiteataja.ee/public-api/api/v1/akt/127032025007/blob-html); [PRIA KSM 2026](https://www.pria.ee/toetused/keskkonnasobraliku-majandamise-toetus-2026)
+- Arvesse läheb **eelmise aasta sügisene ja kohustusaasta kevadine** teraviljakülv. 2026. aastal tähendab see sügis 2025 + kevad 2026 külve. — [PRIA KSM 2026](https://www.pria.ee/toetused/keskkonnasobraliku-majandamise-toetus-2026); [PRIA ökokavade AT 2026, p 3.4.4.4](https://pria.ee/sites/default/files/2026-05/okokavade-at-2026_1.pdf)
+- PRIA hindamismaatriks nimetab seda **põhitegevuse nõudeks 7**. — [KSM hindamismaatriksid](https://www.pria.ee/sites/default/files/2025-08/ksm-toetuse-nouete-hindamismaatriksid.pdf)
+
+**Mis läheb arvesse ja mis mitte.** — [KSM määrus nr 75 § 13](https://www.riigiteataja.ee/public-api/api/v1/akt/127032025007/blob-html); [PRIA KSM 2026](https://www.pria.ee/toetused/keskkonnasobraliku-majandamise-toetus-2026)
+- Ainult **teravili**. Raps, hernes, põlduba jt ei lähe arvesse ei teravilja pinna ega sertifitseeritud seemne hulka.
+- **Mais ja sorgo** ei lähe arvesse: nende pinda ei loeta teravilja pinna hulka ja nende seemet ei loeta sertifitseeritud teraviljaseemne hulka.
+- **Segud:** ainult teraviljadest koosnev segu läheb arvesse. Teravilja ja muu kultuuri segu (nt kaer + hernes) ei lähe arvesse.
+- **Ühel põllul ei tohi** külvata nii sertifitseeritud kui ka sertifitseerimata seemet. Erand: sertifitseerimata seeme allakülvina.
+- **Ikaldumine:** uut kultuuri ei pea külvama. Ikaldunud põld, mis külvati sertifitseeritud seemnega, läheb nõude täitmisel arvesse, kui sertifikaadi dokumendid ja põlluraamat on olemas. — [PRIA ökokavade AT 2026](https://pria.ee/sites/default/files/2026-05/okokavade-at-2026_1.pdf)
+
+**Arvutus (lihtsalt):**
+> sertifitseeritud seemnega külvatud teravilja ha ÷ kogu teravilja külvipind (sügis + kevad, ilma maisi, sorgo ja segudeta) × 100 ≥ 15%
+
+**Seemne kategooriad.** Teraviljaseemne kategooriad on supereliit (SE), eliit (E), sertifitseeritud (C), sertifitseeritud 1. põlvkond (C1) ja 2. põlvkond (C2). Etiketi värv: eliit valge, C ja C1 sinine, C2 punane. — [PM määrus nr 55 § 4, § 18, WIPO koopia 2013](https://www.wipo.int/wipolex/edocs/lexdocs/laws/et/ee/ee044et.pdf)
+- ⚠ kontrollimata: kas KSM-is loeb ka eliit- ja supereliitseeme (need on samuti ametlikult sertifitseeritud). Allikad ütlevad ainult "sertifitseeritud teraviljaseeme" ja "seemnepartii sertifitseerimist tõendav etikett". Kindlasti lähevad arvesse C, C1 ja C2. Kahtluse korral küsi PRIA-st.
+- ⚠ Määruse nr 55 tekst on 2013. aasta WIPO koopiast, mitte kehtivast Riigi Teatajast.
+
+**Tõend.** — [KSM määrus nr 75 § 13 lg 5](https://www.riigiteataja.ee/public-api/api/v1/akt/127032025007/blob-html); [PRIA ökokavade AT 2026](https://pria.ee/sites/default/files/2026-05/okokavade-at-2026_1.pdf); [PIKK Toetused 2026](https://www.pikk.ee/wp-content/uploads/2026/04/TOETUSED-2026.pdf)
+- Tõend on **seemnepartii sertifitseerimise etikett** (müügipakendilt, kotisilt) **või ostudokument** (arve).
+- Tõend peab olema **kogu kohustusaasta jooksul kohapeal** kontrollimiseks olemas. PRIA-le ei saadeta seda ette, tähtaega (nt 15.06) KSM-is ei ole.
+- Kohapealses kontrollis näitad ühte: kas etiketid või ostudokumendi.
+- Kui midagi takistab nõude täitmist, teata PRIA-le.
+- Kui kaua silte pärast kohustusaastat hoida, allikates ei leitud. ⚠ kontrollimata. Soovitus: hoia koos põlluraamatuga (põlluraamatut hoitakse 10 aastat, vt vaetamine-polluraamat.md).
+
+**Kontroll ja vähendus.** — [KSM hindamismaatriksid](https://www.pria.ee/sites/default/files/2025-08/ksm-toetuse-nouete-hindamismaatriksid.pdf)
+- Ulatus = protsent, mis jääb 15%-st puudu. Raskus ja püsivus on mõlemad koefitsiendiga 1,0.
+- **Esmasel rikkumisel on vähendus kuni 15% toetussummast.** Korduval rikkumisel korrutatakse vähendus 2-ga, iga järgmise korraga kordaja kasvab.
+- Parandamine: puuduvat saab korvata alles järgmisel sügisel või kevadel sertifitseeritud seemnega külvates.
+- ⚠ 2026. aasta maatriks on PRIA lehel ainult .docx-failina ([link](https://www.pria.ee/sites/default/files/2026-04/ksm-toetuse-nouete-hindamismaatriksid_2.docx)) ja seda ei õnnestunud lugeda. Numbrid on 2025. aasta maatriksist.
+
+## 2. TVK ja MAHE seemnetingimused
+
+**TVK (tera- ja kaunvilja otsetoetus).**
+- PRIA 2026 juhendi TVK osas **ei ole seemne nõuet** (sertifitseeritud seemet ega külvinormi ei nõuta). Nõutav on ≥5,00 ha toetusõiguslikke kultuure, makstakse kuni 100 ha eest. — [PRIA otsetoetuste AT 2026, lk 30–31](https://pria.ee/sites/default/files/2026-05/otsetoetuste-at-2026_1.pdf)
+- **Raps ei ole TVK kultuuride nimekirjas.** Nimekirjas on tali- ja suviteraviljad, rukis, mais, sorgo, tatar, kaunviljad (nt põldhernes) ja segud. — [PRIA otsetoetuste AT 2026, lk 30–31](https://pria.ee/sites/default/files/2026-05/otsetoetuste-at-2026_1.pdf)
+- ⚠ kontrollimata: määruse nr 72 teksti pole Riigi Teatajast loetud. Juhendi järgi seemne nõuet pole.
+
+**MAHE: mahe-seemne eest +20%.** — [PRIA MAHE 2026](https://pria.ee/toetused/mahepollumajandusliku-taimekasvatuse-toetus-ja-mahepollumajandusliku-loomakasvatuse-toetus-2026); [PIKK Toetused 2026](https://www.pikk.ee/wp-content/uploads/2026/04/TOETUSED-2026.pdf)
+- Põllule, mis on külvatud **mahe- või üleminekuaja sertifitseeritud seemnega** või **mahe heterogeense paljundusmaterjaliga**, makstakse **20% kõrgemat ühikumäära**.
+- Sama kehtib mahe- või üleminekuaja sertifitseeritud seemnekartuli kohta.
+- Mitmeaastasel kultuuril makstakse lisa ainult külvi- või istutusaastal.
+- **Allakülv (uus 2026):** kui mahe sertifitseeritud seemet kasutatakse allakülvina, tõuseb põhikultuuri määr. See kehtib ainult siis, kui põhikultuur ise pole sellest seemnest kasvatatud. Lisad ei liitu: maksimum on 20%.
+- Taotlusel märgitakse see e-PRIA taotluse punktis 2.2.1 ("Jah"). — [PRIA ökokavade AT 2026, lk 47](https://pria.ee/sites/default/files/2026-05/okokavade-at-2026_1.pdf)
+- ⚠ kontrollimata: mis dokumendiga +20% tõendatakse (etikett, arve) ja kas on tähtaeg. Allikates seda ei leitud. Hoia etiketid ja arved alles.
+
+**KSM ja mahe.** KSM-is on 15% sertifitseeritud seemne nõue kõigil KSM-i taotlejatel. Mahetootjal on liblikõieliste nõue 20% (see pole seemne nõue). — [KSM määrus nr 75](https://www.riigiteataja.ee/public-api/api/v1/akt/127032025007/blob-html)
+
+**SORT (kohalikud sordid).** Põllukultuuridel on nõutav sertifitseeritud seeme. Algsed seemnepakendi etiketid tuleb viia PRIA maakonnakontorisse **15.06.2026-ks**. Taotlusel tuleb märkida külvatud seemne kogus. — [PIKK Toetused 2026](https://www.pikk.ee/wp-content/uploads/2026/04/TOETUSED-2026.pdf)
+
+**ÖKO.** Kui ökoalale tuleb talivili, ei tohi aasta jooksul kasutada taimekaitsevahendeid, **sh puhitud seemet**. — [PIKK Toetused 2026](https://www.pikk.ee/wp-content/uploads/2026/04/TOETUSED-2026.pdf)
+
+**SKT (seemnekartul), lühidalt.** Vaja ≥0,30 ha. Sort peab olema sordilehel või EL-i ühises sordilehes ja seeme nõuetekohaselt sertifitseeritud (PTA). — [PRIA otsetoetuste AT 2026, lk 31–32](https://pria.ee/sites/default/files/2026-05/otsetoetuste-at-2026_1.pdf)
+
+## 3. Talus toodetud seeme ja talukülvi tasu
+
+Ametlik nimi on **oma tarbeks toodetud seeme (OTS)**. Rahvakeeles talukülv.
+
+**Põhimõte.** Kaitsealuse sordi paljundamine on sordiomaniku õigus. Erandina võib põllumees kaitsealuse sordi seemet kasvatada ja oma ettevõttes külvata ilma litsentsilepinguta, aga ta peab sordiomanikule maksma **õiglast tasu**. — [TPSKS § 36](https://faolex.fao.org/docs/pdf/est98586.pdf); [Seemneliit, sordikaitse](https://seemneliit.ee/sordikaitse/)
+- **Hübriidsortidel ja sünteetilistel sortidel erandit ei ole.** Nende seemet ise paljundada ei tohi. — [TPSKS § 36 lg 2](https://faolex.fao.org/docs/pdf/est98586.pdf)
+- Tasu kaasneb ainult **kaitsealuse sordi** puhul. Kaitseta sordi (nt sordikaitse lõppenud) oma seemne eest tasu ei maksta. — [Seemneliidu liikmeõiguste aruanne 2024](https://adr-docs.karlerss.com/D4wMZDT8HgK6S0sIftWVRUEBRpJRmZPf/Lisa_2_Liikmeoiguste_teostamisest_MTUs_Seemneliit_2024_aruanne.pdf). Sordi kaitse staatust vaata [sordiregistrist](https://portaal.agri.ee/avalik/#/sort).
+- Seemne turustamise nõuded (sertifitseerimine) oma tarbeks toodetud seemnele ei kehti. — [TPSKS § 1 lg 2 p 1](https://www.riigiteataja.ee/public-api/api/v1/akt/127092023005/blob-html)
+
+**Millised liigid.** Erand kehtib ainult nendele liikidele (nimekirja kehtestab minister, TPSKS § 36 lg 4): — [Seemneliit, sordikaitse](https://seemneliit.ee/sordikaitse/)
+- teravili: kaer, oder, rukis, tritikale, nisu;
+- õli- ja kiukultuurid: **raps**, rüps, lina;
+- kartul;
+- söödakultuurid: kikerhernes, kollane lupiin, lutsern, põldhernes, põlduba, suvivikk.
+- ⚠ kontrollimata: ministri määruse (liikide loetelu) RT viidet ei leitud. Nimekiri on Seemneliidu lehelt.
+
+**Väiketootja.** — [TPSKS § 36 lg 2–3](https://faolex.fao.org/docs/pdf/est98586.pdf); [Seemneliit, sordikaitse](https://seemneliit.ee/sordikaitse/)
+- Väikeses mahus kasvatamine = kasvatatakse maal, kust saaks **kuni 92 tonni teravilja** (kartulil kuni 185 tonni). Üle 5 aasta kasutuses olevat rohumaad põllumaa hulka ei arvestata.
+- Väiketootja **ei pea tasu maksma**, aga peab pidama arvestust ja andma sordiomanikule või tema esindajale teavet seemne koguste kohta **10 päeva jooksul** pärast nõuetekohast päringut (§ 36 lg 7).
+- ⚠ kontrollimata: kuidas täpselt 92 tonni arvestada (pind × tavasaak või tegelik saak). Täpsusta Seemneliidust.
+
+**Tasu.** — [TPSKS § 36 lg 5–6, § 36¹](https://faolex.fao.org/docs/pdf/est98586.pdf)
+- Tasu tuleb maksta **hiljemalt kasutusaastale järgneva aasta 30. juuniks**. 2026. aasta külvide eest seega **30.06.2027**-ks.
+- Tasu peab olema selgelt väiksem kui sertifitseeritud seemne litsentsitasu. Kokkuleppe puudumisel võib sordiomanik nõuda kuni poolt litsentsitasust.
+- Sordiomanikul on õigus saada (ise või kolmanda isiku kaudu) teavet, mida on vaja tasu arvutamiseks.
+
+**Määrad 2025 (Seemneliit, lisandub käibemaks):** — [Seemneliit, OTS määrad](https://seemneliit.ee/maarad/)
+| Kultuur | €/ha |
+|---|---|
+| Tera- ja kaunvili | 3,00 |
+| Raps jm õlikultuurid | 5,80 |
+| Kartul | 25,60 |
+| Lutsern | 3,50 |
+- ⚠ 2026. aasta määrasid pole avaldatud (lehel on 2025 määrad).
+
+**Kes kogub ja kuidas deklareerida.**
+- **MTÜ Eesti Seemneliit** on sordiesindajate volitusel tasude vahendaja. — [Seemneliit, sordikaitse](https://seemneliit.ee/sordikaitse/); [Seemneliidu liikmeõiguste aruanne 2024](https://adr-docs.karlerss.com/D4wMZDT8HgK6S0sIftWVRUEBRpJRmZPf/Lisa_2_Liikmeoiguste_teostamisest_MTUs_Seemneliit_2024_aruanne.pdf)
+- Deklaratsioon: [seemneliit.ee/deklaratsioonivorm](https://seemneliit.ee/deklaratsioonivorm/). Kontakt: seemneliit@seemneliit.ee.
+- Seemneliidu aastaring: kevadel lepingud sordiesindajatega, **suvi–sügis deklaratsioonide kogumine**, detsembris tasude väljamaks sordiesindajatele. — [Mölder, PIKK 2024](https://www.pikk.ee/wp-content/uploads/2024/03/Christel-Molder-pdf.pdf)
+- ⚠ kontrollimata: Seemneliidu deklaratsiooni täpset tähtaega allikates ei leitud. Seaduse järgi on maksmise viimane päev 30.06 järgmisel aastal.
+
+**Karistus.** TPSKS-is eraldi väärtegu OTS-tasu maksmata jätmise eest ei leitud. Sordiomanik saab nõuda tasu tsiviilkorras. ⚠ kontrollimata. — [TPSKS, FAOLEX](https://faolex.fao.org/docs/pdf/est98586.pdf)
+
+**Mahe.** Mahetootja võib külvata ka oma mahe-talus toodetud seemet (OTS). — [PTA mahe seeme](https://pta.agri.ee/pollumehele-ja-maaomanikule/mahepollumajandus/seeme-ja-paljundusmaterjal)
+
+## 4. Seemne müük ja puhtimine
+
+**Oma seemet naabrile müüa ega anda ei tohi (külviseemnena).**
+- **Turustamine** on seemne pakkumine, müügiks hoidmine ja üleandmine, **nii tasu eest kui ka tasuta**. — [PTA seemned](https://pta.agri.ee/pollumehele-ja-maaomanikule/taimekasvatus/seemned)
+- Sordilehte võetud sordi turustatav seeme **peab olema sertifitseeritud**. — [PTA seemned](https://pta.agri.ee/pollumehele-ja-maaomanikule/taimekasvatus/seemned); [PM määrus nr 55 § 23](https://www.wipo.int/wipolex/edocs/lexdocs/laws/et/ee/ee044et.pdf)
+- Talus toodetud seemne erand kehtib ainult **oma ettevõttes** kasutamiseks. — [Seemneliit, sordikaitse](https://seemneliit.ee/sordikaitse/)
+- Vilja võib müüa söödaks või toiduks, aga mitte külviseemneks (järeldus ülaltoodud reeglitest).
+- **Trahv** nõuetele mittevastava seemne turustamise eest: kuni 300 trahviühikut, juriidilisele isikule kuni 32 000 €. Menetleja on PTA. — [TPSKS § 124, § 130](https://faolex.fao.org/docs/pdf/est98586.pdf)
+- Väikeste koguste turustamiseks on eraldi määrus ("Seemne ja taimse paljundusmaterjali aasta jooksul turustada lubatud väikesed kogused"). ⚠ sisu pole loetud. — [PTA seemned](https://pta.agri.ee/pollumehele-ja-maaomanikule/taimekasvatus/seemned)
+- **2027+ (EL):** uus EL-i taimse paljundusmaterjali määrus (PRM). Parlament ja nõukogu jõudsid kokkuleppele 15.06.2026. Põllumeeste vaheline vahetus oleks lubatud **ainult natuuras, väikestes kogustes ja kohapeal**. Määrus pole veel vastu võetud. See hakkab kehtima eeldatavasti 4 aastat pärast jõustumist. Praegu kehtivad vanad reeglid. — [EP Legislative Train](https://www.europarl.europa.eu/legislative-train/theme-a-european-green-deal/file-revision-of-legislation-on-seeds-plant-and-forest-reproductive-material); [Euroseeds 18.06.2026](https://euroseeds.eu/news/euroseeds-welcomes-political-agreement-on-the-new-eu-seed-law/)
+
+**Seemne tootmine müügiks.**
+- Kes tegeleb seemne tootmise, töötlemise, säilitamise või turustamisega, on **seemne tarnija** ja peab enne alustamist esitama PTA-le majandustegevusteate (TPSKS § 63). Seemne pakendaja esitab teate enne esimest pakendamist (TPSKS § 95). — [TPSKS, FAOLEX](https://faolex.fao.org/docs/pdf/est98586.pdf); [PTA seemned](https://pta.agri.ee/pollumehele-ja-maaomanikule/taimekasvatus/seemned)
+- Seemnepõllu põldtunnustamise taotlus PTA kliendiportaalis: **talirapsil ja -rüpsil 15.05, muudel kultuuridel 31.05**. Proovivõtu tasu teraviljal, õlikultuuril ja kaunviljal 100 € proov (+75 € iga lisaproov). — [PTA seemned](https://pta.agri.ee/pollumehele-ja-maaomanikule/taimekasvatus/seemned)
+
+**Seemne puhastamine ja puhtimine teenusena (sh mobiilne).**
+- Kui töötlemine (puhastamine, pakendamine) on **turustamise eesmärgil**, on see seemne tootmine ja vajab PTA-le teadet. — [TPSKS § 62–63, FAOLEX](https://faolex.fao.org/docs/pdf/est98586.pdf)
+- ⚠ kontrollimata: eraldi reeglit selle kohta, kui teenusepakkuja puhastab või puhtib põllumehe **enda** seemet tema enda külviks, allikates ei leitud. Seeme jääb põllumehe omaks, kaitsealuse sordi puhul kehtib OTS-tasu (vt § 3).
+
+**Puhitud seeme.**
+- Müüdava seemne keemiline töötlemine märgitakse **etiketile ja pakendile** (või pakendi sisse). Kui kasutati taimekaitsevahendit, peab etiketil olema vahendi nimi, toimeaine, ohulaused ja loa riskimaandamise meetmed. — [PM määrus nr 55 § 17 lg 7, WIPO koopia 2013](https://www.wipo.int/wipolex/edocs/lexdocs/laws/et/ee/ee044et.pdf); [PTA seemned](https://pta.agri.ee/pollumehele-ja-maaomanikule/taimekasvatus/seemned)
+- Puhtimiseks kasuta ainult **puhist, millel on Eestis luba sellele kultuurile** (vaata PTA taimekaitsevahendite registrist ja etiketilt). METK-i 2026 suunised loetlevad lubatud puhiseid, nt suvirapsile Scenic Gold (fungitsiid). — [METK suviraps 2026](https://metk.agri.ee/sites/default/files/documents/2026-03/Suvirapsi%20suunis_26.pdf); [METK kaer 2026](https://metk.agri.ee/sites/default/files/documents/2026-03/Kaer%20suunis_26.pdf)
+- ⚠ kontrollimata: TaimKS-is ei leitud puhtimise kohta eraldi sätet. Puhise kasutamisele kehtivad taimekaitsevahendi üldreeglid (taimekaitsetunnistus, arvestus), vt taimekaitse.md.
+- ⚠ kontrollimata: kas puhitud seemne toimeaine loeb KSM-i reegli "sama toimeaine kuni 2× aastas" hulka. Allikates ei leitud.
+
+**Neonikotinoidid.** — [Euroopa Komisjon, neonikotinoidid](https://food.ec.europa.eu/plants/pesticides/approval-active-substances-safeners-and-synergists/renewal-approval/neonicotinoids_en)
+- Imidaklopriid, klotianidiin ja tiametoksaam: kõik **välikasutused on keelatud** (määrused (EL) 2018/783, 2018/784, 2018/785). Kasutada võib ainult püsikasvuhoones. Nende heakskiit on lõppenud (2019–2020).
+- See hõlmab ka nende toimeainetega **puhitud seemet** (piirang alates 2013, määrus 485/2013).
+- Tiaklopriidi heakskiit võeti tagasi 3.02.2020.
+- **Erakorralisi lube** puhitud seemnele enam anda ei saa (Euroopa Kohtu otsus 19.01.2023, C-162/21). Eesti andis rapsile selliseid lube veel 2017. aastal. — [EFSA 21.06.2018](https://www.efsa.europa.eu/et/press/news/180621)
+- Atseetamipriid on lubatud kuni 28.02.2033 (pritsimiseks, mitte puhisena).
+
+## 5. Sordid ja sordileht
+
+- **Sordileht** on Eesti nimekiri sortidest, mille seemet tohib sertifitseerida ja turustada. Seda peab **PTA** (sordi üksus), kes peab ka sordiregistrit ja annab sordikaitset. — [PTA sordid](https://pta.agri.ee/pollumehele-ja-maaomanikule/taimekasvatus/sordid); [TPSKS § 24](https://faolex.fao.org/docs/pdf/est98586.pdf)
+- Turustada tohib ainult **Eesti sordilehel või EL-i ühises sordilehes** oleva sordi seemet. — [PM määrus nr 55 § 23](https://www.wipo.int/wipolex/edocs/lexdocs/laws/et/ee/ee044et.pdf)
+- Kus vaadata:
+  - Eesti sordileht: [pta.agri.ee/node/200](https://pta.agri.ee/node/200);
+  - sordiregister (ka kaitse staatus): [portaal.agri.ee/avalik/#/sort](https://portaal.agri.ee/avalik/#/sort);
+  - EL-i ühine sordileht: Euroopa Komisjoni sordiandmebaas (link "plant_variety_catalogues_databases" on [PTA sortide lehel](https://pta.agri.ee/pollumehele-ja-maaomanikule/taimekasvatus/sordid)). ⚠ täpset URL-i pole kontrollitud;
+  - EL-i sordikaitse: [CPVO otsing](https://online.plantvarieties.eu/publicSearch).
+  - Uued sordid avaldatakse väljaandes "Sordilehe ja sordikaitse teataja" (2026: nr 1–3). — [PTA sordid](https://pta.agri.ee/pollumehele-ja-maaomanikule/taimekasvatus/sordid)
+- Mahe heterogeenset materjali võib toota ja turustada, kui see on EL-i mahemääruse (EL) 2018/848 alusel teavitatud. Andmed avaldatakse sordilehes. — [TPSKS § 24 lg 6–7, FAOLEX](https://faolex.fao.org/docs/pdf/est98586.pdf)
+- Säilitussortide seemne turustamise kogused 2026: regionaal- ja põllumajandusministri 2.12.2025 määrus nr 97. — [RT I, 09.12.2025, 2](https://www.riigiteataja.ee/public-api/api/v1/akt/109122025002/blob-html)
+
+## 6. Mahe-seeme
+
+Allikas kogu alajaotusele, kui pole märgitud teisiti: [PTA mahe seeme ja paljundusmaterjal](https://pta.agri.ee/pollumehele-ja-maaomanikule/mahepollumajandus/seeme-ja-paljundusmaterjal)
+
+**Kohustus.** Mahetootja peab külvama:
+- andmebaasis olevat **mahe- või üleminekuaja sertifitseeritud** seemet; või
+- **oma mahetalus toodetud** seemet (OTS).
+- Erand alustajale: oma tavaseemet võib kasutada ainult **esimesel üleminekuaastal**. Teisest aastast alates enam mitte.
+
+**Andmebaas.** PTA "Taimse paljundusmaterjali (k.a külviseeme) andmebaas" on Exceli fail: [andmebaas .xlsx (09.2026)](https://pta.agri.ee/sites/default/files/documents/2026-09/Taimse%20paljundusmaterjali%20andmebaas_Database%20of%20plant%20reproductive%20material.xlsx). Müüja lisab sinna partii (number, kultuur, sort, kogus, müüja kontakt) e-kirjaga PTA-le.
+
+**Erand (luba tavaseemne kasutamiseks).**
+- Luba antakse ainult **keemiliselt töötlemata (puhtimata) sertifitseeritud** tavaseemne jaoks. Sertifitseerimata töötlemata seemet võib kasutada ainult liikidel, mida ei sertifitseerita (nt koriander).
+- **Üksikluba** antakse, kui:
+  - liigi sorti andmebaasis pole;
+  - tarnija ei saa mahe-seemet õigel ajal tarnida;
+  - vajalikul sordil pole sobivat mahe-alternatiivi (tuleb põhjendada);
+  - tegemist on katse või uuringuga.
+- Üksikluba **ei anta** liikidele ja sortidele, mida on mahedana piisavalt saada ([nimekiri .xlsx](https://pta.agri.ee/sites/default/files/documents/2022-09/%C3%9Cksikluba%20mittesaavate%20liikide%2C%20alamliikide%20nimekiri_List%20of%20species%2C%20subspecies%20and%20varieties%20not%20receiving%20individual%20authorisation.xlsx)).
+- **Üldluba** kehtib nimekirjas olevatele liikidele ilma eraldi loata, kuni liik tuleb mahedana turule ([üldloa nimekiri .xlsx](https://pta.agri.ee/sites/default/files/documents/2026-08/1.8.5.7_1.8.6%20%C3%9Cldluba%20%28liikide%2C%20alamliikide%20ja%20sortide%20loetelu%29_General%20authorisation.xlsx)). Jälgi seemnepartiide registreerimise kuupäevi.
+- **Millal küsida:** luba küsitakse **seemne tellimisel, enne külvi**. PTA kontrollib seda andmebaasi tolle hetke seisu järgi.
+- **Kuidas taotleda:**
+  - REM-i kliendiportaalis teenusega "Mahepõllumajanduslik taime- ja loomakasvatus"; või
+  - vormiga "Taotlus keemiliselt töötlemata mittemahepõllumajanduslikult toodetud seemne ja paljundusmaterjali kasutamiseks" ([vorm .docx](https://pta.agri.ee/sites/default/files/documents/2023-05/Taotlus%20keemiliselt%20t%C3%B6%C3%B6tlemata%20mittemahep%C3%B5llumajanduslikult%20toodetud%20seemne%20ja%20paljundusmaterjali%20kasutamiseks%20%288%29_0.docx)) paberil või digiallkirjaga e-kirjana maakonnakeskusele.
+- **Erandid lõpevad EL-is 31.12.2036.** — [Määrus (EL) 2018/848 art 53 lg 1 (muudetud 2020/1693), legislation.gov.uk koopia](https://www.legislation.gov.uk/eur/2018/848/chapter/VIII)
+
+**Mahe-seemne tootmine (kui kasvatad seemet müügiks).** Seemne tootmise registreerimine 10.03–10.04 (riigilõiv hektari kohta). Ostetud seemne ettevalmistamise, säilitamise või turustamise taotlus käib aasta ringi (riigilõiv 120 €). Tegevuse jätkamisest teatatakse ja lõiv makstakse igal aastal 15.06-ks.
+
+## 7. Ametlikud allikad
+
+**Õigusaktid**
+- Taimede paljundamise ja sordikaitse seadus (TPSKS), RT I 2005, 70, 540. Loetud: [RT I, 27.09.2023, 5](https://www.riigiteataja.ee/public-api/api/v1/akt/127092023005/blob-html) (kehtis kuni 31.12.2024); [FAOLEX, redaktsioon alates 1.01.2025](https://faolex.fao.org/docs/pdf/est98586.pdf). Kehtiv: [riigiteataja.ee](https://www.riigiteataja.ee) (otsi pealkirja järgi).
+- Maaeluministri 21.12.2022 määrus nr 75 "Perioodi 2023–2027 keskkonnasõbraliku majandamise toetus" (KSM), § 13. Loetud: [RT I, 27.03.2025, 7 terviktekst](https://www.riigiteataja.ee/public-api/api/v1/akt/127032025007/blob-html) (kehtis 1.05.2025–4.08.2025). ⚠ Hilisemat redaktsiooni pole loetud, PRIA 2026 juhend kinnitab sama sisu.
+- Põllumajandusministri 24.04.2006 määrus nr 55 "Teraviljaseemne kategooriad ning teraviljaseemne tootmise ja turustamise nõuded". Loetud ainult [WIPO koopia (2013)](https://www.wipo.int/wipolex/edocs/lexdocs/laws/et/ee/ee044et.pdf).
+- Põllumajandusministri 24.04.2006 määrus nr 53 "Õli- ja kiudtaimede seemne kategooriad ning … tootmise ja turustamise nõuded" (sh raps), [RT I, 04.04.2025, 10](https://www.riigiteataja.ee/public-api/api/v1/akt/104042025010/blob-html), § 23 (turustamine).
+- Põllumajandusministri 24.04.2006 määrus nr 56 (söödakultuuride seeme) ja nr 60 (köögiviljaseeme).
+- Regionaal- ja põllumajandusministri 02.12.2025 määrus nr 97 (säilitussortide kogused 2026), [RT I, 09.12.2025, 2](https://www.riigiteataja.ee/public-api/api/v1/akt/109122025002/blob-html).
+- Maaeluministri määrus nr 72 (TVK, SKT) – seemne nõudeid PRIA juhendi järgi pole. ⚠ teksti pole loetud.
+- Ministri määrus OTS-i liikide loetelu kohta (TPSKS § 36 lg 4). ⚠ RT viide leidmata.
+- EL: määrus (EÜ) nr 2100/94 (ühenduse sordikaitse, talunike erand); määrus (EL) 2018/848 (mahe); rakendusmäärused (EL) 2018/783, 2018/784, 2018/785 (neonikotinoidid); määrus (EÜ) 1107/2009 art 49 (töödeldud seeme) ⚠ teksti pole loetud.
+
+**Ametiasutuste ja organisatsioonide lehed**
+- [PRIA KSM 2026](https://www.pria.ee/toetused/keskkonnasobraliku-majandamise-toetus-2026)
+- [PRIA ökokavade "Abiks taotlejale" 2026](https://pria.ee/sites/default/files/2026-05/okokavade-at-2026_1.pdf)
+- [PRIA otsetoetuste "Abiks taotlejale" 2026](https://pria.ee/sites/default/files/2026-05/otsetoetuste-at-2026_1.pdf)
+- [PRIA MAHE 2026](https://pria.ee/toetused/mahepollumajandusliku-taimekasvatuse-toetus-ja-mahepollumajandusliku-loomakasvatuse-toetus-2026)
+- [KSM hindamismaatriksid (PRIA, 2025)](https://www.pria.ee/sites/default/files/2025-08/ksm-toetuse-nouete-hindamismaatriksid.pdf)
+- [PTA seemned (sertifitseerimine)](https://pta.agri.ee/pollumehele-ja-maaomanikule/taimekasvatus/seemned)
+- [PTA sordid ja sordileht](https://pta.agri.ee/pollumehele-ja-maaomanikule/taimekasvatus/sordid)
+- [PTA mahe seeme ja paljundusmaterjal](https://pta.agri.ee/pollumehele-ja-maaomanikule/mahepollumajandus/seeme-ja-paljundusmaterjal)
+- [Eesti Seemneliit: sordikaitse](https://seemneliit.ee/sordikaitse/), [OTS määrad](https://seemneliit.ee/maarad/), [deklaratsioonivorm](https://seemneliit.ee/deklaratsioonivorm/)
+- [Euroopa Komisjon: neonikotinoidid](https://food.ec.europa.eu/plants/pesticides/approval-active-substances-safeners-and-synergists/renewal-approval/neonicotinoids_en)
+- [EP Legislative Train: EL seemnemäärus (PRM)](https://www.europarl.europa.eu/legislative-train/theme-a-european-green-deal/file-revision-of-legislation-on-seeds-plant-and-forest-reproductive-material)
+
+**Sekundaarsed**
+- [PIKK Toetused 2026](https://www.pikk.ee/wp-content/uploads/2026/04/TOETUSED-2026.pdf)
+- [Mölder (Seemneliit), PIKK 2024: oma tarbeks toodetud seeme](https://www.pikk.ee/wp-content/uploads/2024/03/Christel-Molder-pdf.pdf)
+- METK ITK suunised 2026: [suviraps](https://metk.agri.ee/sites/default/files/documents/2026-03/Suvirapsi%20suunis_26.pdf), [taliraps](https://metk.agri.ee/sites/default/files/documents/2026-03/TRapsi%20suunis_26.pdf), [kaer](https://metk.agri.ee/sites/default/files/documents/2026-03/Kaer%20suunis_26.pdf)
+- [Euroseeds 18.06.2026](https://euroseeds.eu/news/euroseeds-welcomes-political-agreement-on-the-new-eu-seed-law/)
 
 ---
 
@@ -1347,7 +1607,7 @@ Seaduses endas ei ole doose, ooteaegu, kasutuskordi ega SPe-puhvreid. Need on ki
 
 # Kalender: põllukultuuride tootja tähtajad kuude kaupa, 2026–2027
 
-Seisuga: 2026-12-10
+Seisuga: 2026-12-11
 
 Kuidas lugeda:
 - Kuupäevad on **2026. taotlusaasta** omad, kui pole märgitud teisiti.
@@ -1367,7 +1627,7 @@ Kuidas lugeda:
 - Kogu kuu kehtivad talvised keeluajad (vt november) ja HPK 6 taimkatte nõue.
 
 ## Jaanuar 2027
-- **1.01.2027** – taimekaitsevahendite kasutus pannakse kirja ainult elektrooniliselt ja masinloetavalt, 30 päeva jooksul. ⚠ kontrollimata (TaimKS muudatus on nähtud ainult eelnõuna). — [TaimKS seletuskiri](https://adr-docs.karlerss.com/x2eLJDrqr3F4Icsea40Nl9hyHFgUhlYU/Seletuskiri_.pdf)
+- **1.01.2027** – taimekaitsevahendite kasutus pannakse kirja ainult elektrooniliselt ja masinloetavalt; paberkirje tuleb 30 päeva jooksul elektrooniliseks teha. ✅ vastu võetud. — [TaimKS muudatus, RT I, 24.11.2026, 1](https://www.riigiteataja.ee/public-api/api/v1/akt/124112026001/blob-html); [EL 2023/564](https://eur-lex.europa.eu/eli/reg_impl/2023/564/oj)
 - **5.–12.01.2027** – erakorraline toetus Lähis-Ida kriisi tõttu kallinenud sisendite eest. Otsus tehakse 28.02.2027-ks. — [PRIA ajakava](https://www.pria.ee/infokeskus/toetuste-ajakava)
 - **15.01.2027** – KSM-i taotleja saab eemaldada 2026. aasta lupjamismärked. — [PIKK Toetused 2026](https://www.pikk.ee/wp-content/uploads/2026/04/TOETUSED-2026.pdf)
 - **20.01–3.02.2027** – tulundusühistu töötlemise investeeringutoetus. — [PRIA ajakava](https://www.pria.ee/infokeskus/toetuste-ajakava)
@@ -1380,9 +1640,10 @@ Kuidas lugeda:
 - Turuarendustoetus ja aretustoetus avanevad 1.02–16.02 (2026. aasta muster). ⚠ 2027 pole avaldatud. — [PRIA ajakava](https://www.pria.ee/infokeskus/toetuste-ajakava)
 
 ## Märts
-- **20.03** – lõpevad talvised laotamiskeelud: mineraalne N, vedelsõnnik, tahe sõnnik ning P-väetis 5–10% nõlval. — [Riisenberg 2023](https://www.pikk.ee/wp-content/uploads/2023/10/Ann-Riisenberg_2.pdf); [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf)
+- **20.03** – lõpevad talvised laotamiskeelud: mineraalne N, vedelsõnnik, tahe sõnnik ning igasugune väetis 5–10% nõlval (pinnale laotamine). — [Veeseadus, RT I, 11.07.2026, 69](https://www.riigiteataja.ee/public-api/api/v1/akt/111072026069/blob-html)
 - **31.03** – lõpeb HPK 6 talvise taimkatte periood (≥50% põllumaast). NTA-l kehtib nõue ≥30%. — [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf); [METK](https://metk.agri.ee/sites/default/files/documents/2023-09/Hea%20p%C3%B5llumajandustava.pdf)
 - Loomade otsetoetuste taotlused: 2026. aastal 2.03–23.03. ⚠ 2027 pole avaldatud. — [PRIA ajakava](https://www.pria.ee/infokeskus/toetuste-ajakava)
+- **10.03–10.04** – mahe-seemne tootmise registreerimine PTA-s (ainult siis, kui kasvatad mahe-seemet müügiks). — [PTA mahe seeme](https://pta.agri.ee/pollumehele-ja-maaomanikule/mahepollumajandus/seeme-ja-paljundusmaterjal)
 
 ## Aprill
 - **30.04** – lõpeb karjatamiskeeld veekaitsevööndis (1.11–30.04). — [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf)
@@ -1395,6 +1656,7 @@ Kuidas lugeda:
 - **5.05** – MESI: mesilaspered peavad olema registreeritud. — [PIKK Toetused 2026](https://www.pikk.ee/wp-content/uploads/2026/04/TOETUSED-2026.pdf)
 - **3.05–25.05** – ohtliku taimekahjustaja tõrje toetus (2026. aasta muster). ⚠ 2027 pole avaldatud. — [PRIA ajakava](https://www.pria.ee/infokeskus/toetuste-ajakava)
 - **15.05** – algab pindala- ja loomapõhiste toetuste taotlusvoor. 2026. aastal oli voor 15.05–15.06. ⚠ 2027 pole avaldatud. — [PRIA AT otsetoetused 2026](https://www.pria.ee/sites/default/files/2026-06/otsetoetuste-at-2026.pdf)
+- **15.05 / 31.05** – seemnepõllu põldtunnustamise taotlus PTA kliendiportaalis: taliraps ja -rüps 15.05, muud kultuurid 31.05 (ainult seemnekasvatajale). — [PTA seemned](https://pta.agri.ee/pollumehele-ja-maaomanikule/taimekasvatus/seemned)
 - **31.05** – HPK 8: registreerimata Sosnovski karuputkest tuleb teatada Keskkonnaametile. — [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf)
 - **31.05.2027** – lõpeb teravilja sekkumiskokkuost (algas 1.10.2026). — [PRIA ajakava](https://www.pria.ee/infokeskus/toetuste-ajakava)
 
@@ -1409,6 +1671,7 @@ Kuidas lugeda:
   - — [PRIA AT otsetoetused 2026](https://pria.ee/sites/default/files/2026-05/otsetoetuste-at-2026_1.pdf); [PRIA PINNAVESI 2026](https://www.pria.ee/toetused/pinnavee-kaitse-toetus-2026)
 - **15.06–10.08** – MESI: korjetaimed peavad olema põllul. — [PIKK Toetused 2026](https://www.pikk.ee/wp-content/uploads/2026/04/TOETUSED-2026.pdf)
 - **16.06** – sellest kuupäevast saab taotluse pinda suurendada ja vähendada ning kultuuri muuta. — [PRIA AT otsetoetused 2026](https://www.pria.ee/sites/default/files/2026-06/otsetoetuste-at-2026.pdf)
+- **30.06.2027** – viimane päev maksta sordiomanikule talus toodetud (oma) seemne tasu 2026. aasta külvide eest (kaitsealune sort, üle väiketootja piiri). Tasu kogub Eesti Seemneliit. Reegel kordub igal aastal. — [TPSKS § 36 lg 5, FAOLEX](https://faolex.fao.org/docs/pdf/est98586.pdf); [Seemneliit](https://seemneliit.ee/maarad/)
 - **30.06.2027** – viimane päev 2026. aasta otsetoetuste ja ökokavade väljamakseks. — [PRIA ajakava](https://www.pria.ee/infokeskus/toetuste-ajakava)
 - Väikeste põllumajandusettevõtjate arendamise investeeringutoetus oli 8.06–30.06. Tulundusühistu tootmise investeeringutoetus oli 18.06–30.09. ⚠ 2027 pole avaldatud. — [PRIA ajakava](https://www.pria.ee/infokeskus/toetuste-ajakava)
 
@@ -1431,7 +1694,7 @@ Kuidas lugeda:
 ## Oktoober
 - **1.10–20.03** – 5–10% kaldega maal on keelatud pinnale laotamine ja P-väetise andmine. — [Riisenberg 2023](https://www.pikk.ee/wp-content/uploads/2023/10/Ann-Riisenberg_2.pdf); [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf)
 - **1.10** – algab teravilja sekkumiskokkuost (2026/27: 1.10.2026–31.05.2027). — [PRIA ajakava](https://www.pria.ee/infokeskus/toetuste-ajakava)
-- **15.10–20.03** – mineraalse N-väetise keeld. ⚠ allikad lahknevad: pole selge, kas keeld kehtib üldiselt või ainult NTA-l. — [Riisenberg 2023](https://www.pikk.ee/wp-content/uploads/2023/10/Ann-Riisenberg_2.pdf)
+- **15.10–20.03** – mineraalse N-väetise keeld kogu Eestis (✅ VeeS § 158 lg 4). — [Veeseadus, RT I, 11.07.2026, 69](https://www.riigiteataja.ee/public-api/api/v1/akt/111072026069/blob-html)
   - Keskkonnaamet võib ilmastiku tõttu keelata vedelsõnniku laotamise juba 15.10-st.
 - **15.10** – ÖKO:
   - talivili peab olema külvatud;
@@ -1459,9 +1722,12 @@ Kuidas lugeda:
 - **Olulised muudatused ja registriandmete muudatused**: teata PRIA-le 15 tööpäeva jooksul. — [PRIA AT otsetoetused 2026](https://www.pria.ee/sites/default/files/2026-06/otsetoetuste-at-2026.pdf)
 - **Vääramatu jõud**: teata kirjalikult aadressile info@pria.ee, soovitavalt 15 tööpäeva jooksul. — [PRIA AT otsetoetused 2026](https://www.pria.ee/sites/default/files/2026-06/otsetoetuste-at-2026.pdf)
 - **Kohapealse kontrolli kaebus**: esita 15 kalendripäeva jooksul. **Vaie PRIA otsusele**: esita 30 päeva jooksul. — [PRIA AT 2026](https://www.pria.ee/sites/default/files/2026-04/otsetoetuste-at-2026_0.pdf)
-- **Sõnnikuaun, mis seisab üle 2 kuu**: tee teatis KOTKAS-es. Laotamisest saab Keskkonnaametit teavitada samal päeval. — [PRIA e-PR juhend](https://www.pria.ee/sites/default/files/2026-03/juhend_epr_24032026.pdf); [PIKK 2026](https://www.pikk.ee/wp-content/uploads/2026/04/PINDALA-JA-LOOMATOETUSED-2026.pdf)
-- **Põlluraamatu "10 päeva" reegel** (PRIA, 2024). ⚠ kontrollimata: õiguslik alus pole leitud. — [Veetsmann 2024](https://pikk.ee/wp-content/uploads/2024/03/Evely-Veetsmann_e-PRIA_KSM_infopaev_METK_21112024.pdf)
+- **Sõnnikuaun**: tahe sõnnik kuni 2 kuud; ainult sügavallapanu sõnnik võib seista kuni 8 kuud, kui Keskkonnaametit on **enne** aunamist KOTKAS-es teavitatud. Aunamine on keelatud **1.11–31.12** (VeeS § 165 lg 4). Laotamisest saab teavitada samal päeval. — [Veeseadus, RT I, 11.07.2026, 69](https://www.riigiteataja.ee/public-api/api/v1/akt/111072026069/blob-html); [PIKK 2026](https://www.pikk.ee/wp-content/uploads/2026/04/PINDALA-JA-LOOMATOETUSED-2026.pdf)
+- **Põlluraamatu kirje 10 kalendripäeva jooksul** töö tegemisest (✅ KeM nr 52 § 4 lg 1). — [KeM nr 52 (2019)](https://www.riigiteataja.ee/public-api/api/v1/akt/110102019001/blob-html)
 - **Sügisese ettemakse kohta 2026. aastal** allikat ei leitud. ⚠ kontrollimata
+- **KSM-i sertifitseeritud seemne etiketid või ostudokument** peavad olema kohapeal kogu kohustusaasta (2026: kuni 31.12.2026). PRIA-le neid ette ei saadeta, 15.06 tähtaega KSM-is pole (see kehtib SORT-ile). — [PRIA ökokavade AT 2026](https://pria.ee/sites/default/files/2026-05/okokavade-at-2026_1.pdf)
+- **Mahetootja tavaseemne luba** küsitakse PTA-lt seemne tellimisel, enne külvi. — [PTA mahe seeme](https://pta.agri.ee/pollumehele-ja-maaomanikule/mahepollumajandus/seeme-ja-paljundusmaterjal)
+- **Talukülvi deklaratsioon Seemneliidule**: Seemneliit kogub deklaratsioone suvel–sügisel. ⚠ kontrollimata: täpset tähtaega ei leitud. — [Mölder, PIKK 2024](https://www.pikk.ee/wp-content/uploads/2024/03/Christel-Molder-pdf.pdf)
 
 ---
 
@@ -1469,13 +1735,14 @@ Kuidas lugeda:
 
 # Kontrollid: kasutaja enda andmete nõuetele vastavuse kontroll
 
-Seisuga: 2026-12-10
+Seisuga: 2026-12-11
 
 Seda faili kasuta, kui kasutaja annab oma andmed, näiteks:
 - e-põlluraamatu ekspordi (.xls/.csv/.pdf tekst);
 - pritsimiste nimekirja;
 - külvikorra või kultuuride ajaloo tabeli;
 - väetiste nimekirja;
+- külvide ja seemnete nimekirja (sertifitseeritud või oma seeme, sildid);
 - põldude ja pindade tabeli.
 
 Iga reegel viitab allikale teistes viitefailides. Kui reegel on märgitud ⚠, ütle seda ka tulemuses.
@@ -1525,7 +1792,7 @@ Allikad: taimekaitse.md (§ 1, 2, 4, 6), toetused.md (KSM).
 | Tegija tunnistus | Tegijal ("teostaja") peab olema kehtiv taimekaitsetunnistus. Tunnistus kehtib 5 aastat. Kui kehtivus pole teada, märgi ⚠. | [TaimKS § 78², FAOLEX](https://faolex.fao.org/docs/pdf/est111175.pdf); [PRIA e-PR juhend](https://www.pria.ee/sites/default/files/2026-03/juhend_epr_24032026.pdf) |
 | Pritsi kontroll | Pritsi viimasest tehnilisest kontrollist ei tohi olla möödas üle 3 aasta (käsi- ja seljapritsid on erand). | [TaimKS § 87, FAOLEX](https://faolex.fao.org/docs/pdf/est111175.pdf) |
 | Kirje väljad | Kirjes peavad olema toote nimi, kuupäev, kulunorm, pind ja kultuur (§ 78 lg 6) ning e-põlluraamatus ka teostaja. Iga puuduv väli = ❌ (põlluraamatu nõue). | [TaimKS, FAOLEX](https://faolex.fao.org/docs/pdf/est111175.pdf); [PRIA e-PR juhend](https://www.pria.ee/sites/default/files/2026-03/juhend_epr_24032026.pdf) |
-| Kirje tähtaeg | Alates 1.01.2027: kirje 30 päeva jooksul ja ainult elektrooniliselt (⚠ eelnõu). Kehtiv seaduslik tähtaeg ⚠ kontrollimata. PRIA on maininud "10 päeva" reeglit (⚠ alus leidmata). | [TaimKS seletuskiri](https://adr-docs.karlerss.com/x2eLJDrqr3F4Icsea40Nl9hyHFgUhlYU/Seletuskiri_.pdf) |
+| Kirje tähtaeg | Alates **1.01.2027** ainult elektrooniliselt ja masinloetavalt; paberkirje tuleb 30 päeva jooksul elektrooniliseks teha. ✅ seadusemuudatus vastu võetud (TaimKS § 111 lg 17). Kirje väljad tulevad EL määrusest (lisandub loa number ja asukoht). | [TaimKS muudatus, RT I, 24.11.2026, 1](https://www.riigiteataja.ee/public-api/api/v1/akt/124112026001/blob-html); [EL 2023/564](https://eur-lex.europa.eu/eli/reg_impl/2023/564/oj) |
 
 **KSM-i vähendused, mida kokkuvõttes nimetada (2025 maatriks):**
 - glüfosaat ja toimeaine kordus: kuni 50%;
@@ -1545,7 +1812,7 @@ Vaja on peakultuure põllu kaupa vähemalt 4 aasta kohta (KSM-i jada loetakse al
 | KSM – teravili | Teravili kuni 3 aastat järjest. Mais, tatar ja sorgo katkestavad jada. | sama |
 | KSM – ristõielised | Ristõielised (sh raps) ei tohi tulla samale põllule tagasi 3 aasta jooksul. | sama |
 | KSM – liblikõielised | **≥15% põllumaast** liblikõielisi, puhtalt või segus (mahetootjal 20%). Arvuta osakaal. | sama |
-| KSM – sertifitseeritud seeme | **≥15% teravilja külvipinnast** (arvesse lähevad sügis 2025 ja kevad 2026). Sildid peavad olema alles. Kui andmeid pole, märgi ⚠. | sama; [PIKK Toetused 2026](https://www.pikk.ee/wp-content/uploads/2026/04/TOETUSED-2026.pdf) |
+| KSM – sertifitseeritud seeme | **≥15% teravilja külvipinnast** (arvesse lähevad sügis 2025 ja kevad 2026). Sildid peavad olema alles. Täpne arvutus: § 5 allpool. Kui andmeid pole, märgi ⚠. | sama; [PIKK Toetused 2026](https://www.pikk.ee/wp-content/uploads/2026/04/TOETUSED-2026.pdf); seeme.md § 1 |
 | HPK 6 – talvine taimkate | **≥50% põllu- ja püsikultuuride maast** on taimkatte all 1.11–31.03. Kõrs loeb, püsirohumaa ei loe. Kui ≥50% maast on köögivili, kartul vms, piisab 30%-st. NTA-l on nõue ≥30% (millest 1/3 võib olla kõrs) – lisa pollupiirangud.ee rida. | [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf); [METK](https://metk.agri.ee/sites/default/files/documents/2023-09/Hea%20p%C3%B5llumajandustava.pdf) |
 | HPK 1 – rohumaa vanus | Rohumaa muutub püsirohumaaks pärast **7 järjestikust aastat** (8. aastal muutub P-st PR-iks). Enne 2026. aastat PR-iks saanud maa jääb PR-iks. Märgi ⚠, kui rohumaa on 6–7 aastat vana ja kasutaja plaanib selle säilitada (otsus enne PR-iks muutumist). | [PRIA AT 2026](https://www.pria.ee/sites/default/files/2026-04/otsetoetuste-at-2026_0.pdf) |
 | HPK 9 / turvas | Natura alal asuvat tundlikku püsirohumaad ei künta. Turvasmulda (≥65%) künnab või äestab kuni kord 3 aasta jooksul. Andmete puudumisel ⚠. | [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf) |
@@ -1559,15 +1826,15 @@ Allikas: vaetamine-polluraamat.md. ⚠ Numbrid on 2019. aasta FAOLEX-i koopiates
 | Sõnniku P | **≤25 kg P/ha aastas**, 5 aasta keskmisena. Kui 5 aasta andmeid pole, märgi ⚠. | sama |
 | Kultuuri N-maksimum | Võrdle kultuuri ja kavandatud saagi N-kogust määruse nr 45 Lisa 1 tabeliga (vaetamine-polluraamat.md). Kui kultuur tabelis puudub (nt raps), märgi "⚠ väärtus pole failis – vt määrus nr 45 Lisa 1". | [FAOLEX nr 45](https://faolex.fao.org/docs/pdf/est206042.pdf) |
 | Mineraalse N jagamine | >100 kg/ha mineraalset N **ühe andmisega** = ❌. Peab olema jagatud mitmeks andmiseks (nr 45 § 9 lg 4). | sama |
-| Keeluajad | Mineraalne N 15.10–20.03 (⚠ allikad lahknevad: üldine või ainult NTA). Vedelsõnnik 1.11–20.03. Vedelsõnniku paisklaotamine 20.09–20.03. Tahe sõnnik 1.12–20.03 (kasvava kultuuriga põllule 1.–30.11 lubatud, kui see viiakse mulda 24 h jooksul). 5–10% nõlval pinnale laotamine 1.10–20.03. | [Riisenberg 2023](https://www.pikk.ee/wp-content/uploads/2023/10/Ann-Riisenberg_2.pdf) |
+| Keeluajad | Mineraalne N **15.10–20.03 kogu Eestis** (✅ VeeS § 158 lg 4). Vedelsõnnik 1.11–20.03. Vedelsõnniku paisklaotamine 20.09–20.03. Tahe sõnnik 1.12–20.03 (kasvava kultuuriga põllule 1.–30.11 lubatud, kui see viiakse mulda 24 h jooksul). 5–10% nõlval on **igasuguse väetise** pinnale laotamine keelatud 1.10–20.03. | [Veeseadus, RT I, 11.07.2026, 69](https://www.riigiteataja.ee/public-api/api/v1/akt/111072026069/blob-html) |
 | Mullaolud | Külmunud, lumega kaetud, üleujutatud või liigniiske muld = keelatud. Kui andmetes on kuupäev talvel, märgi ⚠ ja küsi mulla seisundit. | sama |
-| Nõlv >10% | Väetamine on keelatud (⚠ allikad lahknevad: igasugune väetis või ainult mineraalne P). | sama; [PIKK 2025](https://teabesalv.pikk.ee/wp-content/uploads/2025/05/Tingimuslikkus-2025.pdf) |
+| Nõlv >10% | **Igasugune väetamine on keelatud** (✅ VeeS § 160 lg 2). Erandid (nt kuni 1/3 massiivist, kuni 100 m laiune ala, 50 m karstist ja kraavist) on KeM nr 18 § 3-s. | [Veeseadus, RT I, 11.07.2026, 69](https://www.riigiteataja.ee/public-api/api/v1/akt/111072026069/blob-html); [KeM nr 18](https://www.riigiteataja.ee/public-api/api/v1/akt/127122024023/blob-html) |
 | NTA ja kaitsmata põhjavesi/karst | Mineraalset N **≤120 kg/ha aastas**. Talivilja ja mitmeniitelise rohumaa puhul ≤80 kg/ha korraga. KSM-i taotlejale kehtib sama 120 kg/ha piir kaitsmata põhjaveega ja karstialal. Kui pole teada, kas põld on NTA-l, märgi ⚠ ja lisa pollupiirangud.ee rida. | [METK](https://metk.agri.ee/sites/default/files/documents/2023-09/Hea%20p%C3%B5llumajandustava.pdf); [PRIA KSM 2026](https://www.pria.ee/toetused/keskkonnasobraliku-majandamise-toetus-2026) |
-| Väetamisplaan | Kohustuslik, kui N-väetist kasutatakse **≥50 ha** haritaval maal. Koostatakse igal aastal enne külvi, põllu kaupa, ja säilitatakse 10 aastat. Kui plaani pole = ❌. | [FAOLEX nr 59](https://faolex.fao.org/docs/pdf/est206033.pdf) |
+| Väetamisplaan | Kohustuslik, kui N-väetist kasutatakse **≥50 ha** haritaval maal. Koostatakse igal aastal enne külvi, põllu kaupa, ja säilitatakse 10 aastat. Kui plaani pole = ❌. | [Veeseadus, RT I, 11.07.2026, 69](https://www.riigiteataja.ee/public-api/api/v1/akt/111072026069/blob-html) § 162 lg 3–4; [KeM nr 50 (2021)](https://www.riigiteataja.ee/public-api/api/v1/akt/119112021001/blob-html) |
 | KSM-i mullaproovid | Proovid peavad olema laboris 1.12-ks. ⚠ allikad lahknevad: 1 proov ≤3 ha kohta (PIKK) või 1 proov 5 ha kohta (PRIA KSM leht). Orgaanilise C proov ≥1 iga 20 ha kohta. Üle 10 ha võtab proove koolitatud proovivõtja. Näita mõlema reegli järgi vajalikku proovide arvu. | [PIKK Toetused 2026](https://www.pikk.ee/wp-content/uploads/2026/04/TOETUSED-2026.pdf); [PRIA KSM 2026](https://www.pria.ee/toetused/keskkonnasobraliku-majandamise-toetus-2026) |
 | P-erand | P-erandi kasutamisel peab olema proov viimase 5 aasta jooksul, 1 proov 5 ha kohta, akrediteeritud laborist. | [Riisenberg 2023](https://www.pikk.ee/wp-content/uploads/2023/10/Ann-Riisenberg_2.pdf) |
 | KSM-i N-bilanss | 2026. aastal on nõutav tali- ja suinisu põldudel 1.12-ks. Eelduseks on sisestatud tegelik saak. | [PRIA KSM 2026](https://www.pria.ee/toetused/keskkonnasobraliku-majandamise-toetus-2026) |
-| Veekaitsevöönd, allikad, aunad | Veekaitsevööndis ja 10 m raadiuses allikast või karstilehtrist väetada ei tohi. Aun peab olema ≥50 m kaugusel veekogust või kaevust. Ise ei arvuta – lisa pollupiirangud.ee rida. | vaetamine-polluraamat.md § 3 |
+| Veekaitsevöönd, allikad, aunad | Veekaitsevööndis ja 10 m raadiuses allikast või karstilehtrist väetada ei tohi. NTA-l kehtib 50 m ainult nimetatud oluliste allikate ja karstialade ümber. Aun peab olema ≥50 m kaugusel veekogust või kaevust; tahe- ja sügavallapanu sõnniku aunamine on keelatud 1.11–31.12. Ise ei arvuta – lisa pollupiirangud.ee rida. | vaetamine-polluraamat.md § 3 |
 
 ## 4. Põlluraamatu täielikkuse kontroll
 Allikad: vaetamine-polluraamat.md § 1, taimekaitse.md § 2.
@@ -1579,11 +1846,47 @@ Allikad: vaetamine-polluraamat.md § 1, taimekaitse.md § 2.
 | Tegelik saak | KSM-i N-bilansi jaoks tuleb sisestada tegelik saak. Puudub = ❌ (KSM). | [PIKK Toetused 2026](https://www.pikk.ee/wp-content/uploads/2026/04/TOETUSED-2026.pdf) |
 | Elektrooniline vorm | KSM-i taotlejal peab olema e-PRIA või **liidestatud** tarkvara. Ainult failide eksport ei ole liidestus. Muudel tootjatel on paber lubatud. | [PIKK Toetused 2026](https://www.pikk.ee/wp-content/uploads/2026/04/TOETUSED-2026.pdf) |
 | Lukustus 9.02 | Hooaja andmeid saab sisestada ja muuta järgmise aasta **9. veebruarini**. 2026. aasta hooajal on see 9.02.2027. Kui kirjed puuduvad ja tähtaeg on lähedal, märgi ⚠ koos kuupäevaga. | [PRIA e-PR juhend](https://www.pria.ee/sites/default/files/2026-03/juhend_epr_24032026.pdf) |
-| 10 päeva reegel | PRIA (2024) nimetas kirjete tegemiseks 10 päeva. ⚠ kontrollimata: õiguslik alus pole leitud. Näita hilinenud kirjeid kujul "⚠ kontrolli", mitte ❌. | [Veetsmann 2024](https://pikk.ee/wp-content/uploads/2024/03/Evely-Veetsmann_e-PRIA_KSM_infopaev_METK_21112024.pdf) |
-| Säilitamine | Põlluraamatut ja väetamisplaani tuleb säilitada 10 aastat. Soovita andmed igal aastal enne 9.02 eksportida. | [Riisenberg 2023](https://www.pikk.ee/wp-content/uploads/2023/10/Ann-Riisenberg_2.pdf); [FAOLEX nr 59](https://faolex.fao.org/docs/pdf/est206033.pdf) |
+| 10 päeva reegel | Kirje tuleb teha **10 kalendripäeva** jooksul töö tegemisest või lõpetamisest (✅ KeM nr 52 § 4 lg 1). Hilinenud kirje = ❌. | [KeM nr 52 (2019)](https://www.riigiteataja.ee/public-api/api/v1/akt/110102019001/blob-html) |
+| Säilitamine | Põlluraamatut ja väetamisplaani tuleb säilitada 10 aastat. Taimekaitsevahendite arvestust vähemalt 3 aastat (põlluraamatus 10). Soovita andmed igal aastal enne 9.02 eksportida. | [Veeseadus, RT I, 11.07.2026, 69](https://www.riigiteataja.ee/public-api/api/v1/akt/111072026069/blob-html) § 155 lg 3, § 162 lg 4 |
 | KSM-i vähendus | Põlluraamatu rikkumine võib vähendada KSM-i kuni 4% iga rikkumise kohta (2025 maatriks). | [KSM maatriksid 2025](https://www.pria.ee/sites/default/files/2025-06/ksm-toetuse-nouete-hindamismaatriksid.pdf) |
 
-## 5. Kokkuvõtte näidis
+## 5. Seemne kontroll
+Allikas: seeme.md (§ 1–4). Vaja on külvide nimekirja: põld, pind (ha), kultuur, sort, külviaeg (sügis/kevad) ja kas seeme oli sertifitseeritud, oma (talus toodetud) või ostetud sertifitseerimata. Kui seemne päritolu veerg puudub, küsi seda ühe küsimusega.
+
+**Samm 1: KSM-i 15% arvutus (ainult KSM-i taotlejal).**
+1. Võta teravilja põllud, mis külvati **eelmise aasta sügisel ja kohustusaasta kevadel** (2026: sügis 2025 + kevad 2026).
+2. Jäta välja mais, sorgo ning teravilja ja muu kultuuri segud (nt kaer + hernes). Ainult teraviljadest koosnev segu jääb sisse. Raps, kaunviljad jt ei lähe arvesse.
+3. Arvuta: **osakaal = sertifitseeritud seemnega külvatud teravilja ha ÷ kogu arvestatav teravilja külvipind × 100**.
+4. Tulemus: ≥15% = ✅; <15% = ❌ ja näita, mitu ha puudu jääb (15% × kogupind − sertifitseeritud pind).
+
+| Kontroll | Reegel | Allikas |
+|---|---|---|
+| KSM 15% sertifitseeritud seeme | Osakaal ≥15% (vt arvutus). Puudu jääv osa = ❌. Esmasel rikkumisel vähendus kuni 15% KSM-i toetusest, kordusel ×2. | [KSM määrus nr 75 § 13](https://www.riigiteataja.ee/public-api/api/v1/akt/127032025007/blob-html); [PRIA KSM 2026](https://www.pria.ee/toetused/keskkonnasobraliku-majandamise-toetus-2026); [KSM hindamismaatriksid](https://www.pria.ee/sites/default/files/2025-08/ksm-toetuse-nouete-hindamismaatriksid.pdf) |
+| Segatud seeme ühel põllul | Samale põllule ei tohi külvata sertifitseeritud ja sertifitseerimata seemet (v.a allakülv). Kui põllul on mõlemad = ❌ (see põld ei lähe sertifitseeritud pinna hulka). | [KSM määrus nr 75 § 13 lg 4](https://www.riigiteataja.ee/public-api/api/v1/akt/127032025007/blob-html) |
+| Sildid või ostudokument | Iga sertifitseeritud seemnega põllu kohta peab olema seemnepartii etikett või ostudokument, kohapeal kogu kohustusaasta. Kui kasutaja ei kinnita, et need on olemas = ⚠ kontrolli. | [PRIA ökokavade AT 2026](https://pria.ee/sites/default/files/2026-05/okokavade-at-2026_1.pdf) |
+| Seemne kategooria | C, C1, C2 = korras. Eliit- või supereliitseeme = ⚠ kontrolli (kas KSM-is loeb, on kinnitamata). | seeme.md § 1 |
+| MAHE +20% | Mahetootjal: kui põld külvati mahe- või üleminekuaja sertifitseeritud seemnega, kas see on taotlusel märgitud (p 2.2.1)? Kui pole teada = ⚠. | [PRIA MAHE 2026](https://pria.ee/toetused/mahepollumajandusliku-taimekasvatuse-toetus-ja-mahepollumajandusliku-loomakasvatuse-toetus-2026) |
+| Mahe: tavaseeme | Mahetootja külvas mitte-mahe seemet: kas PTA luba (üksik- või üldluba) on olemas ja seeme oli puhtimata? Kui ei tea = ⚠; kui seeme oli puhitud = ❌. | [PTA mahe seeme](https://pta.agri.ee/pollumehele-ja-maaomanikule/mahepollumajandus/seeme-ja-paljundusmaterjal) |
+| ÖKO ja puhitud seeme | Talivili ökoalal: puhitud seeme = ❌. | [PIKK Toetused 2026](https://www.pikk.ee/wp-content/uploads/2026/04/TOETUSED-2026.pdf) |
+
+**Samm 2: talus toodetud seeme (kõigile, ka mitte-KSM).**
+
+| Kontroll | Reegel | Allikas |
+|---|---|---|
+| Talukülvi tasu | Põld külvati oma seemnega ja sort on kaitse all → tuleta meelde: deklareeri Seemneliidule ja maksa tasu hiljemalt järgmise aasta **30.06** (2026 külvid → 30.06.2027). Tulemus "⚠ kontrolli", mitte ❌. Kui sordi kaitse staatus pole teada, soovita vaadata [sordiregistrist](https://portaal.agri.ee/avalik/#/sort). | [TPSKS § 36, FAOLEX](https://faolex.fao.org/docs/pdf/est98586.pdf); [Seemneliit](https://seemneliit.ee/sordikaitse/) |
+| Väiketootja | Kui ettevõtte kaitsealuste sortide kasvupinnalt saab kuni 92 t teravilja, tasu ei maksta (kartul 185 t), aga arvestust peab pidama. Arvutusviis ⚠ kontrollimata. | [TPSKS § 36 lg 3, 7](https://faolex.fao.org/docs/pdf/est98586.pdf) |
+| Hübriidsort | Oma seemnena külvatud hübriid- või sünteetiline sort = ❌ (erand ei kehti). | [TPSKS § 36 lg 2](https://faolex.fao.org/docs/pdf/est98586.pdf) |
+| Lubatud liik | Erand kehtib ainult: kaer, oder, rukis, tritikale, nisu, raps, rüps, lina, kartul, kikerhernes, kollane lupiin, lutsern, põldhernes, põlduba, suvivikk. Muu kaitsealune sort oma seemnega = ⚠ kontrolli. | [Seemneliit](https://seemneliit.ee/sordikaitse/) |
+| Seemne müük/andmine | Kui kasutaja mainib, et andis või müüs oma seemet teisele külviks = ❌ (külviseemnena turustada tohib ainult sertifitseeritud seemet). | [PTA seemned](https://pta.agri.ee/pollumehele-ja-maaomanikule/taimekasvatus/seemned) |
+
+**Näidis:**
+
+| Põld | Kontroll | Tulemus | Põhjus | Allikas |
+|---|---|---|---|---|
+| Kõik teraviljad | KSM 15% sertifitseeritud seeme | ❌ rikkumise oht | Teravilja 120 ha, sertifitseeritud 12 ha = 10%. Puudu 6 ha. | KSM määrus nr 75 § 13; seeme.md § 1 |
+| 4-2 Põhja | Talukülvi tasu | ⚠ kontrolli | Oma seeme, talinisu sort kaitse all? Deklareeri Seemneliidule, maksa 30.06.2027-ks. | TPSKS § 36; seeme.md § 3 |
+
+## 6. Kokkuvõtte näidis
 > **Mida parandada:**
 > 1. Põld 12-3: protiokonasooli kasutati kolm korda. KSM-is on lubatud kuni 2 korda aastas, nii et järgmisel aastal vaheta toimeainet. Kui see juhtus selle aasta kohustuse ajal, võib KSM-i toetust vähendada kuni 50%. (Allikas: PRIA KSM hindamismaatriksid 2025, seisuga 2026-12-10)
 > 2. Kolmel pritsimisel puudub kulunorm. Lisa see e-põlluraamatusse enne 9.02.2027.
@@ -1597,7 +1900,7 @@ Allikad: vaetamine-polluraamat.md § 1, taimekaitse.md § 2.
 
 # Allikad: ametlikud allikad, masinloetav ligipääs ja jälgitavad õigusaktid
 
-Seisuga: 2026-12-10
+Seisuga: 2026-12-11
 
 See fail näitab kahte asja:
 1. **Kasutajale ja AI-le:** kust leida ametlik ja kehtiv tekst.
@@ -1617,7 +1920,13 @@ See fail näitab kahte asja:
     - Kui akti ID-d pole olemas, tagastatakse HTTP 500, mitte 404.
     - Vastuste 429 ja 5xx korral proovi uuesti.
   - Allikas: [henrikaavik/estonian-legal-ontology PR #742](https://github.com/henrikaavik/estonian-legal-ontology/pull/742)
-  - ⚠ kontrollimata: API on mitteametlikult dokumenteeritud. Ametlikku Swaggerit, päringulimiite ega litsentsi ei leitud. JSON-metaandmete täpne URL-tee tuleb esimesel uuendusel kindlaks teha.
+  - ⚠ kontrollimata: API on mitteametlikult dokumenteeritud. Ametlikku Swaggerit, päringulimiite ega litsentsi ei leitud. JSON-metaandmete URL-tee on `public-api/api/v1/akt/{id}` (kontrollitud 2026-12-11).
+- **Töötav ligipääs (kontrollitud 2026-12-11).** riigiteataja.ee lehed (`/akt/<id>`, `?leiaKehtiv`, `.pdf`) annavad alates 2026-06-01 ainult JavaScripti-kesta. Töötavad:
+  - otsing, mis annab kehtiva redaktsiooni ID: `https://www.riigiteataja.ee/api/oigusakt_otsing/1/otsi?dokument=seadus|määrus&tekst=terviktekst&pealkiri=<sõna>&kehtiv=<AAAA-KK-PP>&kehtivKehtetus=false&mitteJoustunud=false&limiit=50` (vastuses `url: /akt/<id>.xml`, kehtivuse algus/lõpp);
+  - tekst: `public-api/api/v1/akt/<id>/blob-html` (pikk tekst tuleb lugeda osade kaupa);
+  - metaandmed (`kehtivId`, `grupiId`, `kehtivuseAlgus/Lopp`): `public-api/api/v1/akt/<id>`;
+  - lisad: `https://www.riigiteataja.ee/aktilisa/...pdf` (lingid on blob-html-is).
+  - Tulevase redaktsiooni leiad, kui paned `kehtiv=` tulevasele kuupäevale.
 - **Muudatuste tuvastamine** (järeldus PR väljanimedest):
   - Jälgi iga akti grupi (`grupiId`) metaandmeid.
   - Uus `kehtivId` või uus `kehtivuseAlgus` tähendab uut redaktsiooni.
@@ -1711,23 +2020,29 @@ Märkused:
 | toetused | Regionaalministri määrused nr 103 (18.12.2023, VPR), nr 41 (10.07.2023, SORT), nr 5 (20.01.2026, 2026. aastal avatud meetmed) | – | – | – |
 | toetused | Maaeluministri määrused nr 53 (30.09.2022) ja nr 79 (23.12.2022); PM määrus nr 58 (03.05.2006); VV määrus nr 24 (31.01.2005); ELÜPS | – | – | – |
 | toetused | ÖST-i õigusakt | ⚠ number teadmata | – | – |
-| nõuetele vastavus | Maaeluministri 21.12.2022 määrus nr 68 (HPK/KM) | [algtekst 129122022053](https://www.riigiteataja.ee/akt/129122022053.pdf); [Lisa 1 muudetud REM 28.04.2026 nr 21](https://www.riigiteataja.ee/aktilisa/1060/5202/6001/REM_28042026_m21_Lisa1.pdf) | – | – |
-| nõuetele vastavus | Määruse nr 68 muudatus 2026 (HPK 1, mahe) | ⚠ ainult eelnõu ([SK_TING](https://adr-docs.karlerss.com/w8EtqO4NhTTB4dSJ2N0gnquYMdsRDcUs/SK_TING.pdf)) | – | – |
-| väetamine | **Veeseadus** (ülemakt: väetamine, veekaitsevöönd, põlluraamat, NTA) | RT I, 22.02.2019, 1 | – | – |
-| väetamine | Keskkonnaministri 03.10.2019 määrus nr 45 (väetise kasutamine ja hoidmine) | RT I, 04.10.2019, 4 | – | – |
-| väetamine | Keskkonnaministri 24.10.2019 määrus nr 59 (väetamisplaan, vedelsõnniku plaan) | RT I, 29.10.2019, 15 | – | – |
-| väetamine | Keskkonnaministri 01.10.2019 määrus nr 47 (aunad, karjatamine veekaitsevööndis) | – | – | – |
-| väetamine | Maaeluministri 30.09.2019 määrus nr 73 (sõnniku näitajad; muudatus tulekul) | – | – | – |
-| väetamine | VV 06.12.2019 määrus nr 100 (NTA piirangud) ja "määrus nr 49 (2021)" | ⚠ seos selgusetu | – | – |
-| väetamine | Fosfaatväetiste määrus nr 74 (2019), viidatud KM 1 juures | – | – | – |
-| taimekaitse | Taimekaitseseadus | [akt/TaimKS](https://www.riigiteataja.ee/akt/TaimKS); loetud versioon RT I, 27.09.2023, 12 | – | – |
-| taimekaitse | Maaeluministri 05.11.2013 määrus nr 62 (ITK) | ⚠ tõenäoliselt [105112013006](https://www.riigiteataja.ee/akt/105112013006) | – | – |
-| taimekaitse | PM 20.04.2006 määrus nr 49 (pritsi nõuded) | – | – | – |
-| taimekaitse | Maaeluministri määrus nr 90 (§ 4 kasutusnõuded) | ⚠ pealkiri kinnitamata | – | – |
-| taimekaitse | Maaeluministri määrus nr 26 (2019, taimekaitsevahendite registri põhimäärus) | – | – | – |
-| taimekaitse | TaimKS muudatus (elektrooniline arvestus 1.01.2027) | ⚠ ainult eelnõu ([seletuskiri](https://adr-docs.karlerss.com/x2eLJDrqr3F4Icsea40Nl9hyHFgUhlYU/Seletuskiri_.pdf)) | – | – |
+| nõuetele vastavus | Maaeluministri 21.12.2022 määrus nr 68 (HPK/KM) | kehtiv [106052026004](https://www.riigiteataja.ee/akt/106052026004) (RT I, 06.05.2026, 4; jõust. 09.05.2026, tagasiulatuvalt 1.01.2026); [algtekst 129122022053](https://www.riigiteataja.ee/akt/129122022053.pdf); [Lisa 1 (kehtiv)](https://www.riigiteataja.ee/aktilisa/1060/5202/6004/REM_28042026_m21_Lisa1.pdf) | – | 2026-12-11 |
+| nõuetele vastavus | Määruse nr 68 muudatus 2026 (HPK 1, mahe) | vastu võetud: RT I, 06.05.2026, 1 (sisaldub terviktekstis 106052026004) | – | 2026-12-11 |
+| väetamine | **Veeseadus** (ülemakt: väetamine, veekaitsevöönd, põlluraamat, NTA) | kehtiv [111072026069](https://www.riigiteataja.ee/akt/111072026069) (RT I, 11.07.2026, 69; alates 01.10.2026); esmaavaldus RT I, 22.02.2019, 1 | 1046155 | 2026-12-11 |
+| väetamine | Keskkonnaministri 03.10.2019 määrus nr 45 (väetise kasutamine ja hoidmine) | [104102019004](https://www.riigiteataja.ee/akt/104102019004) (RT I, 04.10.2019, 4; muutmata algtekst) | 1047783 | 2026-12-11 |
+| väetamine | Keskkonnaministri 17.11.2021 määrus nr 50 (väetamisplaan) – asendas nr 59 | [119112021001](https://www.riigiteataja.ee/akt/119112021001) (RT I, 19.11.2021, 1) | 1052881 | 2026-12-11 |
+| väetamine | ~~Keskkonnaministri 24.10.2019 määrus nr 59~~ (väetamisplaan, vedelsõnniku plaan) – **kehtetu alates 21.11.2021** | 129102019015 (RT I, 29.10.2019, 15) | 1047966 | 2026-12-11 |
+| väetamine | Keskkonnaministri 08.10.2019 määrus nr 52 (põlluraamatu andmed ja kord; 10 päeva, 10 aastat) | [110102019001](https://www.riigiteataja.ee/akt/110102019001) (RT I, 10.10.2019, 1) | 1047840 | 2026-12-11 |
+| väetamine | Keskkonnaministri 01.10.2019 määrus nr 47 (sügavallapanusõnniku auna teatis) | [105092025017](https://www.riigiteataja.ee/akt/105092025017) (RT I, 05.09.2025, 17) | – | 2026-12-11 |
+| väetamine | Maaeluministri 30.09.2019 määrus nr 73 (sõnniku näitajad) | [101102019011](https://www.riigiteataja.ee/akt/101102019011), kehtib kuni 28.02.2027; uus redaktsioon 01.03.2027 | – | 2026-12-11 |
+| väetamine | Keskkonnaministri 05.11.2021 määrus nr 49 (NTA määramine ja piirangud) – asendas VV 2019 määruse | [127122024024](https://www.riigiteataja.ee/akt/127122024024) (RT I, 27.12.2024, 24; alates 01.01.2025) | 1052847 | 2026-12-11 |
+| väetamine | ~~VV 2019 NTA määrus ("nr 100")~~ – kehtis 13.12.2019–30.09.2021 | 110122019006 | – | 2026-12-11 |
+| väetamine | Keskkonnaministri 26.04.2019 määrus nr 18 (kalde määramine, kaldega ala väetamise erandid) | [127122024023](https://www.riigiteataja.ee/akt/127122024023) (RT I, 27.12.2024, 3 kaudu; alates 01.01.2025) | – | 2026-12-11 |
+| väetamine | Fosfaatväetiste / fosforitarbe klasside määrus nr 74 (30.09.2019), viidatud KM 1 juures | – | – | – |
+| taimekaitse | Taimekaitseseadus | kehtiv [124112026002](https://www.riigiteataja.ee/akt/124112026002) (RT I, 24.11.2026, 2; 04.12.2026–31.05.2027); järgmine [124112026003](https://www.riigiteataja.ee/akt/124112026003) alates 01.06.2027 | 157600 | 2026-12-11 |
+| taimekaitse | TaimKS muudatus (elektrooniline arvestus 1.01.2027) | **vastu võetud** 28.10.2026: RT I, 24.11.2026, 1 (jõust. 04.12.2026; osa punkte 01.06.2027) | – | 2026-12-11 |
+| taimekaitse | Põllumajandusministri määrus nr 62 (ITK) | [107112013006](https://www.riigiteataja.ee/akt/107112013006) (parandus: mitte 105112013006) | – | 2026-12-11 |
+| taimekaitse | PM 20.04.2006 määrus nr 49 (pritsi nõuded) | ⚠ võimalik järglane: "Taimekaitseseadme kasutamise, puhastamise, hooldamise ning hoidmise ohutusnõuded" [116122023004](https://www.riigiteataja.ee/akt/116122023004) | – | – |
+| taimekaitse | Taimekaitseseadme korralise tehnilise kontrolli kord | [111062025002](https://www.riigiteataja.ee/akt/111062025002) (alates 01.07.2025) | – | 2026-12-11 |
+| taimekaitse | Põllumajandusministri 29.11.2011 määrus nr 90 "Taimekaitsevahendi kasutamise ja hoiukoha täpsemad nõuded" (§ 4) | [128042020009](https://www.riigiteataja.ee/akt/128042020009) (RT I, 28.04.2020, 9) | – | 2026-12-11 |
+| taimekaitse | Taimekaitsevahendite registri põhimäärus (maaeluminister) | [103102025011](https://www.riigiteataja.ee/akt/103102025011), kehtib kuni 31.01.2027 | – | 2026-12-11 |
+| üldine | Karistusseadustik § 47 (trahviühik 8 €) | [109072026028](https://www.riigiteataja.ee/akt/109072026028) (kuni 31.12.2026; uus redaktsioon 01.01.2027) | – | 2026-12-11 |
 
-**Märkus FAOLEX-i kohta.** Veeseaduse alamaktide (nr 45, nr 59) ja taimekaitseseaduse numbrid on loetud **FAOLEX-i koopiatest** (2019. aasta algtekstid ja TaimKS 2023. aasta redaktsioon), mitte kehtivast Riigi Teataja tekstist. Uuendaja esimene ülesanne on võrrelda need kehtiva redaktsiooniga. Koopiad:
+**Märkus FAOLEX-i kohta (uuendatud 2026-12-11).** Veeseaduse, määruste nr 45, 49, 50, 52, 18, 47, 90 ning TaimKS-i võtmenumbrid on 2026-12-11 võrreldud kehtiva Riigi Teataja tekstiga (vt `kontroll-logi-2026-12-11.md`). Määrus nr 45 on muutmata, seega FAOLEX-i koopia vastab sellele. Määrus nr 59 on kehtetu. TaimKS-i sätted, mille juures failis ✅ pole, on endiselt FAOLEX-i 2023 koopiast. Koopiad:
 - [FAOLEX nr 45](https://faolex.fao.org/docs/pdf/est206042.pdf)
 - [FAOLEX nr 59](https://faolex.fao.org/docs/pdf/est206033.pdf)
 - [FAOLEX TaimKS](https://faolex.fao.org/docs/pdf/est111175.pdf)
@@ -1752,5 +2067,16 @@ Märkused:
 - [Riigikontroll 03.07.2026](https://www.riigikontroll.ee/sites/default/files/documents/2026-07/KA_80168_Riigi%20tegevus%20p%C3%B5hjavee%20kaitsmisel_03.07.2026.pdf)
 - [AgriConsul 24.05.2026](https://agriconsul.ee/pria-toetuste-taotlemine-2026-mida-taimekasvataja-peab-teadma-enne-15-juunit/)
 - Uudisteportaalid: ERR, Läänenigula, Lõunaeestlane, Elfond, Põllumehe Teataja
+
+## Seeme (lisatud 2026-12-11)
+- Taimede paljundamise ja sordikaitse seadus (TPSKS), RT I 2005, 70, 540: [RT 2023 redaktsioon](https://www.riigiteataja.ee/public-api/api/v1/akt/127092023005/blob-html), [FAOLEX 2025 koopia](https://faolex.fao.org/docs/pdf/est98586.pdf) ⚠ kehtiv 2026 tekst kontrollimata
+- Maaeluministri 21.12.2022 määrus nr 75 (KSM), RT I, 27.03.2025, 7: [tekst](https://www.riigiteataja.ee/public-api/api/v1/akt/127032025007/blob-html)
+- PM 24.04.2006 määrus nr 55 (teraviljaseeme): [WIPO koopia](https://www.wipo.int/wipolex/edocs/lexdocs/laws/et/ee/ee044et.pdf) ⚠ ainult 2013 koopia
+- PM 24.04.2006 määrus nr 53 (õli- ja kiudtaimede seeme), RT I, 04.04.2025, 10: [tekst](https://www.riigiteataja.ee/public-api/api/v1/akt/104042025010/blob-html)
+- RPM 02.12.2025 määrus nr 97 (säilitussordid 2026), RT I, 09.12.2025, 2: [tekst](https://www.riigiteataja.ee/public-api/api/v1/akt/109122025002/blob-html)
+- PTA: [seemned](https://pta.agri.ee/pollumehele-ja-maaomanikule/taimekasvatus/seemned), [sordid ja sordileht](https://pta.agri.ee/pollumehele-ja-maaomanikule/taimekasvatus/sordid), [sordiregister](https://portaal.agri.ee/avalik/#/sort), [mahe seeme](https://pta.agri.ee/pollumehele-ja-maaomanikule/mahepollumajandus/seeme-ja-paljundusmaterjal)
+- PRIA: [ökokavade AT 2026 (KSM seeme p 3.4.4.4)](https://pria.ee/sites/default/files/2026-05/okokavade-at-2026_1.pdf), [otsetoetuste AT 2026 (TVK kultuurid lk 30–31)](https://pria.ee/sites/default/files/2026-05/otsetoetuste-at-2026_1.pdf)
+- Eesti Seemneliit: [sordikaitse](https://seemneliit.ee/sordikaitse/), [talukülvi määrad](https://seemneliit.ee/maarad/), [deklaratsioonivorm](https://seemneliit.ee/deklaratsioonivorm/)
+- EL: määrus 2100/94 (sordikaitse), 2018/848 art 53 (mahe-seemne erandid kuni 31.12.2036), [uus seemneõigus – menetluse seis](https://www.europarl.europa.eu/legislative-train/theme-a-european-green-deal/file-revision-of-legislation-on-seeds-plant-and-forest-reproductive-material)
 
 Uuendamisel eelista alati ametlikku allikat (Riigi Teataja, pria.ee, PTA) sekundaarsele.
